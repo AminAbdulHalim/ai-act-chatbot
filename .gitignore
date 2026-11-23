@@ -1,0 +1,21 @@
+# Datei mit dem API-Key (Geheimnis, nie ins Repo)
+.env
+.env.*
+!.env.example
+
+# Virtuelle Umgebung (rechnerspezifisch, groß)
+.venv/
+venv/
+
+# Logdateien (können Fragen und Antworten enthalten)
+*.log
+logs/
+
+# Python-Zwischenordner (wird automatisch erzeugt)
+__pycache__/
+
+# Vektordatenbank-Index (lässt sich aus den Texten neu erzeugen)
+chroma_db/
+
+# Heruntergeladener AI-Act-Text (erst nach Prüfung der EUR-Lex-Nutzungsbedingungen)
+daten/
