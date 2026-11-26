@@ -3,15 +3,19 @@ import time
 import chromadb
 from sentence_transformers import SentenceTransformer
 
-from ai_act_chunks import zerlege_einheiten
+from ai_act_chunks import GROESSE, UEBERLAPPUNG, zerlege_einheiten
 from ai_act_laden import bereinige, lade_text, zerlege_in_einheiten
 
 MODELL = "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
 DB_PFAD = "chroma_db"
 
 
-def baue_index(chunks, collection):
-    """Bettet alle Chunks ein und speichert sie dauerhaft in der Collection `collection`."""
+def baue_index(chunks, collection, mit_titel=False):
+    """Bettet alle Chunks ein und speichert sie dauerhaft in der Collection `collection`.
+
+    Bei mit_titel=True wird für das Einbetten "quelle: titel" + Zeilenumbruch vor
+    jeden Chunk gesetzt. Gespeichert (documents=) wird weiterhin der reine Chunk-Text.
+    """
     modell = SentenceTransformer(MODELL)
     client = chromadb.PersistentClient(path=DB_PFAD)  # speichert auf der Festplatte
 
@@ -39,8 +43,14 @@ def baue_index(chunks, collection):
         for c in chunks
     ]
 
+    # Texte, die das Modell tatsächlich einbettet (ggf. mit Überschrift davor)
+    if mit_titel:
+        einbett_texte = [f"{c['quelle']}: {c['titel']}\n{c['text']}" for c in chunks]
+    else:
+        einbett_texte = texte
+
     start = time.time()
-    vektoren = modell.encode(texte, batch_size=32, show_progress_bar=True).tolist()
+    vektoren = modell.encode(einbett_texte, batch_size=32, show_progress_bar=True).tolist()
     sammlung.add(ids=ids, documents=texte, metadatas=metadaten, embeddings=vektoren)
     dauer = time.time() - start
 
@@ -88,13 +98,20 @@ def suche(modell, sammlung, frage, k):
 
 
 # True nur, wenn der Index neu gebaut werden soll (dauert ca. 7 Minuten)
-INDEX_NEU_BAUEN = False  # nach dem Bau von ai_act_250_50 wieder auf False setzen!
+INDEX_NEU_BAUEN = True  # nach dem Bau von ai_act_titel wieder auf False setzen!
 
 if __name__ == "__main__":
     if INDEX_NEU_BAUEN:
         roh = lade_text("daten/CELEX_02024R1689-20260727_DE_TXT.pdf")
         zeilen = bereinige(roh).split("\n")
         einheiten = zerlege_in_einheiten(zeilen)
-        # Kleinere Chunks: 250 Zeichen, 50 Überlappung -> eigene Collection
-        chunks = zerlege_einheiten(einheiten, 250, 50)
-        baue_index(chunks, "ai_act_250_50")
+        # Wie der erste Index (400/80), aber mit Überschrift beim Einbetten
+        chunks = zerlege_einheiten(einheiten, GROESSE, UEBERLAPPUNG)
+
+        # Sichtprüfung: Einbettungstext des ersten Chunks von Artikel 14
+        erster = next(c for c in chunks if c["quelle"] == "Artikel 14" and c["chunk_nr"] == 0)
+        print("Einbettungstext (Artikel 14, chunk_nr 0):")
+        print(f"{erster['quelle']}: {erster['titel']}\n{erster['text']}")
+        print("-" * 40)
+
+        baue_index(chunks, "ai_act_titel", mit_titel=True)

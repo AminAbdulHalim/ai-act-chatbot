@@ -3,7 +3,10 @@ from ai_act_index import oeffne_index, suche
 K = 50  # so viele Treffer holen wir pro Frage
 
 # Diese Collections treten gegeneinander an (Chunk-Größe / Überlappung)
-COLLECTIONS = ["ai_act", "ai_act_250_50"]
+COLLECTIONS = ["ai_act", "ai_act_250_50", "ai_act_titel"]
+
+# Stufen n, für die Hit@n ausgegeben wird (muss <= K sein)
+STUFEN = (1, 5, 10, 20, 25, 50)
 
 # Jede Testfrage: der Fragetext und die Liste der Quellen, die als richtig gelten
 TESTFRAGEN = [
@@ -71,7 +74,7 @@ def hit_at(raenge, n):
 
 
 def werte_aus(modell, sammlung):
-    """Fährt alle Testfragen gegen eine Collection: Tabelle, dann Hit@1/5/10."""
+    """Fährt alle Testfragen gegen eine Collection: Tabelle, dann Hit@n für alle STUFEN."""
     raenge = []
     print(f"{'Nr':>2} | {'erwartet':<12} | {'Rang':>4} | bester Treffer")
     for nr, eintrag in enumerate(TESTFRAGEN, start=1):
@@ -85,7 +88,7 @@ def werte_aus(modell, sammlung):
 
     gesamt = len(TESTFRAGEN)
     print()
-    for n in (1, 5, 10):
+    for n in STUFEN:
         print(f"Hit@{n}: {hit_at(raenge, n)} von {gesamt}")
 
 
