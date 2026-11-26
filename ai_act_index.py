@@ -98,7 +98,7 @@ def suche(modell, sammlung, frage, k):
 
 
 # True nur, wenn der Index neu gebaut werden soll (dauert ca. 7 Minuten)
-INDEX_NEU_BAUEN = True  # nach dem Bau von ai_act_titel wieder auf False setzen!
+INDEX_NEU_BAUEN = False  # nach dem Bau von ai_act_titel wieder auf False setzen!
 
 if __name__ == "__main__":
     if INDEX_NEU_BAUEN:
