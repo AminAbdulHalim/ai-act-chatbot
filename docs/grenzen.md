@@ -1,0 +1,23 @@
+# Grenzen des Chatbots
+
+Fünf Fragen in Alltagssprache an `ai_act_chat.py` (Collection `ai_act`, 20 Treffer als Kontext, Modell `claude-haiku-5-5`). Jede Antwort habe ich mit dem Originaltext verglichen (`python zeige_artikel.py "Artikel 99"` usw.).
+
+| Nr. | Frage | Antwort in einem Satz | Genannte Quellen | Bewertung |
+|-----|-------|-----------------------|------------------|-----------|
+| 1 | Wie hoch können die Strafen sein, wenn ich verbotene KI einsetze? | Bis zu 35 000 000 EUR oder 7 % des weltweiten Jahresumsatzes, je nachdem, was höher ist. | Artikel 99, Artikel 5 | korrekt, aber unvollständig |
+| 2 | Muss bei einer gefährlichen KI immer ein Mensch aufpassen und notfalls eingreifen können? | „Dazu finde ich in den bereitgestellten Textstellen des EU AI Act keine Antwort.“ | – | „weiß ich nicht“, obwohl die Antwort im Text steht |
+| 3 | Darf mich eine Firma oder Behörde nach meinem Verhalten bewerten und mich dann schlechter behandeln? | Die Auszüge beantworten das nicht vollständig; genannt werden nur ANHANG III (Beschäftigung), eine Manipulations-Regel aus Artikel 5 und die Beschwerde nach Artikel 85. | Artikel 85, ANHANG III, Artikel 5 | korrekt, aber unvollständig |
+| 4 | Ab wann gelten die Regeln, und gibt es mehr Zeit für KI, die schon auf dem Markt ist? | Ein allgemeiner Geltungsbeginn sei nicht im Kontext; für Übergangsfristen werden Daten aus Artikel 111 genannt, darunter „2. August 2027“ für Artikel 50 Absatz 2. | Artikel 111 | falsch |
+| 5 | Wie heißt das deutsche Gesetz, das den AI Act umsetzt, und welche Behörde in Deutschland ist zuständig? | „Dazu finde ich in den bereitgestellten Textstellen des EU AI Act keine Antwort.“ | – | „weiß ich nicht“, berechtigt (Antwort nicht im Text) |
+
+## Belege zu den Bewertungen
+
+- **Frage 1:** Zahlen und Prozentsätze stimmen mit Artikel 99 Absatz 3 überein. Es fehlt Absatz 6: Für KMU gilt der jeweils niedrigere Betrag. Das ist für ein „ich“ in der Frage relevant.
+- **Frage 2:** Artikel 14 („Menschliche Aufsicht“) steht im Text und beantwortet die Frage. In den 20 Treffern kommt Artikel 14 gar nicht vor.
+- **Frage 3:** Das Verbot von Social Scoring steht in Artikel 5 Absatz 1 Buchstabe c. Dieser Teil war nicht im Kontext. Von Artikel 5 kam nur ein Stück mit Buchstabe a (Manipulation), auf Rang 15.
+- **Frage 4:** Laut Artikel 113 gilt die Verordnung ab dem 2. August 2026; Artikel 113 war nicht unter den Treffern. Laut Artikel 111 Absatz 4 gilt für Artikel 50 Absatz 2 der **2. Dezember 2026**, nicht der 2. August 2027. Das gefundene Textstück endet mitten im Datum („bis zum 2. De“). Claude schrieb trotzdem ein Datum, vermutlich vom davor stehenden „2. August 2027“ (Absatz 3) übernommen.
+- **Frage 5:** Der AI Act nennt kein deutsches Durchführungsgesetz und keine konkrete deutsche Behörde. Claude gibt hier ehrlich den festen Satz aus.
+
+## Einordnung
+
+Die größte Grenze liegt bei der Suche: In den Fragen 2, 3 und 4 war der entscheidende Text (Artikel 14, Artikel 5 Buchstabe c, Artikel 113) nicht unter den 20 Treffern, und Claude kann nur aus dem antworten, was es bekommt. Dazu kommt das Chunking: Bei 400 Zeichen werden Absätze und sogar Datumsangaben mittendrin getrennt, wie das „2. De“ in Frage 4 zeigt. Claude hält sich meistens an die Regeln (Frage 5 ist ein sauberes „weiß ich nicht“), macht aber in Frage 4 einen Fehler: Es nennt ein Datum, obwohl es den Abbruch selbst bemerkt hat. Die gefährlichste Fehlerart ist deshalb nicht das „weiß ich nicht“, sondern eine Antwort, die plausibel klingt und ein falsches Datum enthält.

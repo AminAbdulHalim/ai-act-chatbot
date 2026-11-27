@@ -1,5 +1,6 @@
 """Einfacher RAG-Chat: Chunks aus dem Index suchen und Claude damit antworten lassen."""
 import os
+import re
 
 import anthropic
 from dotenv import load_dotenv
@@ -11,7 +12,7 @@ load_dotenv()  # liest die .env im aktuellen Ordner in die Umgebungsvariablen
 MODELL = "claude-haiku-5-5"
 COLLECTION = "ai_act"
 K = 20  # so viele Chunks bekommt Claude als Kontext
-MAX_TOKENS = 1000  # großzügig, damit Antworten nicht abgeschnitten werden
+MAX_TOKENS = 3000  # großzügig, damit Antworten nicht abgeschnitten werden
 
 # Fester Satz für den Fall, dass der Kontext die Antwort nicht enthält
 WEISS_NICHT = "Dazu finde ich in den bereitgestellten Textstellen des EU AI Act keine Antwort."
@@ -23,14 +24,8 @@ Regeln:
 2. Nenne nach jeder Aussage die Quelle in Klammern, genau so, wie sie in der Kontext-Überschrift steht, zum Beispiel (Artikel 5) oder (ANHANG III). Lass den Zusatz "Teil ..." weg.
 3. Steht die Antwort nicht im Kontext, antworte nur mit diesem Satz und rate nicht: "{WEISS_NICHT}"
 4. Antworte auf Deutsch und knapp. Du gibst keine Rechtsberatung; weise bei Bedarf kurz darauf hin.
+5. Schreibe reinen Text ohne Markdown: keine Sternchen, keine Überschriften.
 """
-
-# Drei Testfragen: gut gefunden, schwer zu finden (Artikel 14), unpassend
-FRAGEN = [
-    "Was darf man mit KI auf keinen Fall machen, zum Beispiel Leute manipulieren oder bewerten?",
-    "Muss bei einer gefährlichen KI immer ein Mensch aufpassen und notfalls eingreifen können?",
-    "Wie wird das Wetter morgen in Berlin?",
-]
 
 
 def baue_kontext(treffer):
@@ -61,22 +56,53 @@ def antwort_text(antwort):
     return "".join(b.text for b in antwort.content if b.type == "text")
 
 
-if __name__ == "__main__":
+def quellen_der_antwort(text, treffer):
+    """Teilt die gefundenen Quellen in 'von Claude genannt' und 'weitere'.
+
+    Gibt (genannt, weitere) zurück, beides Listen ohne Doppelte, in Trefferreihenfolge.
+    """
+    # dict.fromkeys entfernt Doppelte und behält die Reihenfolge (Dicts merken sie sich)
+    quellen = list(dict.fromkeys(t["quelle"] for t in treffer))
+    # Eine Quelle gilt als genannt, wenn ihr Name als eigenständiger Ausdruck im Text steht.
+    # \b ist eine Wortgrenze: So passt "Artikel 1" nicht in "Artikel 113" und
+    # "ANHANG I" nicht in "ANHANG III". re.escape schützt Sonderzeichen im Namen.
+    genannt = [q for q in quellen if re.search(rf"\b{re.escape(q)}\b", text)]
+    weitere = [q for q in quellen if q not in genannt]
+    return genannt, weitere
+
+
+def chat():
+    """Interaktive Schleife: Frage eintippen, Antwort lesen, 'exit' beendet."""
     # Den Key geben wir nie aus, wir prüfen nur, OB er da ist
     if not os.environ.get("ANTHROPIC_API_KEY"):
         raise SystemExit("ANTHROPIC_API_KEY fehlt: .env prüfen")
 
-    modell, sammlung = oeffne_index(COLLECTION)  # einmal vor allen Fragen
+    modell, sammlung = oeffne_index(COLLECTION)  # einmal vor der Schleife
     client = anthropic.Anthropic()  # ebenfalls nur einmal
 
-    for frage in FRAGEN:
-        treffer = suche(modell, sammlung, frage, K)
-        antwort = frage_claude(client, frage, treffer)
+    while True:
+        frage = input("Frage: ").strip()  # strip() entfernt Leerzeichen am Rand
+        if frage == "exit":
+            break
+        if not frage:  # leere Eingabe: überspringen, Claude nicht aufrufen
+            continue
 
-        print("=" * 60)
-        print("Frage:", frage)
-        print("Blocktypen:", [b.type for b in antwort.content])
-        print("Antwort:", antwort_text(antwort))
-        print("Quellen (erste 5):", [t["quelle"] for t in treffer[:5]])
-        print("stop_reason:", antwort.stop_reason)
-        print("Tokens Eingabe:", antwort.usage.input_tokens)
+        treffer = suche(modell, sammlung, frage, K)
+        antwort = frage_claude(client, frage, treffer)  # ganzes Antwortobjekt behalten
+        text = antwort_text(antwort)
+        genannt, weitere = quellen_der_antwort(text, treffer)
+
+        print()
+        print(text)
+        print()
+        print("Von Claude genannt:", ", ".join(genannt) or "-")
+        print("Weitere gefundene Stellen:", ", ".join(weitere) or "-")
+        # Kontrollzeile für uns: warum und nach wie vielen Tokens Claude aufgehört hat
+        print(f"[stop_reason: {antwort.stop_reason}, Ausgabe-Tokens: {antwort.usage.output_tokens}]")
+        if antwort.stop_reason == "max_tokens":
+            print("!!! ACHTUNG: Die Antwort wurde abgeschnitten (MAX_TOKENS erreicht). !!!")
+        print()
+
+
+if __name__ == "__main__":
+    chat()
