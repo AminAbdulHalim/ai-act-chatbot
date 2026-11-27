@@ -1,3 +1,4 @@
+import argparse
 import time
 
 import chromadb
@@ -97,21 +98,24 @@ def suche(modell, sammlung, frage, k):
     return treffer
 
 
-# True nur, wenn der Index neu gebaut werden soll (dauert ca. 7 Minuten)
-INDEX_NEU_BAUEN = False  # nach dem Bau von ai_act_titel wieder auf False setzen!
-
 if __name__ == "__main__":
-    if INDEX_NEU_BAUEN:
-        roh = lade_text("daten/CELEX_02024R1689-20260727_DE_TXT.pdf")
-        zeilen = bereinige(roh).split("\n")
-        einheiten = zerlege_in_einheiten(zeilen)
-        # Wie der erste Index (400/80), aber mit Überschrift beim Einbetten
-        chunks = zerlege_einheiten(einheiten, GROESSE, UEBERLAPPUNG)
+    # Parameter aus der Kommandozeile; ohne Angabe gelten die Standardwerte
+    parser = argparse.ArgumentParser(
+        description="Baut den Index neu (dauert einige Minuten). Eine Collection mit demselben Namen wird ersetzt."
+    )
+    parser.add_argument("--name", default="ai_act", help="Name der Collection (Standard: ai_act)")
+    parser.add_argument("--groesse", type=int, default=GROESSE, help=f"Chunk-Größe in Zeichen (Standard: {GROESSE})")
+    parser.add_argument(
+        "--ueberlappung", type=int, default=UEBERLAPPUNG, help=f"Überlappung in Zeichen (Standard: {UEBERLAPPUNG})"
+    )
+    # store_true: Schalter ohne Wert; ist er angegeben, ist args.mit_titel True, sonst False
+    parser.add_argument("--mit-titel", action="store_true", help="Überschrift beim Einbetten voranstellen")
+    args = parser.parse_args()
 
-        # Sichtprüfung: Einbettungstext des ersten Chunks von Artikel 14
-        erster = next(c for c in chunks if c["quelle"] == "Artikel 14" and c["chunk_nr"] == 0)
-        print("Einbettungstext (Artikel 14, chunk_nr 0):")
-        print(f"{erster['quelle']}: {erster['titel']}\n{erster['text']}")
-        print("-" * 40)
+    roh = lade_text("daten/CELEX_02024R1689-20260727_DE_TXT.pdf")
+    zeilen = bereinige(roh).split("\n")
+    einheiten = zerlege_in_einheiten(zeilen)
+    chunks = zerlege_einheiten(einheiten, args.groesse, args.ueberlappung)
 
-        baue_index(chunks, "ai_act_titel", mit_titel=True)
+    print(f"Baue '{args.name}': {len(chunks)} Chunks, Größe {args.groesse}, Überlappung {args.ueberlappung}, mit Titel: {args.mit_titel}")
+    baue_index(chunks, args.name, mit_titel=args.mit_titel)
