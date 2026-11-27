@@ -1,0 +1,99 @@
+# AI-Act-Chatbot
+
+> **Lernprojekt und Prototyp. Keine Rechtsberatung.** Antworten können unvollständig oder falsch sein (siehe [Grenzen](#grenzen)).
+
+Der Chatbot beantwortet Fragen zum EU AI Act (Verordnung (EU) 2024/1689) auf Deutsch. Er sucht zur Frage passende Textstellen im Verordnungstext und lässt Claude nur daraus antworten, jeweils mit Quellenangabe wie (Artikel 5).
+
+## So funktioniert es
+
+1. PDF der Verordnung laden (`ai_act_laden.py`)
+2. Text bereinigen: Kopfzeilen und Marker entfernen
+3. In Einheiten zerlegen: ein Artikel oder ein Anhang je Einheit
+4. In Chunks schneiden: 400 Zeichen, 80 Zeichen Überlappung (`ai_act_chunks.py`)
+5. Jeden Chunk mit einem lokalen Modell in einen Vektor umwandeln (`paraphrase-multilingual-MiniLM-L12-v2`, läuft auf dem eigenen Rechner)
+6. Vektoren in Chroma speichern, einer lokalen Vektordatenbank im Ordner `chroma_db/` (`ai_act_index.py`)
+7. Zu einer Frage die 20 ähnlichsten Chunks suchen
+8. Die 20 Chunks und die Frage an Claude (`claude-haiku-5-5`) schicken. Die Regeln im System-Prompt: nur aus dem Kontext antworten, Quelle nennen, sonst einen festen „weiß ich nicht“-Satz (`ai_act_chat.py`)
+
+## Quelle und Lizenz
+
+- Quelle: [EUR-Lex](https://eur-lex.europa.eu/), Verordnung (EU) 2024/1689, konsolidierte Fassung, Stand 27.07.2026, deutsche Sprachfassung.
+- Lizenz des Verordnungstexts: CC BY 4.0.
+- Änderungen gegenüber dem Original: Der Text wurde aus dem PDF extrahiert, Kopfzeilen und Marker wurden entfernt, er wurde in Artikel und Anhänge zerlegt und in Chunks geschnitten.
+- Der konsolidierte Text hat keine Rechtswirkung. Verbindlich ist nur die im Amtsblatt veröffentlichte Fassung.
+- Der konsolidierte Text enthält keine Erwägungsgründe. Der Chatbot kennt sie deshalb nicht.
+- Das PDF liegt nicht im Repo (`daten/` steht in der `.gitignore`).
+- Eine Lizenz für den Code dieses Repos ist noch nicht festgelegt.
+
+## Installation und Start
+
+Getestet mit Python 3.14.8 unter Windows 11. Die Befehle für andere Systeme habe ich nicht ausprobiert.
+
+1. Repo klonen und hineinwechseln:
+   ```
+   git clone <URL-DES-REPOS>
+   cd ai-act-chatbot
+   ```
+2. Virtuelle Umgebung anlegen, aktivieren und Pakete installieren:
+   ```
+   python -m venv .venv
+   .venv\Scripts\activate
+   pip install -r requirements.txt
+   ```
+   (Unter Linux/macOS: `source .venv/bin/activate`.)
+3. Das PDF von EUR-Lex herunterladen (Deutsch, konsolidierte Fassung vom 27.07.2026), den Ordner `daten/` anlegen und die Datei genau so speichern:
+   ```
+   daten/CELEX_02024R1689-20260727_DE_TXT.pdf
+   ```
+4. `.env` aus der Vorlage anlegen und den eigenen Anthropic-API-Key hinter `ANTHROPIC_API_KEY=` eintragen:
+   ```
+   copy .env.example .env
+   ```
+5. Index bauen (dauert einige Minuten, lädt beim ersten Mal das Embedding-Modell herunter):
+   ```
+   python ai_act_index.py
+   ```
+   Optionen zeigt `python ai_act_index.py --help` (`--name`, `--groesse`, `--ueberlappung`, `--mit-titel`).
+6. Chat starten (`exit` beendet ihn):
+   ```
+   python ai_act_chat.py
+   ```
+7. Optional: Retrieval-Messung mit `python retrieval_test.py`. In der Datei muss vorher die Liste `COLLECTIONS` auf die Collections gesetzt werden, die man gebaut hat.
+
+## Ergebnisse
+
+Gemessen mit 10 Testfragen: Wie oft steht der richtige Artikel unter den ersten 5 bzw. 25 Treffern?
+
+| Collection | Chunk / Überlappung | Hit@5 | Hit@25 |
+|---|---|---|---|
+| `ai_act` (Baseline, im Chat benutzt) | 400 / 80 | 4/10 | 9/10 |
+| `ai_act_250_50` | 250 / 50 | 3/10 | 9/10 |
+| `ai_act_titel` (Überschrift beim Einbetten) | 400 / 80 | 2/10 | 6/10 |
+
+Bei nur 10 Fragen entspricht eine Frage 10 Prozentpunkten. Details und Einordnung: [docs/retrieval-experimente.md](docs/retrieval-experimente.md).
+
+## Grenzen
+
+- Die Suche findet nicht alles. Bei drei von fünf Testfragen fehlte der entscheidende Text unter den 20 Treffern (zum Beispiel Artikel 14), und Claude kann nur aus dem antworten, was es bekommt.
+- Das Chunking trennt mitten im Text, sogar mitten in einem Datum („bis zum 2. De“).
+- Bei der Frage zum Geltungsbeginn nannte Claude ein plausibles, aber falsches Datum (2. August 2027 statt 2. Dezember 2026), obwohl der Regel-Prompt das Raten verbietet. Das falsche Datum wurde vermutlich aus dem davor stehenden Absatz übernommen; belegt ist das nicht. Solche Fehler sind gefährlicher als ein „weiß ich nicht“, weil sie plausibel klingen.
+- Die Messung beruht auf 10 Testfragen und fünf von Hand geprüften Antworten. Das reicht für Tendenzen, nicht für verlässliche Aussagen.
+
+Die fünf geprüften Antworten stehen in [docs/grenzen.md](docs/grenzen.md).
+
+## Datenschutz und Sicherheit
+
+- Der API-Key steht nur in der Datei `.env`. Sie ist in der `.gitignore` ausgeschlossen und gehört nie ins Repo.
+- Bei jeder Frage gehen die Frage und die gefundenen Textstellen an die Anthropic-API. Gib deshalb keine vertraulichen Informationen ein.
+- Das Projekt enthält keine Daten von Arbeitgebern oder Dritten, nur den öffentlichen Verordnungstext.
+
+## Entstehung
+
+Dieses Projekt ist ein Lernprojekt. Ich habe es mit Claude (Anthropic) erarbeitet, das als Lern-Coach eingesetzt war. Die Arbeit war so verteilt:
+
+- **Claude:** hat Konzepte erklärt (RAG, Embeddings, Chunking, Chroma, Claude-API), die Aufgaben gestellt und Hinweise gegeben, die Messmethode (Hit@n mit Testfragen) und die Experimente vorgeschlagen (kleinere Chunks, Überschrift beim Einbetten), Fehler in meinem Code gefunden und meine Auswertungen geprüft. Funktionsgerüste mit Docstrings stammen von Claude. Zwei kleine Probe-Skripte (Chroma-Test, erster API-Aufruf) habe ich vollständig vorgegeben bekommen. Sie sind nicht Teil dieses Repos.
+- **Ich:** habe den Code in diesem Repo selbst geschrieben, ausgeführt und getestet (Laden, Bereinigen, Zerlegen, Chunker, Index, Suche, Chat, Retrieval-Test), die Testfragen formuliert, die Antworten gegen den Verordnungstext geprüft und die Entscheidungen auf Basis eigener Messungen getroffen (400/80 Zeichen, 20 Treffer, Überschrift nicht übernommen).
+- Claudes Annahmen habe ich gegen Messwerte geprüft. Einzelne waren falsch und wurden korrigiert, zum Beispiel zur Rechenzeit des Index-Baus und zum Inhalt des PDFs (keine Erwägungsgründe).
+- Die Struktur dieser README stammt von Claude, die Texte von mir. Dieser Abschnitt wurde von Claude formuliert und von mir übernommen.
+
+Die Antwortqualität wurde nur an 10 Suchfragen und 5 von Hand geprüften Antworten bewertet, nicht systematisch.
