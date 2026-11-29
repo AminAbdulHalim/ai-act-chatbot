@@ -17,10 +17,17 @@ Der Chatbot beantwortet Fragen zum EU AI Act (Verordnung (EU) 2024/1689) auf Deu
 
 ## Quelle und Lizenz
 
-- Quelle: [EUR-Lex](https://eur-lex.europa.eu/), Verordnung (EU) 2024/1689, konsolidierte Fassung, Stand 27.07.2026, deutsche Sprachfassung.
-- Lizenz des Verordnungstexts: CC BY 4.0.
-- Änderungen gegenüber dem Original: Der Text wurde aus dem PDF extrahiert, Kopfzeilen und Marker wurden entfernt, er wurde in Artikel und Anhänge zerlegt und in Chunks geschnitten.
-- Der konsolidierte Text hat keine Rechtswirkung. Verbindlich ist nur die im Amtsblatt veröffentlichte Fassung.
+- **Quelle:** Europäische Union, [EUR-Lex](https://eur-lex.europa.eu/legal-content/DE/TXT/PDF/?uri=CELEX:02024R1689-20260727): Verordnung (EU) 2024/1689 (AI Act), konsolidierte Fassung mit Stand 27.07.2026, deutsche Sprachfassung, CELEX-Nummer 02024R1689-20260727. © European Union.
+- **Lizenz des Verordnungstexts:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Der Text wird hier mit Namensnennung der Quelle weiterverwendet (siehe oben).
+- **Änderungen:** Die Änderungen am Text stammen von mir, nicht von der Europäischen Union. Ich habe
+  - den Text aus dem PDF extrahiert,
+  - Leerzeilen, Leerzeichen an den Zeilenrändern, die Seitenkopfzeilen und die Markerzeilen (▼ und ►) entfernt,
+  - Wörter wieder zusammengesetzt, die am Zeilenende getrennt waren (weiche Trennstriche),
+  - den Text in Artikel und Anhänge zerlegt und bei jeder Einheit das zugehörige Kapitel und den Abschnitt als Zusatzinformation gespeichert,
+  - die Einheiten in Chunks von 400 Zeichen mit 80 Zeichen Überlappung geschnitten.
+
+  Inhaltlich habe ich nichts umformuliert oder ergänzt.
+- **Verbindlichkeit:** Der konsolidierte Text hat keine Rechtswirkung. Verbindlich ist nur die im Amtsblatt der Europäischen Union veröffentlichte Fassung.
 - Der konsolidierte Text enthält keine Erwägungsgründe. Der Chatbot kennt sie deshalb nicht.
 - Das PDF liegt nicht im Repo (`daten/` steht in der `.gitignore`).
 - Eine Lizenz für den Code dieses Repos ist noch nicht festgelegt.
@@ -45,10 +52,11 @@ Getestet mit Python 3.14.8 unter Windows 11. Die Befehle für andere Systeme hab
    Meldet Windows, dass `python` nicht gefunden wird (oder öffnet sich der Microsoft Store), ist nur ein Platzhalter des Stores hinterlegt. Nimm dann `py -m venv .venv` statt `python -m venv .venv`. Die übrigen Befehle bleiben gleich.
 
    (Unter Linux/macOS: `source .venv/bin/activate`.)
-3. Das PDF von EUR-Lex herunterladen (Deutsch, konsolidierte Fassung vom 27.07.2026), den Ordner `daten/` anlegen und die Datei genau so speichern:
+3. Das PDF von EUR-Lex herunterladen ([Direktlink](https://eur-lex.europa.eu/legal-content/DE/TXT/PDF/?uri=CELEX:02024R1689-20260727), Deutsch, konsolidierte Fassung vom 27.07.2026) und den Ordner `daten/` anlegen. Die Datei muss in `daten/` genau diesen Namen tragen:
    ```
    daten/CELEX_02024R1689-20260727_DE_TXT.pdf
    ```
+   Die heruntergeladene Datei heißt anders, du musst sie also umbenennen. Die Skripte suchen nur unter diesem Namen und brechen sonst mit einer Fehlermeldung ab.
 4. `.env` aus der Vorlage anlegen:
    ```
    copy .env.example .env
