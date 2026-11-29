@@ -30,7 +30,7 @@ Der Chatbot beantwortet Fragen zum EU AI Act (Verordnung (EU) 2024/1689) auf Deu
 - **Verbindlichkeit:** Der konsolidierte Text hat keine Rechtswirkung. Verbindlich ist nur die im Amtsblatt der Europäischen Union veröffentlichte Fassung.
 - Der konsolidierte Text enthält keine Erwägungsgründe. Der Chatbot kennt sie deshalb nicht.
 - Das PDF liegt nicht im Repo (`daten/` steht in der `.gitignore`).
-- Eine Lizenz für den Code dieses Repos ist noch nicht festgelegt.
+- **Lizenz des Codes:** [MIT](LICENSE), © 2026 Amin Abdul Halim. Sie gilt nur für den Code in diesem Repo und nicht für den Verordnungstext. Für den Verordnungstext gilt weiterhin CC BY 4.0 (siehe oben).
 
 ## Installation und Start
 
