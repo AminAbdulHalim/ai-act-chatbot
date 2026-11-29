@@ -2,7 +2,7 @@
 
 > **Lernprojekt und Prototyp. Keine Rechtsberatung.** Antworten können unvollständig oder falsch sein (siehe [Grenzen](#grenzen)).
 
-Der Chatbot beantwortet Fragen zum EU AI Act (Verordnung (EU) 2024/1689) auf Deutsch. Er sucht zur Frage passende Textstellen im Verordnungstext und lässt Claude nur daraus antworten, jeweils mit Quellenangabe wie (Artikel 5).
+Der Chatbot beantwortet Fragen zum EU AI Act (Verordnung (EU) 2024/1689) auf Deutsch. Er sucht zur Frage passende Textstellen im Verordnungstext und lässt Claude nur daraus antworten. Die Antwort soll die Quelle nennen, zum Beispiel (Artikel 5). Findet der Bot nichts Passendes, gibt er stattdessen einen festen „weiß ich nicht“-Satz ohne Quelle aus.
 
 ## So funktioniert es
 
@@ -145,7 +145,7 @@ Die fünf geprüften Antworten stehen in [docs/grenzen.md](docs/grenzen.md).
 Dieses Projekt ist ein Lernprojekt. Ich habe es mit Claude (Anthropic) erarbeitet, das als Lern-Coach eingesetzt war. Die Arbeit war so verteilt:
 
 - **Claude:** hat Konzepte erklärt (RAG, Embeddings, Chunking, Chroma, Claude-API), die Aufgaben gestellt und Hinweise gegeben, die Messmethode (Hit@n mit Testfragen) und die Experimente vorgeschlagen (kleinere Chunks, Überschrift beim Einbetten), Fehler in meinem Code gefunden und meine Auswertungen geprüft. Funktionsgerüste mit Docstrings stammen von Claude. Zwei kleine Probe-Skripte (Chroma-Test, erster API-Aufruf) habe ich vollständig vorgegeben bekommen. Sie sind nicht Teil dieses Repos.
-- **Ich:** habe den Code in diesem Repo selbst geschrieben, ausgeführt und getestet (Laden, Bereinigen, Zerlegen, Chunker, Index, Suche, Chat, Retrieval-Test), die Testfragen formuliert, die Antworten gegen den Verordnungstext geprüft und die Entscheidungen auf Basis eigener Messungen getroffen (400/80 Zeichen, 20 Treffer, Überschrift nicht übernommen).
+- **Ich:** habe den Code in diesem Repo selbst geschrieben, ausgeführt und getestet (Laden, Bereinigen, Zerlegen, Chunker, Index, Suche, Chat, Retrieval-Test), die Testfragen formuliert, die Antworten gegen den Verordnungstext geprüft und die Entscheidungen getroffen. Gemessen habe ich nur zwei davon: Die Überschrift habe ich nicht übernommen, weil Hit@25 von 9/10 auf 6/10 sank, und bei 400/80 gegen 250/50 ergab die Messung keinen klaren Sieger. Die 20 Treffer waren eine Annahme und keine Messung (Hit@20 war 7/10, Hit@25 9/10).
 - Claudes Annahmen habe ich gegen Messwerte geprüft. Einzelne waren falsch und wurden korrigiert, zum Beispiel zur Rechenzeit des Index-Baus und zum Inhalt des PDFs (keine Erwägungsgründe).
 - Die Struktur dieser README stammt von Claude, die Texte von mir. Dieser Abschnitt wurde von Claude formuliert und von mir übernommen.
 
