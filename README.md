@@ -86,11 +86,50 @@ Gemessen mit 10 Testfragen: Wie oft steht der richtige Artikel unter den ersten 
 
 Bei nur 10 Fragen entspricht eine Frage 10 Prozentpunkten. Details und Einordnung: [docs/retrieval-experimente.md](docs/retrieval-experimente.md).
 
+## Beispiel
+
+Zwei echte Ausgaben von `python ai_act_chat.py`, unverändert kopiert (nur die eingetippte Frage steht hinter `Frage:`).
+
+Eine Antwort, die funktioniert:
+
+```
+Frage: Wie hoch können die Strafen sein, wenn ich verbotene KI einsetze?
+
+Bei Missachtung des Verbots verbotener KI-Praktiken (Artikel 5) können Geldbußen von bis zu 35 000 000 EUR verhängt werden. Bei Unternehmen können es bis zu 7 % des gesamten weltweiten Jahresumsatzes des vorangegangenen Geschäftsjahres sein. Maßgeblich ist jeweils der höhere Betrag (Artikel 99).
+
+Für Organe, Einrichtungen und sonstige Stellen der Union gilt laut den bereitgestellten Textstellen eine Obergrenze von 1 500 000 EUR (Artikel 100).
+
+Die Textstellen enthalten keine Angaben dazu, wie sich die Strafe im Einzelfall bemisst. Dies ist keine Rechtsberatung. Bei konkreten Fragen zu Ihrer Situation sollten Sie sich an einen Rechtsanwalt wenden.
+
+Von Claude genannt: Artikel 99, Artikel 100, Artikel 5
+Weitere gefundene Stellen: Artikel 44, Artikel 3, Artikel 79, Artikel 36, Artikel 113, Artikel 6, Artikel 56, Artikel 2, Artikel 57, Artikel 54, Artikel 90, Artikel 95, ANHANG IV
+[stop_reason: end_turn, Ausgabe-Tokens: 896]
+```
+
+Die Zahlen stimmen mit Artikel 99 Absatz 3 überein. Die Antwort ist trotzdem unvollständig: Die Regel für KMU (Artikel 99 Absatz 6, dort gilt der jeweils niedrigere Betrag) fehlt.
+
+Eine Antwort, die die Grenze zeigt:
+
+```
+Frage: Ab wann gilt der AI Act?
+
+Dazu finde ich in den bereitgestellten Textstellen des EU AI Act keine Antwort.
+
+Von Claude genannt: -
+Weitere gefundene Stellen: Artikel 111, Artikel 79, Artikel 75, Artikel 54, Artikel 44, ANHANG XII, Artikel 80, Artikel 56, Artikel 3, Artikel 66, Artikel 112, Artikel 57, Artikel 6, Artikel 52, Artikel 92
+[stop_reason: end_turn, Ausgabe-Tokens: 825]
+```
+
+Die Antwort steht im Text (Artikel 113: „Sie gilt ab dem 2. August 2026“), aber Artikel 113 ist nicht unter den gefundenen Stellen. Claude kann nur aus dem antworten, was es bekommt, und gibt hier den festen Satz aus. Die Grenze liegt also bei der Suche, nicht bei Claude.
+
+Bei gleicher Frage können die Ausgaben abweichen. Die Antwort auf die Strafen-Frage hat zum Beispiel bei einem früheren Lauf Artikel 100 nicht genannt.
+
 ## Grenzen
 
 - Die Suche findet nicht alles. Bei drei von fünf Testfragen fehlte der entscheidende Text unter den 20 Treffern (zum Beispiel Artikel 14), und Claude kann nur aus dem antworten, was es bekommt.
 - Das Chunking trennt mitten im Text, sogar mitten in einem Datum („bis zum 2. De“).
 - Bei der Frage zum Geltungsbeginn nannte Claude ein plausibles, aber falsches Datum (2. August 2027 statt 2. Dezember 2026), obwohl der Regel-Prompt das Raten verbietet. Das falsche Datum wurde vermutlich aus dem davor stehenden Absatz übernommen; belegt ist das nicht. Solche Fehler sind gefährlicher als ein „weiß ich nicht“, weil sie plausibel klingen.
+- Beim Geltungsbeginn entscheidet die Formulierung der Frage über das Ergebnis: Die lange Frage „Ab wann gelten die Regeln, und gibt es mehr Zeit für KI, die schon auf dem Markt ist?“ ergab ein falsches Datum, die kurze Frage „Ab wann gilt der AI Act?“ ein „weiß ich nicht“. In beiden Fällen fehlt Artikel 113 unter den Treffern. Belegt ist das nur an diesen zwei Fragen, nicht systematisch.
 - Die Messung beruht auf 10 Testfragen und fünf von Hand geprüften Antworten. Das reicht für Tendenzen, nicht für verlässliche Aussagen.
 
 Die fünf geprüften Antworten stehen in [docs/grenzen.md](docs/grenzen.md).
