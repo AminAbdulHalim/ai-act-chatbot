@@ -31,7 +31,7 @@ Getestet mit Python 3.14.8 unter Windows 11. Die Befehle für andere Systeme hab
 
 1. Repo klonen und hineinwechseln:
    ```
-   git clone <URL-DES-REPOS>
+   git clone https://github.com/AminAbdulHalim/ai-act-chatbot
    cd ai-act-chatbot
    ```
 2. Virtuelle Umgebung anlegen, aktivieren und Pakete installieren:
@@ -40,19 +40,25 @@ Getestet mit Python 3.14.8 unter Windows 11. Die Befehle für andere Systeme hab
    .venv\Scripts\activate
    pip install -r requirements.txt
    ```
+   Die Installation der Pakete braucht Geduld (Zeitangabe bei Schritt 5).
+
+   Meldet Windows, dass `python` nicht gefunden wird (oder öffnet sich der Microsoft Store), ist nur ein Platzhalter des Stores hinterlegt. Nimm dann `py -m venv .venv` statt `python -m venv .venv`. Die übrigen Befehle bleiben gleich.
+
    (Unter Linux/macOS: `source .venv/bin/activate`.)
 3. Das PDF von EUR-Lex herunterladen (Deutsch, konsolidierte Fassung vom 27.07.2026), den Ordner `daten/` anlegen und die Datei genau so speichern:
    ```
    daten/CELEX_02024R1689-20260727_DE_TXT.pdf
    ```
-4. `.env` aus der Vorlage anlegen und den eigenen Anthropic-API-Key hinter `ANTHROPIC_API_KEY=` eintragen:
+4. `.env` aus der Vorlage anlegen:
    ```
    copy .env.example .env
    ```
-5. Index bauen (dauert einige Minuten, lädt beim ersten Mal das Embedding-Modell herunter):
+   Öffne die neue Datei `.env` und ersetze den Platzhalter `DEIN_KEY_HIER` durch deinen eigenen Anthropic-API-Key (den bekommst du in der Anthropic-Konsole). Danach muss die Datei gespeichert sein, sonst findet das Programm den Key nicht. Die Zeile sieht am Ende so aus: `ANTHROPIC_API_KEY=sk-ant-...`. Die `.env` gehört nie ins Repo und darf nicht weitergegeben werden, sie steht aus diesem Grund in der `.gitignore`.
+5. Index bauen (lädt beim ersten Mal das Embedding-Modell herunter):
    ```
    python ai_act_index.py
    ```
+   **Dauer:** Installation (Schritt 2) und Indexbau zusammen haben auf meinem Rechner etwa 15 Minuten gedauert. Das ist ein Messwert von meinem Rechner, bei dir kann es anders sein. Die erste Installation ohne Cache dauert länger, weil alle Pakete und das Embedding-Modell erst heruntergeladen werden.
    Optionen zeigt `python ai_act_index.py --help` (`--name`, `--groesse`, `--ueberlappung`, `--mit-titel`).
 6. Chat starten (`exit` beendet ihn):
    ```
