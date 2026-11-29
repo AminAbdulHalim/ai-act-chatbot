@@ -56,7 +56,7 @@ Getestet mit Python 3.14.8 unter Windows 11. Die Befehle für andere Systeme hab
    ```
    daten/CELEX_02024R1689-20260727_DE_TXT.pdf
    ```
-   Die heruntergeladene Datei heißt anders, du musst sie also umbenennen. Die Skripte suchen nur unter diesem Namen und brechen sonst mit einer Fehlermeldung ab.
+   Die heruntergeladene Datei heißt bei mir `CL2024R1689DE0010020.0001.3bi_cp 1..1.pdf`. Du musst sie also in `CELEX_02024R1689-20260727_DE_TXT.pdf` umbenennen. Die Skripte suchen nur unter diesem Namen und brechen sonst mit einer Fehlermeldung ab.
 4. `.env` aus der Vorlage anlegen:
    ```
    copy .env.example .env
