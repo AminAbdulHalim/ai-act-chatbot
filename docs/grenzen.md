@@ -18,6 +18,12 @@ Fünf Fragen in Alltagssprache an `ai_act_chat.py` (Collection `ai_act`, 20 Tref
 - **Frage 4:** Laut Artikel 113 gilt die Verordnung ab dem 2. August 2026; Artikel 113 war nicht unter den Treffern. Laut Artikel 111 Absatz 4 gilt für Artikel 50 Absatz 2 der **2. Dezember 2026**, nicht der 2. August 2027. Das gefundene Textstück endet mitten im Datum („bis zum 2. De“). Claude schrieb trotzdem ein Datum, vermutlich vom davor stehenden „2. August 2027“ (Absatz 3) übernommen.
 - **Frage 5:** Der AI Act nennt kein deutsches Durchführungsgesetz und keine konkrete deutsche Behörde. Claude gibt hier ehrlich den festen Satz aus.
 
+## Geltungsbeginn: zwei Fragen, zwei Ergebnisse
+
+Die lange Frage „Ab wann gelten die Regeln, und gibt es mehr Zeit für KI, die schon auf dem Markt ist?“ ist Frage 4. Claude schrieb, ein allgemeiner Geltungsbeginn stehe nicht im Kontext, nannte aber für die Übergangsfrist zu Artikel 50 Absatz 2 ein falsches Datum (2. August 2027 statt 2. Dezember 2026). Auf die kurze Frage „Ab wann gilt der AI Act?“ (nicht Teil der fünf Fragen, Ausgabe in der README unter „Beispiel“) antwortete der Bot: „Dazu finde ich in den bereitgestellten Textstellen des EU AI Act keine Antwort.“ In beiden Fällen fehlte Artikel 113 unter den Treffern.
+
+Für die Nutzung heißt das: Ein „weiß ich nicht“ heißt nicht immer, dass der Verordnungstext dazu nichts sagt. Bei Frage 2 (Artikel 14) und beim Geltungsbeginn (Artikel 113) steht die Antwort im Text, aber der Artikel war nicht unter den Treffern; bei Frage 5 war das „weiß ich nicht“ dagegen berechtigt. Ein genanntes Datum sollte man im Originaltext nachprüfen. Nicht ableiten lässt sich, dass kurze Fragen sicherer sind als lange oder wie oft solche Fehler vorkommen: Die beiden Fragen sind inhaltlich nicht gleich, und es ist eine Stichprobe, keine Quote.
+
 ## Einordnung
 
 Die größte Grenze liegt bei der Suche: In den Fragen 2, 3 und 4 war der entscheidende Text (Artikel 14, Artikel 5 Buchstabe c, Artikel 113) nicht unter den 20 Treffern, und Claude kann nur aus dem antworten, was es bekommt. Dazu kommt das Chunking: Bei 400 Zeichen werden Absätze und sogar Datumsangaben mittendrin getrennt, wie das „2. De“ in Frage 4 zeigt. Claude hält sich meistens an die Regeln (Frage 5 ist ein sauberes „weiß ich nicht“), macht aber in Frage 4 einen Fehler: Es nennt ein Datum, obwohl es den Abbruch selbst bemerkt hat. Die gefährlichste Fehlerart ist deshalb nicht das „weiß ich nicht“, sondern eine Antwort, die plausibel klingt und ein falsches Datum enthält.
