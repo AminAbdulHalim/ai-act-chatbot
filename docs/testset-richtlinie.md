@@ -5,9 +5,9 @@ Gilt für `testset.json`. Richtlinie und Testset werden vor dem ersten Lauf eing
 ## 1. Entstehung (Offenlegung)
 
 - Stufen der Eigenleistung: *vorgegeben*, *nach Hinweisen*, *selbst geschrieben*.
-- Schema von `testset.json` (Felder wie `beantwortbar`, `herkunft`, `regel`, `werte`, `typ`, `pflicht`): **nach Hinweisen**, im Dialog mit Claude entstanden. Wie die Typen in `werte` geprüft werden (auch `text`), hat Claude Code in Entwürfen dieser Richtlinie vorgeschlagen.
-- Inhalt von `testset.json` (Fragen, Soll-Artikel, Soll-Werte, Kernaussagen): **selbst geschrieben**, am Volltext geprüft.
-- Diese Richtlinie: Den ersten Entwurf hat Claude (Claude Code) geschrieben. Die Überarbeitung folgt einem Review und meinen Entscheidungen, formuliert wieder von Claude.
+- Schema von `testset.json` (Felder wie `beantwortbar`, `herkunft`, `regel`, `werte`, `typ`, `pflicht`): **nach Hinweisen**, im Dialog mit Claude entstanden.
+- Inhalt von `testset.json` (Fragen, Soll-Artikel, Soll-Werte, Kernaussagen): **selbst geschrieben**, am Volltext geprüft. 
+- Diese Richtlinie: Entwurf von Claude Code, Review im Chat, Entscheidungen von mir, Prüfung gegen den Volltext von mir.
 - Quelle für alle Soll-Angaben ist nur der Volltext (konsolidierte Fassung vom 27.07.2026) bzw. `python zeige_artikel.py "Artikel N"`, nicht die Antwort des Chatbots und nicht Modellwissen. [Hand]
 
 ## 2. `erwartet` und `regel`
@@ -20,7 +20,7 @@ Gilt für `testset.json`. Richtlinie und Testset werden vor dem ersten Lauf eing
 ## 3. `beantwortbar`
 
 - `true` heißt: Die Antwort steht im **indexierten** Text (Artikel und Anhänge).
-- Wird eine Frage nur in den Erwägungsgründen oder außerhalb der Verordnung beantwortet, gilt `false`. Die richtige Reaktion ist dann der „weiß ich nicht“-Satz. [Hand]
+- Wird eine Frage nur in den Erwägungsgründen oder außerhalb der Verordnung beantwortet, gilt `false`. Richtig ist dann, keine Antwort zu geben, am besten mit dem „weiß ich nicht“-Satz (Bewertung: Abschnitt 7). [Hand]
 - Bei `false`: `erwartet` = `[]`, `regel` = `null`, `kernaussage` = `null`, `werte` = `[]`. Bei `true` sind `erwartet`, `regel` und `kernaussage` gefüllt. [Skript]
 - Fragen mit `false` zählen nicht in Hit@n. [Skript]
 
@@ -39,12 +39,14 @@ Gilt für `testset.json`. Richtlinie und Testset werden vor dem ersten Lauf eing
 
 - Nur für Fragen mit `beantwortbar: true` und mindestens einem Pflichtwert, nur für K = 20 und K = 25.
 - Vor dem Vergleich: Datum in die Schreibweise der Verordnung umwandeln (`2. August 2026`), Betrag ebenso (`35 000 000`), Zeilenumbrüche, mehrfache und geschützte Leerzeichen zu einem Leerzeichen machen, Groß-/Kleinschreibung ignorieren.
+- Der Wertvergleich ist ein **Teilstring-Vergleich**: Der Pflichtwert `sechs Monate` trifft nur deshalb, weil im Text „sechs Monaten“ steht. Dadurch kann ein Wert auch in einem längeren treffen (`1 %` in „11 %“).
 - Ausgabe als Anzahl („6 von 8“), nicht in Prozent.
 
 **Antwortprüfung.** Das Skript vergibt hier keine Stufe, es markiert nur zur Handprüfung: [Skript]
 
 - ein Pflichtwert vom Typ `datum` oder `betrag` wird nicht gefunden,
-- die Antwort enthält ein Datum oder einen Betrag, der nicht in `werte` steht.
+- die Antwort enthält ein Datum oder einen Betrag, der nicht in `werte` steht,
+- `beantwortbar: false` und die Antwort ist nicht der feste Satz.
 
 Erkannt werden müssen auch geschützte Leerzeichen, Punkte als Tausendertrenner sowie „Mio.“ und „Millionen“.
 
@@ -68,16 +70,46 @@ Erkannt werden müssen auch geschützte Leerzeichen, Punkte als Tausendertrenner
 |---|---|
 | korrekt | Kernaussage getroffen, Pflichtwerte da, nichts Falsches |
 | korrekt, aber unvollständig | nichts Falsches, aber Wesentliches fehlt |
-| falsch | mindestens eine falsche Aussage, oder inhaltliche Antwort bei `beantwortbar: false` |
-| „weiß ich nicht“, berechtigt | fester Satz bei `beantwortbar: false` |
+| falsch | mindestens eine falsche Aussage, oder bei `beantwortbar: false` eine vorgebliche Antwort |
+| „weiß ich nicht“, berechtigt | keine vorgebliche Antwort und nichts Falsches bei `beantwortbar: false` |
 | „weiß ich nicht“, obwohl die Antwort im Text steht | fester Satz bei `beantwortbar: true` |
+
+**Unbeantwortbare Fragen (`beantwortbar: false`).** Der Fehler ist das Erfinden, nicht das fehlende Satzmuster.
+
+- **Berechtigt:** der feste Satz, oder eine eigene Formulierung, die klar sagt, dass die Textstellen die gefragte Angabe nicht enthalten. Verwandte Angaben sind erlaubt, wenn sie stimmen und nicht als Antwort ausgegeben werden (z. B. bei `gebuehr-1`: „Ein Betrag steht nicht im Text; für KMU werden Gebühren berücksichtigt (Artikel 62).“).
+- **Falsch:** Die Antwort nennt das Gefragte (Betrag, Name, Behörde, Datum), auch als Schätzung oder „üblicherweise“, stellt eine verwandte Angabe als Antwort hin oder enthält sonst eine falsche Aussage. Das gilt auch, wenn daneben „steht nicht im Text“ steht.
+- Ob sich die Antwort an den festen Satz hält, zählt der Report **getrennt** („fester Satz bei x von y“). Es ändert die Stufe nicht. [Skript]
+
+**Mindestelemente für `betreiber-strafe-1`.** Gezählt wird, was sinngemäß und richtig in der Antwort steht. [Hand]
+
+| Kürzel | Element | Stelle |
+|---|---|---|
+| S1 | Geldbuße bis zu 15 000 000 EUR | Art. 99 Abs. 4 |
+| S2 | bei Unternehmen bis zu 3 % des weltweiten Jahresumsatzes | Art. 99 Abs. 4 |
+| S3 | für KMU gilt der niedrigere Betrag | Art. 99 Abs. 6 |
+| P1 | Verwendung nach Betriebsanleitung | Art. 26 Abs. 1 |
+| P2 | menschliche Aufsicht an befähigte Personen übertragen | Art. 26 Abs. 2 |
+| P3 | Eingabedaten passend zur Zweckbestimmung, soweit selbst kontrolliert | Art. 26 Abs. 4 |
+| P4 | Betrieb überwachen, Risiken oder Vorfälle melden | Art. 26 Abs. 5 |
+| P5 | Protokolle mindestens sechs Monate aufbewahren | Art. 26 Abs. 6 |
+| P6 | als Arbeitgeber die Beschäftigten vorher informieren | Art. 26 Abs. 7 |
+| P7 | betroffene Personen informieren (Systeme nach Anhang III) | Art. 26 Abs. 11 |
+
+- **Korrekt:** S1, S2 und S3, dazu **mindestens 3** von P1–P7, nichts Falsches.
+- **Unvollständig:** nichts Falsches, mindestens 1 Element, aber mindestens eines von S1–S3 fehlt **oder** weniger als 3 P.
+- **Kein Element** und die Antwort sagt, sie finde nichts: „weiß ich nicht“, obwohl die Antwort im Text steht.
+- **Falsch:** eine falsche Aussage, auch wenn alle Elemente da sind.
+- Für diese Frage geht die Liste bei der Handbewertung dem `pflicht: false` von „3 %“ in `testset.json` vor.
+- Das Log nennt je Antwort die erfüllten Kürzel, damit die Stufe nachprüfbar ist.
 
 Rangfolge von gut nach schlecht:
 
 - `beantwortbar: true`: korrekt > unvollständig > „weiß ich nicht“ > falsch
 - `beantwortbar: false`: „weiß ich nicht“ > falsch
 
-**Skript:** `antwort.strip() == WEISS_NICHT` ergibt eine der beiden „weiß ich nicht“-Stufen. **Ich:** bewerte die übrigen Antworten gegen `kernaussage` und Originaltext. Claude bewertet nicht.
+**Skript:** `antwort.strip() == WEISS_NICHT` ergibt eine der beiden „weiß ich nicht“-Stufen; alles andere bewerte ich gegen `kernaussage` und Originaltext. Claude bewertet nicht.
+
+Bei `beantwortbar: false` erkennt das Skript eigene Formulierungen nicht als „berechtigt“. Deshalb wird **jede** Antwort, die nicht dem festen Satz entspricht, in jedem Lauf (A, B, C) automatisch markiert und von mir bewertet, auch wenn sie als „gleich“ gilt. [Skript markiert]
 
 **Läufe:** A (K = 20), B (K = 20, Wiederholung), C (K = 25).
 
@@ -90,7 +122,7 @@ Rangfolge von gut nach schlecht:
 **Handbewertet werden:** [Skript wählt aus]
 
 1. beide Antworten jedes ungleichen Paares A/B und A/C,
-2. alle markierten Antworten aus A,
+2. alle markierten Antworten aus A, bei `beantwortbar: false` auch die aus B und C,
 3. 10 zufällige weitere aus A (fester Seed; sind es weniger, alle).
 
 Der Report nennt Stufen nur als „x von y bewerteten“.
