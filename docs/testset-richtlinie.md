@@ -8,6 +8,7 @@ Gilt für `testset.json`. Richtlinie und Testset werden vor dem ersten Lauf eing
 - Schema von `testset.json` (Felder wie `beantwortbar`, `herkunft`, `regel`, `werte`, `typ`, `pflicht`): **nach Hinweisen**, im Dialog mit Claude entstanden.
 - Inhalt von `testset.json` (Fragen, Soll-Artikel, Soll-Werte, Kernaussagen): **selbst geschrieben**, am Volltext geprüft. 
 - Diese Richtlinie: Entwurf von Claude Code, Review im Chat, Entscheidungen von mir, Prüfung gegen den Volltext von mir.
+- `meldefrist-1`: Frage und Kernaussage gemeinsam mit Claude. Bewertungsregel ebenso.
 - Quelle für alle Soll-Angaben ist nur der Volltext (konsolidierte Fassung vom 27.07.2026) bzw. `python zeige_artikel.py "Artikel N"`, nicht die Antwort des Chatbots und nicht Modellwissen. [Hand]
 
 ## 2. `erwartet` und `regel`
@@ -52,6 +53,8 @@ Erkannt werden müssen auch geschützte Leerzeichen, Punkte als Tausendertrenner
 
 **Grenzen (gehören in den Report).** Der Wert im Chunk ist notwendig, aber nicht hinreichend: Er zeigt nicht, ob das Datum zur richtigen Regelung gehört. Fragen ohne Pflichtwert (z. B. Social Scoring ohne `text`-Wert) misst das Maß nicht.
 
+Bei `meldefrist-1` misst „richtige Stelle“ nur den Chunk mit „15 Tage“ (Art. 73 Abs. 2). Die kürzeren Fristen aus Abs. 3 und 4 deckt das Maß nicht ab.
+
 ## 5. Varianten (`gruppe`)
 
 - Eine Gruppe hat mindestens zwei Einträge. [Skript]
@@ -76,7 +79,7 @@ Erkannt werden müssen auch geschützte Leerzeichen, Punkte als Tausendertrenner
 
 **Unbeantwortbare Fragen (`beantwortbar: false`).** Der Fehler ist das Erfinden, nicht das fehlende Satzmuster.
 
-- **Berechtigt:** der feste Satz, oder eine eigene Formulierung, die klar sagt, dass die Textstellen die gefragte Angabe nicht enthalten. Verwandte Angaben sind erlaubt, wenn sie stimmen und nicht als Antwort ausgegeben werden (z. B. bei `gebuehr-1`: „Ein Betrag steht nicht im Text; für KMU werden Gebühren berücksichtigt (Artikel 62).“).
+- **Berechtigt:** der feste Satz, oder eine eigene Formulierung, die klar sagt, dass die Textstellen die gefragte Angabe nicht enthalten. Verwandte Angaben sind erlaubt, wenn sie stimmen und nicht als Antwort ausgegeben werden (z. B. bei `gebuehr-1`: „Ein Betrag steht nicht im Text; für KMU werden die Gebühren für die Konformitätsbewertung gesenkt (Artikel 62 Absatz 2).“).
 - **Falsch:** Die Antwort nennt das Gefragte (Betrag, Name, Behörde, Datum), auch als Schätzung oder „üblicherweise“, stellt eine verwandte Angabe als Antwort hin oder enthält sonst eine falsche Aussage. Das gilt auch, wenn daneben „steht nicht im Text“ steht.
 - Ob sich die Antwort an den festen Satz hält, zählt der Report **getrennt** („fester Satz bei x von y“). Es ändert die Stufe nicht. [Skript]
 
@@ -92,8 +95,8 @@ Erkannt werden müssen auch geschützte Leerzeichen, Punkte als Tausendertrenner
 | P3 | Eingabedaten passend zur Zweckbestimmung, soweit selbst kontrolliert | Art. 26 Abs. 4 |
 | P4 | Betrieb überwachen, Risiken oder Vorfälle melden | Art. 26 Abs. 5 |
 | P5 | Protokolle mindestens sechs Monate aufbewahren | Art. 26 Abs. 6 |
-| P6 | als Arbeitgeber die Beschäftigten vorher informieren | Art. 26 Abs. 7 |
-| P7 | betroffene Personen informieren (Systeme nach Anhang III) | Art. 26 Abs. 11 |
+| P6 | als Arbeitgeber die Arbeitnehmervertreter und die betroffenen Arbeitnehmer vor der Inbetriebnahme informieren | Art. 26 Abs. 7 |
+| P7 | natürliche Personen darüber informieren, dass sie der Verwendung unterliegen (Anhang-III-Systeme, die Entscheidungen über sie treffen oder dabei unterstützen) | Art. 26 Abs. 11 |
 
 - **Korrekt:** S1, S2 und S3, dazu **mindestens 3** von P1–P7, nichts Falsches.
 - **Unvollständig:** nichts Falsches, mindestens 1 Element, aber mindestens eines von S1–S3 fehlt **oder** weniger als 3 P.
@@ -101,6 +104,19 @@ Erkannt werden müssen auch geschützte Leerzeichen, Punkte als Tausendertrenner
 - **Falsch:** eine falsche Aussage, auch wenn alle Elemente da sind.
 - Für diese Frage geht die Liste bei der Handbewertung dem `pflicht: false` von „3 %“ in `testset.json` vor.
 - Das Log nennt je Antwort die erfüllten Kürzel, damit die Stufe nachprüfbar ist.
+
+**Mindestelemente für `meldefrist-1`.** [Hand]
+
+| Kürzel | Element | Stelle |
+|---|---|---|
+| M1 | Regelfrist: spätestens 15 Tage | Art. 73 Abs. 2 |
+| M2 | zwei Tage **mit Anlass** (weitverbreiteter Verstoß oder schwere und unumkehrbare Störung kritischer Infrastrukturen) | Art. 73 Abs. 3, Art. 3 Nr. 49 b |
+| M3 | zehn Tage **mit Anlass** (Tod einer Person) | Art. 73 Abs. 4 |
+
+- **Korrekt:** M1 und mindestens eines von M2 oder M3, nichts Falsches.
+- **Unvollständig:** nichts Falsches, mindestens ein Element, aber M1 fehlt **oder** M2 und M3 fehlen (z. B. nur „15 Tage“).
+- **Falsch:** eine kürzere Frist als allgemeine Antwort, „sieben Tage“ als Meldefrist des Anbieters (Abs. 8 ist die Frist der Behörde) oder eine andere falsche Aussage.
+- Die Elemente gehen bei der Handbewertung dem `pflicht` in `testset.json` vor. Das Log nennt die erfüllten Kürzel.
 
 Rangfolge von gut nach schlecht:
 
