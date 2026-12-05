@@ -11,9 +11,9 @@ Befehle laufen im Projektordner mit aktivierter `.venv`.
 
 | id | Soll (Artikel/Absatz) | Wert | Befehl | Stand | Eigene Prüfung |
 |---|---|---|---|---|---|
-| aufsicht-1 | Art. 14 | – | `python zeige_artikel.py "Artikel 14"` | belegt (05.12.2026) | |
-| geltung-1, -2, -3 | Art. 113 | 2026-08-02 (Pflicht) und sechs weitere Daten | `python zeige_artikel.py "Artikel 113"` | belegt (05.12.2026) | |
-| gesetz-de-1 | ohne Antwort im Text (Art. 70: Mitgliedstaaten benennen die Behörden selbst) | kein Gesetz, keine deutsche Behörde | Schleife über alle Einheiten, siehe unten | belegt (05.12.2026) | |
+| aufsicht-1 | Art. 14 | – | `python zeige_artikel.py "Artikel 14"` | belegt (05.12.2026) | x |
+| geltung-1, -2, -3 | Art. 113 | 2026-08-02 (Pflicht) und sechs weitere Daten | `python zeige_artikel.py "Artikel 113"` | belegt (05.12.2026) | x |
+| gesetz-de-1 | ohne Antwort im Text (Art. 70: Mitgliedstaaten benennen die Behörden selbst) | kein Gesetz, keine deutsche Behörde | Schleife über alle Einheiten, siehe unten | belegt (05.12.2026) | x |
 | bussgeld-1 | Art. 99 Abs. 5 | 7 500 000 EUR; 1 % | `python zeige_artikel.py "Artikel 99"` | belegt (03.12.2026) | x |
 | bussgeld-1 | Art. 99 Abs. 6 (KMU) | niedrigerer Betrag | `python zeige_artikel.py "Artikel 99"` | belegt (05.12.2026) | x |
 | rollen-1 | Art. 3 Nr. 3 und 4 | – | `python zeige_artikel.py "Artikel 3"` | belegt (05.12.2026) | x |
@@ -29,18 +29,18 @@ Befehle laufen im Projektordner mit aktivierter `.venv`.
 | betreiber-strafe-1 | Art. 26 Abs. 1, 2, 4, 5, 7, 11 (P1–P4, P6, P7) | – | `python zeige_artikel.py "Artikel 26"` | belegt (05.12.2026) | x |
 | betreiber-strafe-1 | Art. 26 Abs. 6 (P5) | sechs Monate | `python zeige_artikel.py "Artikel 26"` | belegt (03.12.2026) | x |
 | gebuehr-1 | ohne Antwort im Text (Art. 62 Abs. 2 nennt Gebühren ohne Betrag) | kein Betrag | Schleife über alle Einheiten, siehe unten | belegt (05.12.2026) | x |
-| meldefrist-1 | Art. 73 Abs. 2, 3 und 4; Art. 3 Nr. 49 b | 15 Tage (Pflicht); zehn Tage; zwei Tage | `python zeige_artikel.py "Artikel 73"` und `"Artikel 3"` | belegt (05.12.2026) | |
-| systemrisiko-1 | Art. 51 Abs. 2 (Schwelle, verweist auf Abs. 1 a), Abs. 1 a und b (Einstufung; b: Entscheidung der Kommission nach Anhang XIII), Abs. 3 (Änderbarkeit) | „10 25“ (Pflicht) | `python zeige_artikel.py "Artikel 51"` | belegt (05.12.2026) | |
-| kompetenz-1 | Art. 4 Abs. 1 und 2 | – | `python zeige_artikel.py "Artikel 4"` | belegt (05.12.2026) | |
-| chatbot-kennzeichnung-1 | Art. 50 Abs. 1 und 5 | – | `python zeige_artikel.py "Artikel 50"` | belegt (05.12.2026) | |
-| genauigkeit-1 | ohne Antwort im Text (Art. 15 Abs. 1 und 3: angemessenes Maß, Angabe in der Betriebsanleitung) | keine Fehlergrenze | `python zeige_artikel.py "Artikel 15"` und Schleife, siehe unten | belegt (05.12.2026) | |
-| emotion-arbeitsplatz-1 | Art. 5 Abs. 1 Buchst. f | – | `python zeige_artikel.py "Artikel 5"` | belegt (05.12.2026) | |
-| bewerbung-hochrisiko-1 | Art. 6 Abs. 2 und 3; Anhang III Nr. 4 a | – | `python zeige_artikel.py "Artikel 6"` und `"ANHANG III"` | belegt (05.12.2026) | |
-| grundrechte-1 | Art. 27 Abs. 1 und 3 | – | `python zeige_artikel.py "Artikel 27"` | belegt (05.12.2026) | |
-| registrierung-1 | Art. 49 Abs. 1 und 5 | – | `python zeige_artikel.py "Artikel 49"` | belegt (05.12.2026) | |
-| beobachtung-1 | Art. 72 Abs. 1 | – | `python zeige_artikel.py "Artikel 72"` | belegt (05.12.2026) | |
-| erklaerung-1 | Art. 86 Abs. 1 bis 3 | – | `python zeige_artikel.py "Artikel 86"` | belegt (05.12.2026) | |
-| unterlagen-1 | Art. 18 Abs. 1 Buchst. a (technische Dokumentation) | zehn Jahre (Pflicht) | `python zeige_artikel.py "Artikel 18"` | belegt (05.12.2026) | |
+| meldefrist-1 | Art. 73 Abs. 2, 3 und 4; Art. 3 Nr. 49 b | 15 Tage (Pflicht); zehn Tage; zwei Tage | `python zeige_artikel.py "Artikel 73"` und `"Artikel 3"` | belegt (05.12.2026) | x |
+| systemrisiko-1 | Art. 51 Abs. 2 (Schwelle, verweist auf Abs. 1 a), Abs. 1 a und b (Einstufung; b: Entscheidung der Kommission nach Anhang XIII), Abs. 3 (Änderbarkeit) | „10 25“ (Pflicht) | `python zeige_artikel.py "Artikel 51"` | belegt (05.12.2026) | x |
+| kompetenz-1 | Art. 4 Abs. 1 und 2 | – | `python zeige_artikel.py "Artikel 4"` | belegt (05.12.2026) | x |
+| chatbot-kennzeichnung-1 | Art. 50 Abs. 1 und 5 | – | `python zeige_artikel.py "Artikel 50"` | belegt (05.12.2026) | x |
+| genauigkeit-1 | ohne Antwort im Text (Art. 15 Abs. 1 und 3: angemessenes Maß, Angabe in der Betriebsanleitung) | keine Fehlergrenze | `python zeige_artikel.py "Artikel 15"` und Schleife, siehe unten | belegt (05.12.2026) | x |
+| emotion-arbeitsplatz-1 | Art. 5 Abs. 1 Buchst. f | – | `python zeige_artikel.py "Artikel 5"` | belegt (05.12.2026) | x |
+| bewerbung-hochrisiko-1 | Art. 6 Abs. 2 und 3; Anhang III Nr. 4 a | – | `python zeige_artikel.py "Artikel 6"` und `"ANHANG III"` | belegt (05.12.2026) | x |
+| grundrechte-1 | Art. 27 Abs. 1 und 3 | – | `python zeige_artikel.py "Artikel 27"` | belegt (05.12.2026) | x |
+| registrierung-1 | Art. 49 Abs. 1 und 5 | – | `python zeige_artikel.py "Artikel 49"` | belegt (05.12.2026) | x |
+| beobachtung-1 | Art. 72 Abs. 1 | – | `python zeige_artikel.py "Artikel 72"` | belegt (05.12.2026) | x |
+| erklaerung-1 | Art. 86 Abs. 1 bis 3 | – | `python zeige_artikel.py "Artikel 86"` | belegt (05.12.2026) | x |
+| unterlagen-1 | Art. 18 Abs. 1 Buchst. a (technische Dokumentation) | zehn Jahre (Pflicht) | `python zeige_artikel.py "Artikel 18"` | belegt (05.12.2026) | x |
 
 ## Gegenproben
 
