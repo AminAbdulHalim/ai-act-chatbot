@@ -24,6 +24,8 @@ LAUF_K = {"A": 20, "B": 20, "C": 25}  # B wiederholt A, um das Rauschen zu messe
 PROBE_IDS = ("geltung-1", "gebuehr-1", "bussgeld-1")
 MUSS_COMMITTET_SEIN = ("ai_act_chat.py", "ai_act_index.py", "eval_*.py")
 LOGS = Path("logs")
+# Diese Fehler liegen an Key oder Berechtigung und träfen jede weitere Frage genauso
+KONFIGURATIONSFEHLER = (anthropic.AuthenticationError, anthropic.PermissionDeniedError)
 
 
 def pruefe_committet():
@@ -46,6 +48,9 @@ def befrage(client, eintrag, treffer, k):
     start = time.perf_counter()  # genaue Stoppuhr, nur für Zeitdifferenzen
     try:
         antwort = frage_claude(client, eintrag["frage"], kontext)
+    except KONFIGURATIONSFEHLER:
+        raise  # weiterreichen: main() bricht den Lauf ab
+    # Reihenfolge zählt: Beide Typen oben sind auch APIError
     except anthropic.APIError as fehler:
         # Festhalten und zurückgeben, damit die übrigen Fragen noch laufen
         zeile["latenz_s"] = round(time.perf_counter() - start, 3)
@@ -113,7 +118,12 @@ def main(lauf, probe):
         schreibe(datei, kopf)
         for nr, eintrag in enumerate(eintraege, start=1):
             treffer = suche(modell, sammlung, eintrag["frage"], K_MAX)
-            zeile = befrage(client, eintrag, treffer, k)
+            try:
+                zeile = befrage(client, eintrag, treffer, k)
+            except KONFIGURATIONSFEHLER as fehler:
+                # Zwei print-Zeilen statt Zeilenumbruch im String; exit-Code bleibt 1
+                print(f"Unvollständiges Log: {pfad}")
+                sys.exit(f"Abbruch bei {eintrag['id']}: {type(fehler).__name__}: {fehler}")
             schreibe(datei, zeile)
             if "fehler" in zeile:
                 fehlerzahl += 1
