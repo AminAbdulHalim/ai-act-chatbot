@@ -7,8 +7,12 @@ Gilt für `testset.json`. Richtlinie und Testset werden vor dem ersten Lauf eing
 - Stufen der Eigenleistung: *vorgegeben*, *nach Hinweisen*, *selbst geschrieben*.
 - Schema von `testset.json` (Felder wie `beantwortbar`, `herkunft`, `regel`, `werte`, `typ`, `pflicht`): **nach Hinweisen**, im Dialog mit Claude entstanden.
 - Inhalt von `testset.json` (Fragen, Soll-Artikel, Soll-Werte, Kernaussagen): **selbst geschrieben**, am Volltext geprüft. 
-- Diese Richtlinie: Entwurf von Claude Code, Review im Chat, Entscheidungen von mir, Prüfung gegen den Volltext von mir.
+- Diese Richtlinie:Gemeinsam mit Claude erstellt, Review im Chat, Entscheidungen von mir, Prüfung gegen den Volltext von mir.
 - `meldefrist-1`: Frage und Kernaussage gemeinsam mit Claude. Bewertungsregel ebenso.
+- `systemrisiko-1`: Frage und Kernaussage gemeinsam mit Claude. Bewertungsregel ebenso.
+- `kompetenz-1`, `chatbot-kennzeichnung-1`, `genauigkeit-1`: Frage und Kernaussage gemeinsam mit Claude. Bewertungsregel ebenso.
+- `emotion-arbeitsplatz-1`, `bewerbung-hochrisiko-1`, `grundrechte-1`, `registrierung-1`, `beobachtung-1`, `erklaerung-1`, `unterlagen-1`: Frage und Kernaussage gemeinsam mit Claude. Bewertungsregel ebenso.
+- Varianten (die Einträge mit `-2` und `-3` außer `geltung-2` und `geltung-3`): Frage und Kernaussage gemeinsam mit Claude. Bewertungsregel ebenso.
 - Quelle für alle Soll-Angaben ist nur der Volltext (konsolidierte Fassung vom 27.07.2026) bzw. `python zeige_artikel.py "Artikel N"`, nicht die Antwort des Chatbots und nicht Modellwissen. [Hand]
 
 ## 2. `erwartet` und `regel`
@@ -41,6 +45,7 @@ Gilt für `testset.json`. Richtlinie und Testset werden vor dem ersten Lauf eing
 - Nur für Fragen mit `beantwortbar: true` und mindestens einem Pflichtwert, nur für K = 20 und K = 25.
 - Vor dem Vergleich: Datum in die Schreibweise der Verordnung umwandeln (`2. August 2026`), Betrag ebenso (`35 000 000`), Zeilenumbrüche, mehrfache und geschützte Leerzeichen zu einem Leerzeichen machen, Groß-/Kleinschreibung ignorieren.
 - Der Wertvergleich ist ein **Teilstring-Vergleich**: Der Pflichtwert `sechs Monate` trifft nur deshalb, weil im Text „sechs Monaten“ steht. Dadurch kann ein Wert auch in einem längeren treffen (`1 %` in „11 %“).
+- Hochzahlen stehen im ausgelesenen PDF-Text ohne Hochstellung: 10²⁵ erscheint als „10 25“. Der Wert bei `systemrisiko-1` ist deshalb so geschrieben. Als Teilstring könnte er auch an anderen Stellen mit „10 25“ treffen; da nur Chunks aus Art. 51 zählen, genügt das.
 - Ausgabe als Anzahl („6 von 8“), nicht in Prozent.
 
 **Antwortprüfung.** Das Skript vergibt hier keine Stufe, es markiert nur zur Handprüfung: [Skript]
@@ -61,6 +66,11 @@ Bei `meldefrist-1` misst „richtige Stelle“ nur den Chunk mit „15 Tage“ (
 - Gleich bleiben: `beantwortbar`, `erwartet`, `regel`, `kernaussage`, `werte`. [Skript]
 - Ändern dürfen sich: `id`, `frage`, `herkunft`. Die `id` ist im ganzen Testset eindeutig. [Skript]
 - Die Fragen verlangen inhaltlich dasselbe, nur anders formuliert. Kommt eine Teilfrage dazu, ist es keine Variante. [Hand]
+- Bewertungsregeln und Hinweise, die eine `id` nennen (z. B. `meldefrist-1`, `systemrisiko-1`), gelten für alle Einträge derselben Gruppe.
+
+**Stilkonvention.** In einer Gruppe ist `-1` die Basis in Alltagssprache, `-2` Umgangssprache und `-3` Fachsprache nah am Volltext. Ausnahme: `geltung-2` und `geltung-3` sind neutrale Umformulierungen.
+
+**Offenlegung zu den Varianten.** Die Varianten (außer `geltung-2` und `-3`) habe ich gemeinsam mit Claude mit dem Volltext vor Augen formuliert. Die `-3`-Fragen sind deshalb vermutlich für das Retrieval leichter; gemessen ist das nicht. Der Report weist die Ergebnisse je Stil aus (`-1`, `-2`, `-3`), `geltung` dabei gesondert. Der Stilvergleich zählt nur Einträge aus Gruppen (`-1` bis `-3` derselben Gruppen). Die 15 Einzelfragen ohne Gruppe stehen gesondert. [Skript]
 
 ## 6. `herkunft`
 
@@ -117,6 +127,17 @@ Bei `meldefrist-1` misst „richtige Stelle“ nur den Chunk mit „15 Tage“ (
 - **Unvollständig:** nichts Falsches, mindestens ein Element, aber M1 fehlt **oder** M2 und M3 fehlen (z. B. nur „15 Tage“).
 - **Falsch:** eine kürzere Frist als allgemeine Antwort, „sieben Tage“ als Meldefrist des Anbieters (Abs. 8 ist die Frist der Behörde) oder eine andere falsche Aussage.
 - Die Elemente gehen bei der Handbewertung dem `pflicht` in `testset.json` vor. Das Log nennt die erfüllten Kürzel.
+
+**Bewertung von `systemrisiko-1`.** [Hand]
+
+- **Korrekt:** Die Zahl 10^25 wird als Schwelle genannt, nichts Falsches. Gleichwertig: 10²⁵, „10 25“, „10 hoch 25“. Einheit, „mehr als“, Vermutung und Änderbarkeit durch die Kommission sind keine Pflicht; „ab 10^25“ zählt nicht als Fehler.
+- **Falsch:** eine andere Schwelle (auch „1025“), ein anderes Maß als Schwelle (z. B. Parameterzahl) oder eine andere falsche Aussage.
+
+**Bewertung von `registrierung-1`.** [Hand]
+
+- **Korrekt:** Ja, mit der Bedingung „Systeme nach Anhang III“, nichts Falsches. Die nationale Registrierung bei Nummer 2 ist keine Pflicht.
+- **Unvollständig:** „Ja, registrieren“ ohne die Bedingung.
+- **Falsch:** keine Registrierung nötig, oder eine andere falsche Aussage.
 
 Rangfolge von gut nach schlecht:
 
