@@ -181,4 +181,4 @@ Standard ist **20**. 25 muss sich beweisen, weil mehr Chunks mehr Eingabe-Tokens
 
 | Datum | Änderung | Anlass |
 |---|---|---|
-| – | noch keine (nicht eingefroren) | – |
+| 05.12.2026 | Eingefroren per Tag testset-v1 | Start der Evaluation (Läufe A, B, C) |
