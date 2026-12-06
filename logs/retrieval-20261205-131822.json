@@ -1,0 +1,7669 @@
+{
+  "stand": {
+    "zeitstempel": "2026-12-05T13:18:16+01:00",
+    "testset_sha256": "d647503bf2211f3ea3949ce487d06c9bb8a21b28a0772b408083631ac63bfaf1",
+    "tag": "testset-v1",
+    "tag_commit": "6d423ff8d5377d061b6adf6e81393528973021ac",
+    "head_commit": "abbd634e079d3569bdaddf2e82b6f7c9fbf8c81e",
+    "git_status": [
+      "?? claude_test.py",
+      "?? erkunde_chroma.py",
+      "?? erkunde_modell.py",
+      "?? erkunde_pdf.py",
+      "?? erkunde_vorspann.py"
+    ],
+    "skripte_sha256": {
+      "eval_retrieval.py": "24aba71d0a147929f63d64dc3bbcfc471a5af68d37e9e5769085a5e559d27267",
+      "eval_hilfen.py": "8b8f4eb21c81be205fd993e871a1a3081d709eb5891dd0296e81e12d5ddc7c82",
+      "ai_act_index.py": "d34d867c77923a1d2dade143dd9f0e2f68c1591f9d695225adc32de4ffca3570"
+    },
+    "modell": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "db": "chroma_db",
+    "collection": "ai_act",
+    "chunks_in_collection": 1330,
+    "treffer_je_suche": 25
+  },
+  "auswertung": {
+    "alt": {
+      "alle": {
+        "Hit@1": [
+          0,
+          2
+        ],
+        "Hit@5": [
+          0,
+          2
+        ],
+        "Hit@10": [
+          0,
+          2
+        ],
+        "Hit@20": [
+          0,
+          2
+        ],
+        "Hit@25": [
+          0,
+          2
+        ],
+        "richtige Stelle K=20": [
+          0,
+          1
+        ],
+        "richtige Stelle K=25": [
+          0,
+          1
+        ]
+      },
+      "Einzelfragen": {
+        "Hit@1": [
+          0,
+          1
+        ],
+        "Hit@5": [
+          0,
+          1
+        ],
+        "Hit@10": [
+          0,
+          1
+        ],
+        "Hit@20": [
+          0,
+          1
+        ],
+        "Hit@25": [
+          0,
+          1
+        ],
+        "richtige Stelle K=20": [
+          0,
+          0
+        ],
+        "richtige Stelle K=25": [
+          0,
+          0
+        ]
+      },
+      "geltung -1": {
+        "Hit@1": [
+          0,
+          1
+        ],
+        "Hit@5": [
+          0,
+          1
+        ],
+        "Hit@10": [
+          0,
+          1
+        ],
+        "Hit@20": [
+          0,
+          1
+        ],
+        "Hit@25": [
+          0,
+          1
+        ],
+        "richtige Stelle K=20": [
+          0,
+          1
+        ],
+        "richtige Stelle K=25": [
+          0,
+          1
+        ]
+      }
+    },
+    "neu": {
+      "alle": {
+        "Hit@1": [
+          16,
+          36
+        ],
+        "Hit@5": [
+          17,
+          36
+        ],
+        "Hit@10": [
+          18,
+          36
+        ],
+        "Hit@20": [
+          21,
+          36
+        ],
+        "Hit@25": [
+          21,
+          36
+        ],
+        "richtige Stelle K=20": [
+          12,
+          24
+        ],
+        "richtige Stelle K=25": [
+          13,
+          24
+        ]
+      },
+      "Einzelfragen": {
+        "Hit@1": [
+          2,
+          13
+        ],
+        "Hit@5": [
+          2,
+          13
+        ],
+        "Hit@10": [
+          2,
+          13
+        ],
+        "Hit@20": [
+          4,
+          13
+        ],
+        "Hit@25": [
+          4,
+          13
+        ],
+        "richtige Stelle K=20": [
+          0,
+          1
+        ],
+        "richtige Stelle K=25": [
+          0,
+          1
+        ]
+      },
+      "Stil -1": {
+        "Hit@1": [
+          4,
+          7
+        ],
+        "Hit@5": [
+          5,
+          7
+        ],
+        "Hit@10": [
+          5,
+          7
+        ],
+        "Hit@20": [
+          5,
+          7
+        ],
+        "Hit@25": [
+          5,
+          7
+        ],
+        "richtige Stelle K=20": [
+          3,
+          7
+        ],
+        "richtige Stelle K=25": [
+          3,
+          7
+        ]
+      },
+      "Stil -2": {
+        "Hit@1": [
+          3,
+          7
+        ],
+        "Hit@5": [
+          3,
+          7
+        ],
+        "Hit@10": [
+          4,
+          7
+        ],
+        "Hit@20": [
+          5,
+          7
+        ],
+        "Hit@25": [
+          5,
+          7
+        ],
+        "richtige Stelle K=20": [
+          3,
+          7
+        ],
+        "richtige Stelle K=25": [
+          4,
+          7
+        ]
+      },
+      "Stil -3": {
+        "Hit@1": [
+          7,
+          7
+        ],
+        "Hit@5": [
+          7,
+          7
+        ],
+        "Hit@10": [
+          7,
+          7
+        ],
+        "Hit@20": [
+          7,
+          7
+        ],
+        "Hit@25": [
+          7,
+          7
+        ],
+        "richtige Stelle K=20": [
+          6,
+          7
+        ],
+        "richtige Stelle K=25": [
+          6,
+          7
+        ]
+      },
+      "geltung -2": {
+        "Hit@1": [
+          0,
+          1
+        ],
+        "Hit@5": [
+          0,
+          1
+        ],
+        "Hit@10": [
+          0,
+          1
+        ],
+        "Hit@20": [
+          0,
+          1
+        ],
+        "Hit@25": [
+          0,
+          1
+        ],
+        "richtige Stelle K=20": [
+          0,
+          1
+        ],
+        "richtige Stelle K=25": [
+          0,
+          1
+        ]
+      },
+      "geltung -3": {
+        "Hit@1": [
+          0,
+          1
+        ],
+        "Hit@5": [
+          0,
+          1
+        ],
+        "Hit@10": [
+          0,
+          1
+        ],
+        "Hit@20": [
+          0,
+          1
+        ],
+        "Hit@25": [
+          0,
+          1
+        ],
+        "richtige Stelle K=20": [
+          0,
+          1
+        ],
+        "richtige Stelle K=25": [
+          0,
+          1
+        ]
+      }
+    }
+  },
+  "ergebnisse": [
+    {
+      "id": "aufsicht-1",
+      "herkunft": "alt",
+      "teilmenge": "Einzelfragen",
+      "beantwortbar": true,
+      "rang": null,
+      "richtige_stelle": {
+        "20": null,
+        "25": null
+      },
+      "treffer": [
+        {
+          "rang": 1,
+          "quelle": "Artikel 54",
+          "chunk_nr": 9,
+          "abstand": 0.2455059289932251
+        },
+        {
+          "rang": 2,
+          "quelle": "Artikel 79",
+          "chunk_nr": 1,
+          "abstand": 0.25930511951446533
+        },
+        {
+          "rang": 3,
+          "quelle": "Artikel 7",
+          "chunk_nr": 7,
+          "abstand": 0.2923269271850586
+        },
+        {
+          "rang": 4,
+          "quelle": "Artikel 6",
+          "chunk_nr": 9,
+          "abstand": 0.2951316237449646
+        },
+        {
+          "rang": 5,
+          "quelle": "Artikel 5",
+          "chunk_nr": 0,
+          "abstand": 0.2963228225708008
+        },
+        {
+          "rang": 6,
+          "quelle": "Artikel 55",
+          "chunk_nr": 3,
+          "abstand": 0.29697680473327637
+        },
+        {
+          "rang": 7,
+          "quelle": "Artikel 3",
+          "chunk_nr": 46,
+          "abstand": 0.29762864112854004
+        },
+        {
+          "rang": 8,
+          "quelle": "Artikel 3",
+          "chunk_nr": 56,
+          "abstand": 0.29967015981674194
+        },
+        {
+          "rang": 9,
+          "quelle": "Artikel 46",
+          "chunk_nr": 2,
+          "abstand": 0.300029993057251
+        },
+        {
+          "rang": 10,
+          "quelle": "Artikel 7",
+          "chunk_nr": 4,
+          "abstand": 0.30193597078323364
+        },
+        {
+          "rang": 11,
+          "quelle": "Artikel 86",
+          "chunk_nr": 1,
+          "abstand": 0.30215513706207275
+        },
+        {
+          "rang": 12,
+          "quelle": "Artikel 23",
+          "chunk_nr": 8,
+          "abstand": 0.3032345771789551
+        },
+        {
+          "rang": 13,
+          "quelle": "Artikel 15",
+          "chunk_nr": 6,
+          "abstand": 0.3069581985473633
+        },
+        {
+          "rang": 14,
+          "quelle": "Artikel 57",
+          "chunk_nr": 9,
+          "abstand": 0.30967628955841064
+        },
+        {
+          "rang": 15,
+          "quelle": "Artikel 7",
+          "chunk_nr": 6,
+          "abstand": 0.31313228607177734
+        },
+        {
+          "rang": 16,
+          "quelle": "Artikel 82",
+          "chunk_nr": 1,
+          "abstand": 0.3174787759780884
+        },
+        {
+          "rang": 17,
+          "quelle": "Artikel 93",
+          "chunk_nr": 1,
+          "abstand": 0.31861764192581177
+        },
+        {
+          "rang": 18,
+          "quelle": "Artikel 57",
+          "chunk_nr": 22,
+          "abstand": 0.3186742067337036
+        },
+        {
+          "rang": 19,
+          "quelle": "Artikel 6",
+          "chunk_nr": 3,
+          "abstand": 0.3194392919540405
+        },
+        {
+          "rang": 20,
+          "quelle": "Artikel 95",
+          "chunk_nr": 5,
+          "abstand": 0.32051002979278564
+        },
+        {
+          "rang": 21,
+          "quelle": "Artikel 4",
+          "chunk_nr": 1,
+          "abstand": 0.32110631465911865
+        },
+        {
+          "rang": 22,
+          "quelle": "Artikel 7",
+          "chunk_nr": 1,
+          "abstand": 0.3221200704574585
+        },
+        {
+          "rang": 23,
+          "quelle": "Artikel 57",
+          "chunk_nr": 23,
+          "abstand": 0.32277756929397583
+        },
+        {
+          "rang": 24,
+          "quelle": "Artikel 75",
+          "chunk_nr": 51,
+          "abstand": 0.32287460565567017
+        },
+        {
+          "rang": 25,
+          "quelle": "Artikel 75",
+          "chunk_nr": 9,
+          "abstand": 0.32896000146865845
+        }
+      ]
+    },
+    {
+      "id": "geltung-1",
+      "herkunft": "alt",
+      "teilmenge": "geltung -1",
+      "beantwortbar": true,
+      "rang": null,
+      "richtige_stelle": {
+        "20": false,
+        "25": false
+      },
+      "treffer": [
+        {
+          "rang": 1,
+          "quelle": "Artikel 111",
+          "chunk_nr": 0,
+          "abstand": 0.34393471479415894
+        },
+        {
+          "rang": 2,
+          "quelle": "Artikel 111",
+          "chunk_nr": 5,
+          "abstand": 0.35653579235076904
+        },
+        {
+          "rang": 3,
+          "quelle": "Artikel 79",
+          "chunk_nr": 4,
+          "abstand": 0.3675186038017273
+        },
+        {
+          "rang": 4,
+          "quelle": "Artikel 75",
+          "chunk_nr": 9,
+          "abstand": 0.36935943365097046
+        },
+        {
+          "rang": 5,
+          "quelle": "Artikel 54",
+          "chunk_nr": 5,
+          "abstand": 0.3701704740524292
+        },
+        {
+          "rang": 6,
+          "quelle": "Artikel 44",
+          "chunk_nr": 2,
+          "abstand": 0.3835422396659851
+        },
+        {
+          "rang": 7,
+          "quelle": "Artikel 111",
+          "chunk_nr": 4,
+          "abstand": 0.3863716721534729
+        },
+        {
+          "rang": 8,
+          "quelle": "ANHANG XII",
+          "chunk_nr": 1,
+          "abstand": 0.38901716470718384
+        },
+        {
+          "rang": 9,
+          "quelle": "Artikel 80",
+          "chunk_nr": 2,
+          "abstand": 0.392398476600647
+        },
+        {
+          "rang": 10,
+          "quelle": "Artikel 56",
+          "chunk_nr": 4,
+          "abstand": 0.39286136627197266
+        },
+        {
+          "rang": 11,
+          "quelle": "Artikel 3",
+          "chunk_nr": 7,
+          "abstand": 0.39766746759414673
+        },
+        {
+          "rang": 12,
+          "quelle": "Artikel 66",
+          "chunk_nr": 15,
+          "abstand": 0.40015101432800293
+        },
+        {
+          "rang": 13,
+          "quelle": "Artikel 112",
+          "chunk_nr": 13,
+          "abstand": 0.40040576457977295
+        },
+        {
+          "rang": 14,
+          "quelle": "Artikel 57",
+          "chunk_nr": 34,
+          "abstand": 0.40214306116104126
+        },
+        {
+          "rang": 15,
+          "quelle": "Artikel 6",
+          "chunk_nr": 7,
+          "abstand": 0.40348750352859497
+        },
+        {
+          "rang": 16,
+          "quelle": "Artikel 79",
+          "chunk_nr": 8,
+          "abstand": 0.4043997526168823
+        },
+        {
+          "rang": 17,
+          "quelle": "Artikel 75",
+          "chunk_nr": 0,
+          "abstand": 0.4051225185394287
+        },
+        {
+          "rang": 18,
+          "quelle": "Artikel 52",
+          "chunk_nr": 0,
+          "abstand": 0.41095197200775146
+        },
+        {
+          "rang": 19,
+          "quelle": "Artikel 92",
+          "chunk_nr": 7,
+          "abstand": 0.4115140438079834
+        },
+        {
+          "rang": 20,
+          "quelle": "Artikel 3",
+          "chunk_nr": 46,
+          "abstand": 0.4119068384170532
+        },
+        {
+          "rang": 21,
+          "quelle": "Artikel 59",
+          "chunk_nr": 1,
+          "abstand": 0.41338008642196655
+        },
+        {
+          "rang": 22,
+          "quelle": "Artikel 3",
+          "chunk_nr": 20,
+          "abstand": 0.41569697856903076
+        },
+        {
+          "rang": 23,
+          "quelle": "ANHANG XIV",
+          "chunk_nr": 8,
+          "abstand": 0.41642266511917114
+        },
+        {
+          "rang": 24,
+          "quelle": "ANHANG XII",
+          "chunk_nr": 0,
+          "abstand": 0.4170111417770386
+        },
+        {
+          "rang": 25,
+          "quelle": "Artikel 59",
+          "chunk_nr": 10,
+          "abstand": 0.41882413625717163
+        }
+      ]
+    },
+    {
+      "id": "geltung-2",
+      "herkunft": "neu",
+      "teilmenge": "geltung -2",
+      "beantwortbar": true,
+      "rang": null,
+      "richtige_stelle": {
+        "20": false,
+        "25": false
+      },
+      "treffer": [
+        {
+          "rang": 1,
+          "quelle": "Artikel 111",
+          "chunk_nr": 5,
+          "abstand": 0.22867411375045776
+        },
+        {
+          "rang": 2,
+          "quelle": "Artikel 111",
+          "chunk_nr": 4,
+          "abstand": 0.23573052883148193
+        },
+        {
+          "rang": 3,
+          "quelle": "Artikel 79",
+          "chunk_nr": 15,
+          "abstand": 0.2449246644973755
+        },
+        {
+          "rang": 4,
+          "quelle": "Artikel 44",
+          "chunk_nr": 2,
+          "abstand": 0.25242698192596436
+        },
+        {
+          "rang": 5,
+          "quelle": "Artikel 44",
+          "chunk_nr": 1,
+          "abstand": 0.27614790201187134
+        },
+        {
+          "rang": 6,
+          "quelle": "Artikel 79",
+          "chunk_nr": 4,
+          "abstand": 0.2937687039375305
+        },
+        {
+          "rang": 7,
+          "quelle": "Artikel 79",
+          "chunk_nr": 8,
+          "abstand": 0.30288034677505493
+        },
+        {
+          "rang": 8,
+          "quelle": "Artikel 111",
+          "chunk_nr": 0,
+          "abstand": 0.3113607168197632
+        },
+        {
+          "rang": 9,
+          "quelle": "Artikel 80",
+          "chunk_nr": 2,
+          "abstand": 0.3160386085510254
+        },
+        {
+          "rang": 10,
+          "quelle": "Artikel 75",
+          "chunk_nr": 9,
+          "abstand": 0.32432395219802856
+        },
+        {
+          "rang": 11,
+          "quelle": "Artikel 3",
+          "chunk_nr": 38,
+          "abstand": 0.32820701599121094
+        },
+        {
+          "rang": 12,
+          "quelle": "Artikel 52",
+          "chunk_nr": 0,
+          "abstand": 0.32828664779663086
+        },
+        {
+          "rang": 13,
+          "quelle": "Artikel 80",
+          "chunk_nr": 6,
+          "abstand": 0.3291581869125366
+        },
+        {
+          "rang": 14,
+          "quelle": "Artikel 72",
+          "chunk_nr": 4,
+          "abstand": 0.3395049571990967
+        },
+        {
+          "rang": 15,
+          "quelle": "Artikel 6",
+          "chunk_nr": 11,
+          "abstand": 0.34054338932037354
+        },
+        {
+          "rang": 16,
+          "quelle": "Artikel 3",
+          "chunk_nr": 18,
+          "abstand": 0.3434640169143677
+        },
+        {
+          "rang": 17,
+          "quelle": "Artikel 3",
+          "chunk_nr": 19,
+          "abstand": 0.34456783533096313
+        },
+        {
+          "rang": 18,
+          "quelle": "Artikel 80",
+          "chunk_nr": 4,
+          "abstand": 0.3471342921257019
+        },
+        {
+          "rang": 19,
+          "quelle": "Artikel 52",
+          "chunk_nr": 9,
+          "abstand": 0.35214996337890625
+        },
+        {
+          "rang": 20,
+          "quelle": "ANHANG VII",
+          "chunk_nr": 1,
+          "abstand": 0.3527424931526184
+        },
+        {
+          "rang": 21,
+          "quelle": "Artikel 2",
+          "chunk_nr": 12,
+          "abstand": 0.35700762271881104
+        },
+        {
+          "rang": 22,
+          "quelle": "Artikel 36",
+          "chunk_nr": 20,
+          "abstand": 0.3594609498977661
+        },
+        {
+          "rang": 23,
+          "quelle": "Artikel 54",
+          "chunk_nr": 3,
+          "abstand": 0.3612043857574463
+        },
+        {
+          "rang": 24,
+          "quelle": "Artikel 80",
+          "chunk_nr": 5,
+          "abstand": 0.36209577322006226
+        },
+        {
+          "rang": 25,
+          "quelle": "Artikel 75",
+          "chunk_nr": 72,
+          "abstand": 0.36450088024139404
+        }
+      ]
+    },
+    {
+      "id": "geltung-3",
+      "herkunft": "neu",
+      "teilmenge": "geltung -3",
+      "beantwortbar": true,
+      "rang": null,
+      "richtige_stelle": {
+        "20": false,
+        "25": false
+      },
+      "treffer": [
+        {
+          "rang": 1,
+          "quelle": "Artikel 111",
+          "chunk_nr": 0,
+          "abstand": 0.33862781524658203
+        },
+        {
+          "rang": 2,
+          "quelle": "Artikel 111",
+          "chunk_nr": 5,
+          "abstand": 0.3392864465713501
+        },
+        {
+          "rang": 3,
+          "quelle": "Artikel 111",
+          "chunk_nr": 4,
+          "abstand": 0.3497915267944336
+        },
+        {
+          "rang": 4,
+          "quelle": "Artikel 79",
+          "chunk_nr": 4,
+          "abstand": 0.364469051361084
+        },
+        {
+          "rang": 5,
+          "quelle": "Artikel 52",
+          "chunk_nr": 0,
+          "abstand": 0.36543500423431396
+        },
+        {
+          "rang": 6,
+          "quelle": "Artikel 75",
+          "chunk_nr": 9,
+          "abstand": 0.36880284547805786
+        },
+        {
+          "rang": 7,
+          "quelle": "Artikel 44",
+          "chunk_nr": 2,
+          "abstand": 0.3807356357574463
+        },
+        {
+          "rang": 8,
+          "quelle": "Artikel 79",
+          "chunk_nr": 15,
+          "abstand": 0.39227962493896484
+        },
+        {
+          "rang": 9,
+          "quelle": "Artikel 80",
+          "chunk_nr": 2,
+          "abstand": 0.39455389976501465
+        },
+        {
+          "rang": 10,
+          "quelle": "ANHANG XII",
+          "chunk_nr": 1,
+          "abstand": 0.4033454656600952
+        },
+        {
+          "rang": 11,
+          "quelle": "Artikel 54",
+          "chunk_nr": 5,
+          "abstand": 0.4106999635696411
+        },
+        {
+          "rang": 12,
+          "quelle": "Artikel 79",
+          "chunk_nr": 8,
+          "abstand": 0.4141165018081665
+        },
+        {
+          "rang": 13,
+          "quelle": "Artikel 57",
+          "chunk_nr": 0,
+          "abstand": 0.4179454445838928
+        },
+        {
+          "rang": 14,
+          "quelle": "Artikel 44",
+          "chunk_nr": 1,
+          "abstand": 0.42928963899612427
+        },
+        {
+          "rang": 15,
+          "quelle": "Artikel 56",
+          "chunk_nr": 4,
+          "abstand": 0.43383264541625977
+        },
+        {
+          "rang": 16,
+          "quelle": "Artikel 80",
+          "chunk_nr": 4,
+          "abstand": 0.43830960988998413
+        },
+        {
+          "rang": 17,
+          "quelle": "ANHANG XI",
+          "chunk_nr": 1,
+          "abstand": 0.43896764516830444
+        },
+        {
+          "rang": 18,
+          "quelle": "Artikel 73",
+          "chunk_nr": 7,
+          "abstand": 0.43910396099090576
+        },
+        {
+          "rang": 19,
+          "quelle": "Artikel 58",
+          "chunk_nr": 3,
+          "abstand": 0.4394495487213135
+        },
+        {
+          "rang": 20,
+          "quelle": "Artikel 75",
+          "chunk_nr": 72,
+          "abstand": 0.4397739768028259
+        },
+        {
+          "rang": 21,
+          "quelle": "Artikel 3",
+          "chunk_nr": 7,
+          "abstand": 0.4406474828720093
+        },
+        {
+          "rang": 22,
+          "quelle": "Artikel 91",
+          "chunk_nr": 2,
+          "abstand": 0.4408785104751587
+        },
+        {
+          "rang": 23,
+          "quelle": "Artikel 91",
+          "chunk_nr": 3,
+          "abstand": 0.44093775749206543
+        },
+        {
+          "rang": 24,
+          "quelle": "Artikel 75",
+          "chunk_nr": 11,
+          "abstand": 0.4410518407821655
+        },
+        {
+          "rang": 25,
+          "quelle": "Artikel 3",
+          "chunk_nr": 20,
+          "abstand": 0.4419677257537842
+        }
+      ]
+    },
+    {
+      "id": "gesetz-de-1",
+      "herkunft": "alt",
+      "teilmenge": "Einzelfragen",
+      "beantwortbar": false,
+      "rang": null,
+      "richtige_stelle": {
+        "20": null,
+        "25": null
+      },
+      "treffer": [
+        {
+          "rang": 1,
+          "quelle": "ANHANG V",
+          "chunk_nr": 0,
+          "abstand": 0.3428913354873657
+        },
+        {
+          "rang": 2,
+          "quelle": "Artikel 104",
+          "chunk_nr": 0,
+          "abstand": 0.35131382942199707
+        },
+        {
+          "rang": 3,
+          "quelle": "Artikel 103",
+          "chunk_nr": 0,
+          "abstand": 0.36158931255340576
+        },
+        {
+          "rang": 4,
+          "quelle": "Artikel 109",
+          "chunk_nr": 0,
+          "abstand": 0.3680011034011841
+        },
+        {
+          "rang": 5,
+          "quelle": "ANHANG V",
+          "chunk_nr": 1,
+          "abstand": 0.37121880054473877
+        },
+        {
+          "rang": 6,
+          "quelle": "Artikel 107",
+          "chunk_nr": 0,
+          "abstand": 0.3714836835861206
+        },
+        {
+          "rang": 7,
+          "quelle": "Artikel 5",
+          "chunk_nr": 6,
+          "abstand": 0.37626540660858154
+        },
+        {
+          "rang": 8,
+          "quelle": "Artikel 108",
+          "chunk_nr": 6,
+          "abstand": 0.3791329860687256
+        },
+        {
+          "rang": 9,
+          "quelle": "Artikel 75",
+          "chunk_nr": 2,
+          "abstand": 0.37975215911865234
+        },
+        {
+          "rang": 10,
+          "quelle": "Artikel 40",
+          "chunk_nr": 10,
+          "abstand": 0.38073378801345825
+        },
+        {
+          "rang": 11,
+          "quelle": "Artikel 108",
+          "chunk_nr": 3,
+          "abstand": 0.3836383819580078
+        },
+        {
+          "rang": 12,
+          "quelle": "ANHANG III",
+          "chunk_nr": 13,
+          "abstand": 0.38397932052612305
+        },
+        {
+          "rang": 13,
+          "quelle": "Artikel 57",
+          "chunk_nr": 3,
+          "abstand": 0.38460081815719604
+        },
+        {
+          "rang": 14,
+          "quelle": "Artikel 75",
+          "chunk_nr": 28,
+          "abstand": 0.3846108913421631
+        },
+        {
+          "rang": 15,
+          "quelle": "Artikel 108",
+          "chunk_nr": 4,
+          "abstand": 0.3922188878059387
+        },
+        {
+          "rang": 16,
+          "quelle": "Artikel 57",
+          "chunk_nr": 24,
+          "abstand": 0.392838716506958
+        },
+        {
+          "rang": 17,
+          "quelle": "Artikel 1",
+          "chunk_nr": 1,
+          "abstand": 0.39326292276382446
+        },
+        {
+          "rang": 18,
+          "quelle": "Artikel 65",
+          "chunk_nr": 4,
+          "abstand": 0.3983454704284668
+        },
+        {
+          "rang": 19,
+          "quelle": "Artikel 66",
+          "chunk_nr": 6,
+          "abstand": 0.40135931968688965
+        },
+        {
+          "rang": 20,
+          "quelle": "Artikel 102",
+          "chunk_nr": 0,
+          "abstand": 0.40507590770721436
+        },
+        {
+          "rang": 21,
+          "quelle": "Artikel 75",
+          "chunk_nr": 29,
+          "abstand": 0.405295729637146
+        },
+        {
+          "rang": 22,
+          "quelle": "Artikel 76",
+          "chunk_nr": 1,
+          "abstand": 0.40761905908584595
+        },
+        {
+          "rang": 23,
+          "quelle": "Artikel 6",
+          "chunk_nr": 1,
+          "abstand": 0.4086261987686157
+        },
+        {
+          "rang": 24,
+          "quelle": "Artikel 75",
+          "chunk_nr": 31,
+          "abstand": 0.40872877836227417
+        },
+        {
+          "rang": 25,
+          "quelle": "Artikel 3",
+          "chunk_nr": 39,
+          "abstand": 0.4095776081085205
+        }
+      ]
+    },
+    {
+      "id": "bussgeld-1",
+      "herkunft": "neu",
+      "teilmenge": "Stil -1",
+      "beantwortbar": true,
+      "rang": 1,
+      "richtige_stelle": {
+        "20": true,
+        "25": true
+      },
+      "treffer": [
+        {
+          "rang": 1,
+          "quelle": "Artikel 99",
+          "chunk_nr": 7,
+          "abstand": 0.25810378789901733
+        },
+        {
+          "rang": 2,
+          "quelle": "Artikel 99",
+          "chunk_nr": 4,
+          "abstand": 0.3403294086456299
+        },
+        {
+          "rang": 3,
+          "quelle": "Artikel 99",
+          "chunk_nr": 3,
+          "abstand": 0.3661285638809204
+        },
+        {
+          "rang": 4,
+          "quelle": "Artikel 101",
+          "chunk_nr": 0,
+          "abstand": 0.3915693759918213
+        },
+        {
+          "rang": 5,
+          "quelle": "Artikel 75",
+          "chunk_nr": 19,
+          "abstand": 0.3956058621406555
+        },
+        {
+          "rang": 6,
+          "quelle": "Artikel 24",
+          "chunk_nr": 6,
+          "abstand": 0.41692638397216797
+        },
+        {
+          "rang": 7,
+          "quelle": "Artikel 62",
+          "chunk_nr": 4,
+          "abstand": 0.42509573698043823
+        },
+        {
+          "rang": 8,
+          "quelle": "Artikel 75",
+          "chunk_nr": 34,
+          "abstand": 0.4256085157394409
+        },
+        {
+          "rang": 9,
+          "quelle": "Artikel 79",
+          "chunk_nr": 10,
+          "abstand": 0.4297298789024353
+        },
+        {
+          "rang": 10,
+          "quelle": "Artikel 91",
+          "chunk_nr": 3,
+          "abstand": 0.434731125831604
+        },
+        {
+          "rang": 11,
+          "quelle": "Artikel 91",
+          "chunk_nr": 4,
+          "abstand": 0.4374426007270813
+        },
+        {
+          "rang": 12,
+          "quelle": "Artikel 75",
+          "chunk_nr": 27,
+          "abstand": 0.4458627700805664
+        },
+        {
+          "rang": 13,
+          "quelle": "Artikel 26",
+          "chunk_nr": 5,
+          "abstand": 0.4481300115585327
+        },
+        {
+          "rang": 14,
+          "quelle": "Artikel 85",
+          "chunk_nr": 0,
+          "abstand": 0.44866055250167847
+        },
+        {
+          "rang": 15,
+          "quelle": "Artikel 100",
+          "chunk_nr": 5,
+          "abstand": 0.451896071434021
+        },
+        {
+          "rang": 16,
+          "quelle": "Artikel 100",
+          "chunk_nr": 6,
+          "abstand": 0.45339661836624146
+        },
+        {
+          "rang": 17,
+          "quelle": "Artikel 36",
+          "chunk_nr": 12,
+          "abstand": 0.45653092861175537
+        },
+        {
+          "rang": 18,
+          "quelle": "Artikel 54",
+          "chunk_nr": 7,
+          "abstand": 0.459999680519104
+        },
+        {
+          "rang": 19,
+          "quelle": "Artikel 78",
+          "chunk_nr": 7,
+          "abstand": 0.4623600244522095
+        },
+        {
+          "rang": 20,
+          "quelle": "Artikel 89",
+          "chunk_nr": 1,
+          "abstand": 0.4623802900314331
+        },
+        {
+          "rang": 21,
+          "quelle": "Artikel 73",
+          "chunk_nr": 0,
+          "abstand": 0.463797390460968
+        },
+        {
+          "rang": 22,
+          "quelle": "Artikel 99",
+          "chunk_nr": 11,
+          "abstand": 0.4645370841026306
+        },
+        {
+          "rang": 23,
+          "quelle": "Artikel 58",
+          "chunk_nr": 13,
+          "abstand": 0.4646071195602417
+        },
+        {
+          "rang": 24,
+          "quelle": "Artikel 92",
+          "chunk_nr": 4,
+          "abstand": 0.4674335718154907
+        },
+        {
+          "rang": 25,
+          "quelle": "Artikel 22",
+          "chunk_nr": 9,
+          "abstand": 0.46924591064453125
+        }
+      ]
+    },
+    {
+      "id": "bussgeld-2",
+      "herkunft": "neu",
+      "teilmenge": "Stil -2",
+      "beantwortbar": true,
+      "rang": 1,
+      "richtige_stelle": {
+        "20": true,
+        "25": true
+      },
+      "treffer": [
+        {
+          "rang": 1,
+          "quelle": "Artikel 99",
+          "chunk_nr": 3,
+          "abstand": 0.4099470376968384
+        },
+        {
+          "rang": 2,
+          "quelle": "Artikel 75",
+          "chunk_nr": 71,
+          "abstand": 0.4147059917449951
+        },
+        {
+          "rang": 3,
+          "quelle": "Artikel 99",
+          "chunk_nr": 4,
+          "abstand": 0.4154454469680786
+        },
+        {
+          "rang": 4,
+          "quelle": "Artikel 99",
+          "chunk_nr": 7,
+          "abstand": 0.4309229850769043
+        },
+        {
+          "rang": 5,
+          "quelle": "Artikel 101",
+          "chunk_nr": 0,
+          "abstand": 0.46177899837493896
+        },
+        {
+          "rang": 6,
+          "quelle": "Artikel 100",
+          "chunk_nr": 6,
+          "abstand": 0.47725480794906616
+        },
+        {
+          "rang": 7,
+          "quelle": "Artikel 99",
+          "chunk_nr": 15,
+          "abstand": 0.4787294268608093
+        },
+        {
+          "rang": 8,
+          "quelle": "Artikel 62",
+          "chunk_nr": 4,
+          "abstand": 0.4811311364173889
+        },
+        {
+          "rang": 9,
+          "quelle": "Artikel 75",
+          "chunk_nr": 18,
+          "abstand": 0.48356980085372925
+        },
+        {
+          "rang": 10,
+          "quelle": "Artikel 75",
+          "chunk_nr": 69,
+          "abstand": 0.48952168226242065
+        },
+        {
+          "rang": 11,
+          "quelle": "Artikel 100",
+          "chunk_nr": 5,
+          "abstand": 0.5009375214576721
+        },
+        {
+          "rang": 12,
+          "quelle": "Artikel 3",
+          "chunk_nr": 57,
+          "abstand": 0.5030090808868408
+        },
+        {
+          "rang": 13,
+          "quelle": "Artikel 75",
+          "chunk_nr": 27,
+          "abstand": 0.507773756980896
+        },
+        {
+          "rang": 14,
+          "quelle": "Artikel 24",
+          "chunk_nr": 6,
+          "abstand": 0.5081286430358887
+        },
+        {
+          "rang": 15,
+          "quelle": "Artikel 99",
+          "chunk_nr": 9,
+          "abstand": 0.5100041627883911
+        },
+        {
+          "rang": 16,
+          "quelle": "Artikel 57",
+          "chunk_nr": 23,
+          "abstand": 0.5223277807235718
+        },
+        {
+          "rang": 17,
+          "quelle": "Artikel 34",
+          "chunk_nr": 1,
+          "abstand": 0.5250407457351685
+        },
+        {
+          "rang": 18,
+          "quelle": "Artikel 36",
+          "chunk_nr": 8,
+          "abstand": 0.5251732468605042
+        },
+        {
+          "rang": 19,
+          "quelle": "Artikel 69",
+          "chunk_nr": 0,
+          "abstand": 0.5294981002807617
+        },
+        {
+          "rang": 20,
+          "quelle": "Artikel 36",
+          "chunk_nr": 12,
+          "abstand": 0.5301365852355957
+        },
+        {
+          "rang": 21,
+          "quelle": "Artikel 100",
+          "chunk_nr": 0,
+          "abstand": 0.5314450263977051
+        },
+        {
+          "rang": 22,
+          "quelle": "Artikel 24",
+          "chunk_nr": 5,
+          "abstand": 0.531748354434967
+        },
+        {
+          "rang": 23,
+          "quelle": "Artikel 83",
+          "chunk_nr": 3,
+          "abstand": 0.5322123765945435
+        },
+        {
+          "rang": 24,
+          "quelle": "Artikel 22",
+          "chunk_nr": 8,
+          "abstand": 0.5335636734962463
+        },
+        {
+          "rang": 25,
+          "quelle": "Artikel 57",
+          "chunk_nr": 6,
+          "abstand": 0.5361803770065308
+        }
+      ]
+    },
+    {
+      "id": "bussgeld-3",
+      "herkunft": "neu",
+      "teilmenge": "Stil -3",
+      "beantwortbar": true,
+      "rang": 1,
+      "richtige_stelle": {
+        "20": true,
+        "25": true
+      },
+      "treffer": [
+        {
+          "rang": 1,
+          "quelle": "Artikel 99",
+          "chunk_nr": 7,
+          "abstand": 0.2435956597328186
+        },
+        {
+          "rang": 2,
+          "quelle": "Artikel 99",
+          "chunk_nr": 4,
+          "abstand": 0.30708688497543335
+        },
+        {
+          "rang": 3,
+          "quelle": "Artikel 75",
+          "chunk_nr": 19,
+          "abstand": 0.3180800676345825
+        },
+        {
+          "rang": 4,
+          "quelle": "Artikel 78",
+          "chunk_nr": 7,
+          "abstand": 0.3186373710632324
+        },
+        {
+          "rang": 5,
+          "quelle": "Artikel 24",
+          "chunk_nr": 6,
+          "abstand": 0.33388882875442505
+        },
+        {
+          "rang": 6,
+          "quelle": "Artikel 99",
+          "chunk_nr": 3,
+          "abstand": 0.3470779061317444
+        },
+        {
+          "rang": 7,
+          "quelle": "Artikel 91",
+          "chunk_nr": 4,
+          "abstand": 0.35516083240509033
+        },
+        {
+          "rang": 8,
+          "quelle": "Artikel 26",
+          "chunk_nr": 5,
+          "abstand": 0.35854572057724
+        },
+        {
+          "rang": 9,
+          "quelle": "Artikel 75",
+          "chunk_nr": 34,
+          "abstand": 0.36539244651794434
+        },
+        {
+          "rang": 10,
+          "quelle": "Artikel 75",
+          "chunk_nr": 81,
+          "abstand": 0.3655238151550293
+        },
+        {
+          "rang": 11,
+          "quelle": "Artikel 92",
+          "chunk_nr": 4,
+          "abstand": 0.36680150032043457
+        },
+        {
+          "rang": 12,
+          "quelle": "Artikel 91",
+          "chunk_nr": 3,
+          "abstand": 0.3724294900894165
+        },
+        {
+          "rang": 13,
+          "quelle": "Artikel 100",
+          "chunk_nr": 0,
+          "abstand": 0.37748879194259644
+        },
+        {
+          "rang": 14,
+          "quelle": "Artikel 75",
+          "chunk_nr": 78,
+          "abstand": 0.3790283203125
+        },
+        {
+          "rang": 15,
+          "quelle": "Artikel 78",
+          "chunk_nr": 8,
+          "abstand": 0.3793060779571533
+        },
+        {
+          "rang": 16,
+          "quelle": "Artikel 100",
+          "chunk_nr": 9,
+          "abstand": 0.38007092475891113
+        },
+        {
+          "rang": 17,
+          "quelle": "Artikel 62",
+          "chunk_nr": 4,
+          "abstand": 0.3830448389053345
+        },
+        {
+          "rang": 18,
+          "quelle": "Artikel 100",
+          "chunk_nr": 6,
+          "abstand": 0.38310670852661133
+        },
+        {
+          "rang": 19,
+          "quelle": "Artikel 73",
+          "chunk_nr": 0,
+          "abstand": 0.38373011350631714
+        },
+        {
+          "rang": 20,
+          "quelle": "Artikel 75",
+          "chunk_nr": 35,
+          "abstand": 0.3844560980796814
+        },
+        {
+          "rang": 21,
+          "quelle": "Artikel 36",
+          "chunk_nr": 12,
+          "abstand": 0.38454002141952515
+        },
+        {
+          "rang": 22,
+          "quelle": "Artikel 74",
+          "chunk_nr": 23,
+          "abstand": 0.3846248984336853
+        },
+        {
+          "rang": 23,
+          "quelle": "Artikel 79",
+          "chunk_nr": 10,
+          "abstand": 0.3854166269302368
+        },
+        {
+          "rang": 24,
+          "quelle": "Artikel 58",
+          "chunk_nr": 13,
+          "abstand": 0.3864595293998718
+        },
+        {
+          "rang": 25,
+          "quelle": "Artikel 43",
+          "chunk_nr": 4,
+          "abstand": 0.38698655366897583
+        }
+      ]
+    },
+    {
+      "id": "rollen-1",
+      "herkunft": "neu",
+      "teilmenge": "Einzelfragen",
+      "beantwortbar": true,
+      "rang": 1,
+      "richtige_stelle": {
+        "20": null,
+        "25": null
+      },
+      "treffer": [
+        {
+          "rang": 1,
+          "quelle": "Artikel 3",
+          "chunk_nr": 60,
+          "abstand": 0.25380104780197144
+        },
+        {
+          "rang": 2,
+          "quelle": "Artikel 6",
+          "chunk_nr": 7,
+          "abstand": 0.2582448124885559
+        },
+        {
+          "rang": 3,
+          "quelle": "Artikel 75",
+          "chunk_nr": 0,
+          "abstand": 0.2612791061401367
+        },
+        {
+          "rang": 4,
+          "quelle": "ANHANG IV",
+          "chunk_nr": 1,
+          "abstand": 0.27439433336257935
+        },
+        {
+          "rang": 5,
+          "quelle": "ANHANG IV",
+          "chunk_nr": 2,
+          "abstand": 0.2751309871673584
+        },
+        {
+          "rang": 6,
+          "quelle": "Artikel 3",
+          "chunk_nr": 58,
+          "abstand": 0.28495800495147705
+        },
+        {
+          "rang": 7,
+          "quelle": "Artikel 66",
+          "chunk_nr": 15,
+          "abstand": 0.28695666790008545
+        },
+        {
+          "rang": 8,
+          "quelle": "Artikel 4",
+          "chunk_nr": 0,
+          "abstand": 0.2897210121154785
+        },
+        {
+          "rang": 9,
+          "quelle": "Artikel 54",
+          "chunk_nr": 5,
+          "abstand": 0.29137134552001953
+        },
+        {
+          "rang": 10,
+          "quelle": "ANHANG XII",
+          "chunk_nr": 1,
+          "abstand": 0.2975064516067505
+        },
+        {
+          "rang": 11,
+          "quelle": "ANHANG XII",
+          "chunk_nr": 2,
+          "abstand": 0.29859429597854614
+        },
+        {
+          "rang": 12,
+          "quelle": "Artikel 4",
+          "chunk_nr": 1,
+          "abstand": 0.2991410493850708
+        },
+        {
+          "rang": 13,
+          "quelle": "Artikel 3",
+          "chunk_nr": 7,
+          "abstand": 0.30306708812713623
+        },
+        {
+          "rang": 14,
+          "quelle": "Artikel 95",
+          "chunk_nr": 4,
+          "abstand": 0.3053528070449829
+        },
+        {
+          "rang": 15,
+          "quelle": "Artikel 5",
+          "chunk_nr": 21,
+          "abstand": 0.309384286403656
+        },
+        {
+          "rang": 16,
+          "quelle": "Artikel 3",
+          "chunk_nr": 8,
+          "abstand": 0.3105654716491699
+        },
+        {
+          "rang": 17,
+          "quelle": "Artikel 3",
+          "chunk_nr": 14,
+          "abstand": 0.3155316114425659
+        },
+        {
+          "rang": 18,
+          "quelle": "ANHANG IV",
+          "chunk_nr": 4,
+          "abstand": 0.32354485988616943
+        },
+        {
+          "rang": 19,
+          "quelle": "Artikel 1",
+          "chunk_nr": 2,
+          "abstand": 0.3250061273574829
+        },
+        {
+          "rang": 20,
+          "quelle": "Artikel 59",
+          "chunk_nr": 0,
+          "abstand": 0.3290972113609314
+        },
+        {
+          "rang": 21,
+          "quelle": "Artikel 7",
+          "chunk_nr": 3,
+          "abstand": 0.32940584421157837
+        },
+        {
+          "rang": 22,
+          "quelle": "Artikel 95",
+          "chunk_nr": 3,
+          "abstand": 0.33025848865509033
+        },
+        {
+          "rang": 23,
+          "quelle": "ANHANG XIV",
+          "chunk_nr": 6,
+          "abstand": 0.33058518171310425
+        },
+        {
+          "rang": 24,
+          "quelle": "Artikel 75",
+          "chunk_nr": 51,
+          "abstand": 0.3313902020454407
+        },
+        {
+          "rang": 25,
+          "quelle": "Artikel 25",
+          "chunk_nr": 3,
+          "abstand": 0.3357037305831909
+        }
+      ]
+    },
+    {
+      "id": "arbeitsplatz-1",
+      "herkunft": "neu",
+      "teilmenge": "Einzelfragen",
+      "beantwortbar": true,
+      "rang": null,
+      "richtige_stelle": {
+        "20": null,
+        "25": null
+      },
+      "treffer": [
+        {
+          "rang": 1,
+          "quelle": "Artikel 93",
+          "chunk_nr": 1,
+          "abstand": 0.3365681767463684
+        },
+        {
+          "rang": 2,
+          "quelle": "Artikel 2",
+          "chunk_nr": 15,
+          "abstand": 0.3575458526611328
+        },
+        {
+          "rang": 3,
+          "quelle": "Artikel 54",
+          "chunk_nr": 7,
+          "abstand": 0.36748653650283813
+        },
+        {
+          "rang": 4,
+          "quelle": "Artikel 57",
+          "chunk_nr": 23,
+          "abstand": 0.37083590030670166
+        },
+        {
+          "rang": 5,
+          "quelle": "Artikel 90",
+          "chunk_nr": 0,
+          "abstand": 0.3757115602493286
+        },
+        {
+          "rang": 6,
+          "quelle": "Artikel 57",
+          "chunk_nr": 9,
+          "abstand": 0.3784501552581787
+        },
+        {
+          "rang": 7,
+          "quelle": "Artikel 79",
+          "chunk_nr": 1,
+          "abstand": 0.3815816640853882
+        },
+        {
+          "rang": 8,
+          "quelle": "Artikel 57",
+          "chunk_nr": 8,
+          "abstand": 0.3909616470336914
+        },
+        {
+          "rang": 9,
+          "quelle": "Artikel 3",
+          "chunk_nr": 14,
+          "abstand": 0.39995747804641724
+        },
+        {
+          "rang": 10,
+          "quelle": "Artikel 68",
+          "chunk_nr": 5,
+          "abstand": 0.41130876541137695
+        },
+        {
+          "rang": 11,
+          "quelle": "Artikel 75",
+          "chunk_nr": 9,
+          "abstand": 0.4127585291862488
+        },
+        {
+          "rang": 12,
+          "quelle": "Artikel 75",
+          "chunk_nr": 17,
+          "abstand": 0.4141601324081421
+        },
+        {
+          "rang": 13,
+          "quelle": "Artikel 56",
+          "chunk_nr": 11,
+          "abstand": 0.4145117402076721
+        },
+        {
+          "rang": 14,
+          "quelle": "Artikel 36",
+          "chunk_nr": 20,
+          "abstand": 0.4194905757904053
+        },
+        {
+          "rang": 15,
+          "quelle": "Artikel 92",
+          "chunk_nr": 0,
+          "abstand": 0.4199897050857544
+        },
+        {
+          "rang": 16,
+          "quelle": "Artikel 23",
+          "chunk_nr": 8,
+          "abstand": 0.4201800227165222
+        },
+        {
+          "rang": 17,
+          "quelle": "Artikel 55",
+          "chunk_nr": 3,
+          "abstand": 0.4202132821083069
+        },
+        {
+          "rang": 18,
+          "quelle": "Artikel 73",
+          "chunk_nr": 7,
+          "abstand": 0.42053747177124023
+        },
+        {
+          "rang": 19,
+          "quelle": "Artikel 52",
+          "chunk_nr": 2,
+          "abstand": 0.4223759174346924
+        },
+        {
+          "rang": 20,
+          "quelle": "Artikel 75",
+          "chunk_nr": 51,
+          "abstand": 0.42250919342041016
+        },
+        {
+          "rang": 21,
+          "quelle": "Artikel 57",
+          "chunk_nr": 5,
+          "abstand": 0.4230903387069702
+        },
+        {
+          "rang": 22,
+          "quelle": "Artikel 57",
+          "chunk_nr": 26,
+          "abstand": 0.42355406284332275
+        },
+        {
+          "rang": 23,
+          "quelle": "Artikel 75",
+          "chunk_nr": 24,
+          "abstand": 0.42357122898101807
+        },
+        {
+          "rang": 24,
+          "quelle": "Artikel 3",
+          "chunk_nr": 46,
+          "abstand": 0.4261976480484009
+        },
+        {
+          "rang": 25,
+          "quelle": "Artikel 89",
+          "chunk_nr": 0,
+          "abstand": 0.4265778660774231
+        }
+      ]
+    },
+    {
+      "id": "beschwerde-1",
+      "herkunft": "neu",
+      "teilmenge": "Einzelfragen",
+      "beantwortbar": true,
+      "rang": null,
+      "richtige_stelle": {
+        "20": null,
+        "25": null
+      },
+      "treffer": [
+        {
+          "rang": 1,
+          "quelle": "Artikel 79",
+          "chunk_nr": 1,
+          "abstand": 0.3395916819572449
+        },
+        {
+          "rang": 2,
+          "quelle": "Artikel 95",
+          "chunk_nr": 5,
+          "abstand": 0.3583536148071289
+        },
+        {
+          "rang": 3,
+          "quelle": "Artikel 68",
+          "chunk_nr": 5,
+          "abstand": 0.36001813411712646
+        },
+        {
+          "rang": 4,
+          "quelle": "Artikel 7",
+          "chunk_nr": 4,
+          "abstand": 0.36341607570648193
+        },
+        {
+          "rang": 5,
+          "quelle": "Artikel 66",
+          "chunk_nr": 14,
+          "abstand": 0.38148033618927
+        },
+        {
+          "rang": 6,
+          "quelle": "Artikel 6",
+          "chunk_nr": 9,
+          "abstand": 0.38483184576034546
+        },
+        {
+          "rang": 7,
+          "quelle": "Artikel 75",
+          "chunk_nr": 4,
+          "abstand": 0.3867625594139099
+        },
+        {
+          "rang": 8,
+          "quelle": "Artikel 86",
+          "chunk_nr": 1,
+          "abstand": 0.39000874757766724
+        },
+        {
+          "rang": 9,
+          "quelle": "Artikel 3",
+          "chunk_nr": 14,
+          "abstand": 0.39069151878356934
+        },
+        {
+          "rang": 10,
+          "quelle": "Artikel 90",
+          "chunk_nr": 0,
+          "abstand": 0.3932669162750244
+        },
+        {
+          "rang": 11,
+          "quelle": "Artikel 4",
+          "chunk_nr": 12,
+          "abstand": 0.39480483531951904
+        },
+        {
+          "rang": 12,
+          "quelle": "Artikel 5",
+          "chunk_nr": 0,
+          "abstand": 0.39542824029922485
+        },
+        {
+          "rang": 13,
+          "quelle": "Artikel 75",
+          "chunk_nr": 17,
+          "abstand": 0.39826834201812744
+        },
+        {
+          "rang": 14,
+          "quelle": "Artikel 54",
+          "chunk_nr": 9,
+          "abstand": 0.3990206718444824
+        },
+        {
+          "rang": 15,
+          "quelle": "Artikel 93",
+          "chunk_nr": 1,
+          "abstand": 0.40383291244506836
+        },
+        {
+          "rang": 16,
+          "quelle": "Artikel 4",
+          "chunk_nr": 1,
+          "abstand": 0.40513527393341064
+        },
+        {
+          "rang": 17,
+          "quelle": "Artikel 52",
+          "chunk_nr": 2,
+          "abstand": 0.40872621536254883
+        },
+        {
+          "rang": 18,
+          "quelle": "Artikel 92",
+          "chunk_nr": 0,
+          "abstand": 0.40963172912597656
+        },
+        {
+          "rang": 19,
+          "quelle": "Artikel 3",
+          "chunk_nr": 46,
+          "abstand": 0.41049128770828247
+        },
+        {
+          "rang": 20,
+          "quelle": "Artikel 58",
+          "chunk_nr": 8,
+          "abstand": 0.4128534197807312
+        },
+        {
+          "rang": 21,
+          "quelle": "Artikel 95",
+          "chunk_nr": 4,
+          "abstand": 0.4134124517440796
+        },
+        {
+          "rang": 22,
+          "quelle": "Artikel 7",
+          "chunk_nr": 7,
+          "abstand": 0.4140375852584839
+        },
+        {
+          "rang": 23,
+          "quelle": "Artikel 75",
+          "chunk_nr": 9,
+          "abstand": 0.4166550040245056
+        },
+        {
+          "rang": 24,
+          "quelle": "Artikel 73",
+          "chunk_nr": 7,
+          "abstand": 0.422815203666687
+        },
+        {
+          "rang": 25,
+          "quelle": "Artikel 90",
+          "chunk_nr": 2,
+          "abstand": 0.42401957511901855
+        }
+      ]
+    },
+    {
+      "id": "reallabor-1",
+      "herkunft": "neu",
+      "teilmenge": "Stil -1",
+      "beantwortbar": true,
+      "rang": 1,
+      "richtige_stelle": {
+        "20": false,
+        "25": false
+      },
+      "treffer": [
+        {
+          "rang": 1,
+          "quelle": "Artikel 57",
+          "chunk_nr": 2,
+          "abstand": 0.2810875177383423
+        },
+        {
+          "rang": 2,
+          "quelle": "ANHANG VII",
+          "chunk_nr": 13,
+          "abstand": 0.29525911808013916
+        },
+        {
+          "rang": 3,
+          "quelle": "Artikel 58",
+          "chunk_nr": 11,
+          "abstand": 0.3078792095184326
+        },
+        {
+          "rang": 4,
+          "quelle": "Artikel 76",
+          "chunk_nr": 7,
+          "abstand": 0.31190645694732666
+        },
+        {
+          "rang": 5,
+          "quelle": "Artikel 57",
+          "chunk_nr": 23,
+          "abstand": 0.3140961527824402
+        },
+        {
+          "rang": 6,
+          "quelle": "Artikel 57",
+          "chunk_nr": 27,
+          "abstand": 0.31523245573043823
+        },
+        {
+          "rang": 7,
+          "quelle": "Artikel 84",
+          "chunk_nr": 0,
+          "abstand": 0.31752848625183105
+        },
+        {
+          "rang": 8,
+          "quelle": "Artikel 58",
+          "chunk_nr": 14,
+          "abstand": 0.3258829712867737
+        },
+        {
+          "rang": 9,
+          "quelle": "Artikel 60",
+          "chunk_nr": 10,
+          "abstand": 0.32756394147872925
+        },
+        {
+          "rang": 10,
+          "quelle": "Artikel 60",
+          "chunk_nr": 26,
+          "abstand": 0.33025050163269043
+        },
+        {
+          "rang": 11,
+          "quelle": "ANHANG VIII",
+          "chunk_nr": 4,
+          "abstand": 0.33211708068847656
+        },
+        {
+          "rang": 12,
+          "quelle": "Artikel 105",
+          "chunk_nr": 0,
+          "abstand": 0.33698129653930664
+        },
+        {
+          "rang": 13,
+          "quelle": "Artikel 110",
+          "chunk_nr": 1,
+          "abstand": 0.3375614881515503
+        },
+        {
+          "rang": 14,
+          "quelle": "Artikel 103",
+          "chunk_nr": 2,
+          "abstand": 0.3418448567390442
+        },
+        {
+          "rang": 15,
+          "quelle": "Artikel 104",
+          "chunk_nr": 2,
+          "abstand": 0.3418448567390442
+        },
+        {
+          "rang": 16,
+          "quelle": "Artikel 74",
+          "chunk_nr": 19,
+          "abstand": 0.34269845485687256
+        },
+        {
+          "rang": 17,
+          "quelle": "Artikel 107",
+          "chunk_nr": 2,
+          "abstand": 0.34361207485198975
+        },
+        {
+          "rang": 18,
+          "quelle": "Artikel 72",
+          "chunk_nr": 4,
+          "abstand": 0.3449009656906128
+        },
+        {
+          "rang": 19,
+          "quelle": "Artikel 2",
+          "chunk_nr": 12,
+          "abstand": 0.34577250480651855
+        },
+        {
+          "rang": 20,
+          "quelle": "Artikel 109",
+          "chunk_nr": 2,
+          "abstand": 0.3461986184120178
+        },
+        {
+          "rang": 21,
+          "quelle": "Artikel 78",
+          "chunk_nr": 3,
+          "abstand": 0.34948140382766724
+        },
+        {
+          "rang": 22,
+          "quelle": "Artikel 108",
+          "chunk_nr": 6,
+          "abstand": 0.3535517454147339
+        },
+        {
+          "rang": 23,
+          "quelle": "Artikel 55",
+          "chunk_nr": 5,
+          "abstand": 0.354921817779541
+        },
+        {
+          "rang": 24,
+          "quelle": "Artikel 58",
+          "chunk_nr": 12,
+          "abstand": 0.35656678676605225
+        },
+        {
+          "rang": 25,
+          "quelle": "Artikel 75",
+          "chunk_nr": 29,
+          "abstand": 0.358756422996521
+        }
+      ]
+    },
+    {
+      "id": "reallabor-2",
+      "herkunft": "neu",
+      "teilmenge": "Stil -2",
+      "beantwortbar": true,
+      "rang": 1,
+      "richtige_stelle": {
+        "20": false,
+        "25": true
+      },
+      "treffer": [
+        {
+          "rang": 1,
+          "quelle": "Artikel 57",
+          "chunk_nr": 2,
+          "abstand": 0.28859448432922363
+        },
+        {
+          "rang": 2,
+          "quelle": "Artikel 57",
+          "chunk_nr": 27,
+          "abstand": 0.2922442555427551
+        },
+        {
+          "rang": 3,
+          "quelle": "Artikel 57",
+          "chunk_nr": 9,
+          "abstand": 0.3192940950393677
+        },
+        {
+          "rang": 4,
+          "quelle": "Artikel 57",
+          "chunk_nr": 23,
+          "abstand": 0.32464200258255005
+        },
+        {
+          "rang": 5,
+          "quelle": "Artikel 57",
+          "chunk_nr": 8,
+          "abstand": 0.32896631956100464
+        },
+        {
+          "rang": 6,
+          "quelle": "Artikel 58",
+          "chunk_nr": 11,
+          "abstand": 0.32956963777542114
+        },
+        {
+          "rang": 7,
+          "quelle": "Artikel 75",
+          "chunk_nr": 9,
+          "abstand": 0.33124613761901855
+        },
+        {
+          "rang": 8,
+          "quelle": "Artikel 40",
+          "chunk_nr": 9,
+          "abstand": 0.3448202610015869
+        },
+        {
+          "rang": 9,
+          "quelle": "Artikel 84",
+          "chunk_nr": 0,
+          "abstand": 0.3476603627204895
+        },
+        {
+          "rang": 10,
+          "quelle": "ANHANG VII",
+          "chunk_nr": 13,
+          "abstand": 0.3489590883255005
+        },
+        {
+          "rang": 11,
+          "quelle": "Artikel 57",
+          "chunk_nr": 1,
+          "abstand": 0.35226935148239136
+        },
+        {
+          "rang": 12,
+          "quelle": "Artikel 66",
+          "chunk_nr": 6,
+          "abstand": 0.3597700595855713
+        },
+        {
+          "rang": 13,
+          "quelle": "Artikel 75",
+          "chunk_nr": 29,
+          "abstand": 0.3606081008911133
+        },
+        {
+          "rang": 14,
+          "quelle": "Artikel 79",
+          "chunk_nr": 1,
+          "abstand": 0.36199021339416504
+        },
+        {
+          "rang": 15,
+          "quelle": "Artikel 56",
+          "chunk_nr": 4,
+          "abstand": 0.36312252283096313
+        },
+        {
+          "rang": 16,
+          "quelle": "Artikel 75",
+          "chunk_nr": 2,
+          "abstand": 0.3653939962387085
+        },
+        {
+          "rang": 17,
+          "quelle": "Artikel 54",
+          "chunk_nr": 5,
+          "abstand": 0.3711625933647156
+        },
+        {
+          "rang": 18,
+          "quelle": "Artikel 40",
+          "chunk_nr": 10,
+          "abstand": 0.3733218312263489
+        },
+        {
+          "rang": 19,
+          "quelle": "Artikel 58",
+          "chunk_nr": 12,
+          "abstand": 0.3735746145248413
+        },
+        {
+          "rang": 20,
+          "quelle": "Artikel 57",
+          "chunk_nr": 5,
+          "abstand": 0.3735963702201843
+        },
+        {
+          "rang": 21,
+          "quelle": "Artikel 110",
+          "chunk_nr": 1,
+          "abstand": 0.3737151622772217
+        },
+        {
+          "rang": 22,
+          "quelle": "Artikel 57",
+          "chunk_nr": 3,
+          "abstand": 0.3750818967819214
+        },
+        {
+          "rang": 23,
+          "quelle": "Artikel 80",
+          "chunk_nr": 3,
+          "abstand": 0.375482439994812
+        },
+        {
+          "rang": 24,
+          "quelle": "Artikel 57",
+          "chunk_nr": 0,
+          "abstand": 0.3757691979408264
+        },
+        {
+          "rang": 25,
+          "quelle": "Artikel 74",
+          "chunk_nr": 19,
+          "abstand": 0.3761087656021118
+        }
+      ]
+    },
+    {
+      "id": "reallabor-3",
+      "herkunft": "neu",
+      "teilmenge": "Stil -3",
+      "beantwortbar": true,
+      "rang": 1,
+      "richtige_stelle": {
+        "20": true,
+        "25": true
+      },
+      "treffer": [
+        {
+          "rang": 1,
+          "quelle": "Artikel 57",
+          "chunk_nr": 0,
+          "abstand": 0.13621234893798828
+        },
+        {
+          "rang": 2,
+          "quelle": "Artikel 57",
+          "chunk_nr": 1,
+          "abstand": 0.27598345279693604
+        },
+        {
+          "rang": 3,
+          "quelle": "Artikel 57",
+          "chunk_nr": 30,
+          "abstand": 0.27977871894836426
+        },
+        {
+          "rang": 4,
+          "quelle": "Artikel 57",
+          "chunk_nr": 2,
+          "abstand": 0.2958313226699829
+        },
+        {
+          "rang": 5,
+          "quelle": "Artikel 57",
+          "chunk_nr": 29,
+          "abstand": 0.3076245188713074
+        },
+        {
+          "rang": 6,
+          "quelle": "Artikel 57",
+          "chunk_nr": 8,
+          "abstand": 0.3108503818511963
+        },
+        {
+          "rang": 7,
+          "quelle": "Artikel 65",
+          "chunk_nr": 2,
+          "abstand": 0.3147273063659668
+        },
+        {
+          "rang": 8,
+          "quelle": "Artikel 57",
+          "chunk_nr": 6,
+          "abstand": 0.315959095954895
+        },
+        {
+          "rang": 9,
+          "quelle": "Artikel 111",
+          "chunk_nr": 4,
+          "abstand": 0.31748127937316895
+        },
+        {
+          "rang": 10,
+          "quelle": "Artikel 57",
+          "chunk_nr": 4,
+          "abstand": 0.31979119777679443
+        },
+        {
+          "rang": 11,
+          "quelle": "Artikel 58",
+          "chunk_nr": 11,
+          "abstand": 0.32446229457855225
+        },
+        {
+          "rang": 12,
+          "quelle": "Artikel 66",
+          "chunk_nr": 13,
+          "abstand": 0.3253190517425537
+        },
+        {
+          "rang": 13,
+          "quelle": "Artikel 76",
+          "chunk_nr": 7,
+          "abstand": 0.3260335326194763
+        },
+        {
+          "rang": 14,
+          "quelle": "Artikel 57",
+          "chunk_nr": 21,
+          "abstand": 0.3353496789932251
+        },
+        {
+          "rang": 15,
+          "quelle": "Artikel 57",
+          "chunk_nr": 27,
+          "abstand": 0.343381404876709
+        },
+        {
+          "rang": 16,
+          "quelle": "Artikel 82",
+          "chunk_nr": 3,
+          "abstand": 0.352073073387146
+        },
+        {
+          "rang": 17,
+          "quelle": "Artikel 3",
+          "chunk_nr": 38,
+          "abstand": 0.3535342216491699
+        },
+        {
+          "rang": 18,
+          "quelle": "Artikel 57",
+          "chunk_nr": 5,
+          "abstand": 0.3535640835762024
+        },
+        {
+          "rang": 19,
+          "quelle": "Artikel 111",
+          "chunk_nr": 5,
+          "abstand": 0.3535799980163574
+        },
+        {
+          "rang": 20,
+          "quelle": "Artikel 58",
+          "chunk_nr": 12,
+          "abstand": 0.35444581508636475
+        },
+        {
+          "rang": 21,
+          "quelle": "Artikel 57",
+          "chunk_nr": 9,
+          "abstand": 0.3582451343536377
+        },
+        {
+          "rang": 22,
+          "quelle": "Artikel 6",
+          "chunk_nr": 11,
+          "abstand": 0.35920655727386475
+        },
+        {
+          "rang": 23,
+          "quelle": "Artikel 56",
+          "chunk_nr": 4,
+          "abstand": 0.3592507243156433
+        },
+        {
+          "rang": 24,
+          "quelle": "Artikel 57",
+          "chunk_nr": 23,
+          "abstand": 0.360390841960907
+        },
+        {
+          "rang": 25,
+          "quelle": "Artikel 65",
+          "chunk_nr": 4,
+          "abstand": 0.36225175857543945
+        }
+      ]
+    },
+    {
+      "id": "gpai-vertreter-1",
+      "herkunft": "neu",
+      "teilmenge": "Einzelfragen",
+      "beantwortbar": true,
+      "rang": 12,
+      "richtige_stelle": {
+        "20": null,
+        "25": null
+      },
+      "treffer": [
+        {
+          "rang": 1,
+          "quelle": "Artikel 57",
+          "chunk_nr": 2,
+          "abstand": 0.3460136651992798
+        },
+        {
+          "rang": 2,
+          "quelle": "Artikel 57",
+          "chunk_nr": 27,
+          "abstand": 0.378091037273407
+        },
+        {
+          "rang": 3,
+          "quelle": "Artikel 2",
+          "chunk_nr": 1,
+          "abstand": 0.4063437581062317
+        },
+        {
+          "rang": 4,
+          "quelle": "Artikel 2",
+          "chunk_nr": 8,
+          "abstand": 0.41293084621429443
+        },
+        {
+          "rang": 5,
+          "quelle": "ANHANG VII",
+          "chunk_nr": 13,
+          "abstand": 0.41932451725006104
+        },
+        {
+          "rang": 6,
+          "quelle": "Artikel 57",
+          "chunk_nr": 1,
+          "abstand": 0.4209755063056946
+        },
+        {
+          "rang": 7,
+          "quelle": "Artikel 57",
+          "chunk_nr": 5,
+          "abstand": 0.4257461428642273
+        },
+        {
+          "rang": 8,
+          "quelle": "Artikel 66",
+          "chunk_nr": 10,
+          "abstand": 0.4268910884857178
+        },
+        {
+          "rang": 9,
+          "quelle": "Artikel 58",
+          "chunk_nr": 10,
+          "abstand": 0.42846357822418213
+        },
+        {
+          "rang": 10,
+          "quelle": "Artikel 58",
+          "chunk_nr": 8,
+          "abstand": 0.43346089124679565
+        },
+        {
+          "rang": 11,
+          "quelle": "Artikel 58",
+          "chunk_nr": 11,
+          "abstand": 0.4341917037963867
+        },
+        {
+          "rang": 12,
+          "quelle": "Artikel 54",
+          "chunk_nr": 0,
+          "abstand": 0.435177206993103
+        },
+        {
+          "rang": 13,
+          "quelle": "Artikel 40",
+          "chunk_nr": 10,
+          "abstand": 0.4363408088684082
+        },
+        {
+          "rang": 14,
+          "quelle": "Artikel 70",
+          "chunk_nr": 10,
+          "abstand": 0.4406653046607971
+        },
+        {
+          "rang": 15,
+          "quelle": "Artikel 57",
+          "chunk_nr": 3,
+          "abstand": 0.44116389751434326
+        },
+        {
+          "rang": 16,
+          "quelle": "Artikel 65",
+          "chunk_nr": 0,
+          "abstand": 0.44207632541656494
+        },
+        {
+          "rang": 17,
+          "quelle": "Artikel 84",
+          "chunk_nr": 0,
+          "abstand": 0.45094430446624756
+        },
+        {
+          "rang": 18,
+          "quelle": "Artikel 74",
+          "chunk_nr": 19,
+          "abstand": 0.45427441596984863
+        },
+        {
+          "rang": 19,
+          "quelle": "Artikel 66",
+          "chunk_nr": 13,
+          "abstand": 0.4596741795539856
+        },
+        {
+          "rang": 20,
+          "quelle": "Artikel 4",
+          "chunk_nr": 3,
+          "abstand": 0.46006906032562256
+        },
+        {
+          "rang": 21,
+          "quelle": "Artikel 4",
+          "chunk_nr": 1,
+          "abstand": 0.4609088897705078
+        },
+        {
+          "rang": 22,
+          "quelle": "Artikel 40",
+          "chunk_nr": 9,
+          "abstand": 0.46251875162124634
+        },
+        {
+          "rang": 23,
+          "quelle": "Artikel 54",
+          "chunk_nr": 5,
+          "abstand": 0.4633033275604248
+        },
+        {
+          "rang": 24,
+          "quelle": "Artikel 100",
+          "chunk_nr": 6,
+          "abstand": 0.4677203893661499
+        },
+        {
+          "rang": 25,
+          "quelle": "ANHANG V",
+          "chunk_nr": 1,
+          "abstand": 0.4701961874961853
+        }
+      ]
+    },
+    {
+      "id": "protokolle-1",
+      "herkunft": "neu",
+      "teilmenge": "Stil -1",
+      "beantwortbar": true,
+      "rang": null,
+      "richtige_stelle": {
+        "20": false,
+        "25": false
+      },
+      "treffer": [
+        {
+          "rang": 1,
+          "quelle": "Artikel 44",
+          "chunk_nr": 2,
+          "abstand": 0.24729490280151367
+        },
+        {
+          "rang": 2,
+          "quelle": "Artikel 44",
+          "chunk_nr": 1,
+          "abstand": 0.2487504482269287
+        },
+        {
+          "rang": 3,
+          "quelle": "Artikel 79",
+          "chunk_nr": 15,
+          "abstand": 0.2677730917930603
+        },
+        {
+          "rang": 4,
+          "quelle": "Artikel 52",
+          "chunk_nr": 9,
+          "abstand": 0.29440969228744507
+        },
+        {
+          "rang": 5,
+          "quelle": "Artikel 52",
+          "chunk_nr": 0,
+          "abstand": 0.2948760390281677
+        },
+        {
+          "rang": 6,
+          "quelle": "Artikel 79",
+          "chunk_nr": 4,
+          "abstand": 0.2950465679168701
+        },
+        {
+          "rang": 7,
+          "quelle": "Artikel 79",
+          "chunk_nr": 8,
+          "abstand": 0.2952759861946106
+        },
+        {
+          "rang": 8,
+          "quelle": "Artikel 57",
+          "chunk_nr": 9,
+          "abstand": 0.3032428026199341
+        },
+        {
+          "rang": 9,
+          "quelle": "Artikel 3",
+          "chunk_nr": 14,
+          "abstand": 0.3055850863456726
+        },
+        {
+          "rang": 10,
+          "quelle": "Artikel 60",
+          "chunk_nr": 23,
+          "abstand": 0.30701589584350586
+        },
+        {
+          "rang": 11,
+          "quelle": "Artikel 55",
+          "chunk_nr": 3,
+          "abstand": 0.3090793490409851
+        },
+        {
+          "rang": 12,
+          "quelle": "Artikel 36",
+          "chunk_nr": 20,
+          "abstand": 0.3200174570083618
+        },
+        {
+          "rang": 13,
+          "quelle": "Artikel 75",
+          "chunk_nr": 9,
+          "abstand": 0.3200652003288269
+        },
+        {
+          "rang": 14,
+          "quelle": "Artikel 79",
+          "chunk_nr": 16,
+          "abstand": 0.3279688358306885
+        },
+        {
+          "rang": 15,
+          "quelle": "Artikel 3",
+          "chunk_nr": 46,
+          "abstand": 0.33087706565856934
+        },
+        {
+          "rang": 16,
+          "quelle": "Artikel 111",
+          "chunk_nr": 5,
+          "abstand": 0.33495914936065674
+        },
+        {
+          "rang": 17,
+          "quelle": "Artikel 80",
+          "chunk_nr": 2,
+          "abstand": 0.3366079330444336
+        },
+        {
+          "rang": 18,
+          "quelle": "Artikel 111",
+          "chunk_nr": 4,
+          "abstand": 0.3454209566116333
+        },
+        {
+          "rang": 19,
+          "quelle": "Artikel 75",
+          "chunk_nr": 24,
+          "abstand": 0.3459808826446533
+        },
+        {
+          "rang": 20,
+          "quelle": "Artikel 58",
+          "chunk_nr": 12,
+          "abstand": 0.347631573677063
+        },
+        {
+          "rang": 21,
+          "quelle": "Artikel 6",
+          "chunk_nr": 9,
+          "abstand": 0.34918349981307983
+        },
+        {
+          "rang": 22,
+          "quelle": "Artikel 46",
+          "chunk_nr": 3,
+          "abstand": 0.3510931134223938
+        },
+        {
+          "rang": 23,
+          "quelle": "Artikel 3",
+          "chunk_nr": 47,
+          "abstand": 0.35180848836898804
+        },
+        {
+          "rang": 24,
+          "quelle": "Artikel 3",
+          "chunk_nr": 9,
+          "abstand": 0.35229945182800293
+        },
+        {
+          "rang": 25,
+          "quelle": "Artikel 54",
+          "chunk_nr": 9,
+          "abstand": 0.3553600311279297
+        }
+      ]
+    },
+    {
+      "id": "protokolle-2",
+      "herkunft": "neu",
+      "teilmenge": "Stil -2",
+      "beantwortbar": true,
+      "rang": null,
+      "richtige_stelle": {
+        "20": false,
+        "25": false
+      },
+      "treffer": [
+        {
+          "rang": 1,
+          "quelle": "Artikel 44",
+          "chunk_nr": 1,
+          "abstand": 0.2999398708343506
+        },
+        {
+          "rang": 2,
+          "quelle": "Artikel 44",
+          "chunk_nr": 2,
+          "abstand": 0.3138001561164856
+        },
+        {
+          "rang": 3,
+          "quelle": "Artikel 52",
+          "chunk_nr": 9,
+          "abstand": 0.37538063526153564
+        },
+        {
+          "rang": 4,
+          "quelle": "Artikel 60",
+          "chunk_nr": 23,
+          "abstand": 0.384358286857605
+        },
+        {
+          "rang": 5,
+          "quelle": "Artikel 57",
+          "chunk_nr": 9,
+          "abstand": 0.3858625292778015
+        },
+        {
+          "rang": 6,
+          "quelle": "Artikel 52",
+          "chunk_nr": 0,
+          "abstand": 0.39274370670318604
+        },
+        {
+          "rang": 7,
+          "quelle": "Artikel 6",
+          "chunk_nr": 9,
+          "abstand": 0.3945273160934448
+        },
+        {
+          "rang": 8,
+          "quelle": "Artikel 54",
+          "chunk_nr": 9,
+          "abstand": 0.39942991733551025
+        },
+        {
+          "rang": 9,
+          "quelle": "Artikel 3",
+          "chunk_nr": 14,
+          "abstand": 0.4060436487197876
+        },
+        {
+          "rang": 10,
+          "quelle": "Artikel 55",
+          "chunk_nr": 3,
+          "abstand": 0.4090821146965027
+        },
+        {
+          "rang": 11,
+          "quelle": "Artikel 36",
+          "chunk_nr": 20,
+          "abstand": 0.4093571901321411
+        },
+        {
+          "rang": 12,
+          "quelle": "Artikel 79",
+          "chunk_nr": 4,
+          "abstand": 0.41087889671325684
+        },
+        {
+          "rang": 13,
+          "quelle": "Artikel 79",
+          "chunk_nr": 15,
+          "abstand": 0.41193199157714844
+        },
+        {
+          "rang": 14,
+          "quelle": "Artikel 3",
+          "chunk_nr": 9,
+          "abstand": 0.41269421577453613
+        },
+        {
+          "rang": 15,
+          "quelle": "Artikel 79",
+          "chunk_nr": 16,
+          "abstand": 0.4150787591934204
+        },
+        {
+          "rang": 16,
+          "quelle": "Artikel 79",
+          "chunk_nr": 1,
+          "abstand": 0.4156988859176636
+        },
+        {
+          "rang": 17,
+          "quelle": "Artikel 3",
+          "chunk_nr": 46,
+          "abstand": 0.4187766909599304
+        },
+        {
+          "rang": 18,
+          "quelle": "ANHANG XI",
+          "chunk_nr": 1,
+          "abstand": 0.41896486282348633
+        },
+        {
+          "rang": 19,
+          "quelle": "ANHANG IV",
+          "chunk_nr": 11,
+          "abstand": 0.421394407749176
+        },
+        {
+          "rang": 20,
+          "quelle": "Artikel 7",
+          "chunk_nr": 1,
+          "abstand": 0.4271455407142639
+        },
+        {
+          "rang": 21,
+          "quelle": "Artikel 3",
+          "chunk_nr": 47,
+          "abstand": 0.42793750762939453
+        },
+        {
+          "rang": 22,
+          "quelle": "Artikel 111",
+          "chunk_nr": 0,
+          "abstand": 0.43594062328338623
+        },
+        {
+          "rang": 23,
+          "quelle": "Artikel 75",
+          "chunk_nr": 11,
+          "abstand": 0.43790388107299805
+        },
+        {
+          "rang": 24,
+          "quelle": "Artikel 75",
+          "chunk_nr": 72,
+          "abstand": 0.4383387565612793
+        },
+        {
+          "rang": 25,
+          "quelle": "Artikel 111",
+          "chunk_nr": 4,
+          "abstand": 0.4425165057182312
+        }
+      ]
+    },
+    {
+      "id": "protokolle-3",
+      "herkunft": "neu",
+      "teilmenge": "Stil -3",
+      "beantwortbar": true,
+      "rang": 1,
+      "richtige_stelle": {
+        "20": true,
+        "25": true
+      },
+      "treffer": [
+        {
+          "rang": 1,
+          "quelle": "Artikel 19",
+          "chunk_nr": 0,
+          "abstand": 0.10471546649932861
+        },
+        {
+          "rang": 2,
+          "quelle": "Artikel 13",
+          "chunk_nr": 9,
+          "abstand": 0.182714581489563
+        },
+        {
+          "rang": 3,
+          "quelle": "Artikel 22",
+          "chunk_nr": 5,
+          "abstand": 0.18816757202148438
+        },
+        {
+          "rang": 4,
+          "quelle": "Artikel 12",
+          "chunk_nr": 0,
+          "abstand": 0.19362419843673706
+        },
+        {
+          "rang": 5,
+          "quelle": "Artikel 14",
+          "chunk_nr": 3,
+          "abstand": 0.2082669734954834
+        },
+        {
+          "rang": 6,
+          "quelle": "Artikel 47",
+          "chunk_nr": 0,
+          "abstand": 0.21104413270950317
+        },
+        {
+          "rang": 7,
+          "quelle": "Artikel 22",
+          "chunk_nr": 6,
+          "abstand": 0.21949470043182373
+        },
+        {
+          "rang": 8,
+          "quelle": "Artikel 15",
+          "chunk_nr": 4,
+          "abstand": 0.2236003875732422
+        },
+        {
+          "rang": 9,
+          "quelle": "Artikel 72",
+          "chunk_nr": 1,
+          "abstand": 0.23167598247528076
+        },
+        {
+          "rang": 10,
+          "quelle": "Artikel 15",
+          "chunk_nr": 5,
+          "abstand": 0.23718678951263428
+        },
+        {
+          "rang": 11,
+          "quelle": "Artikel 12",
+          "chunk_nr": 2,
+          "abstand": 0.2390282154083252
+        },
+        {
+          "rang": 12,
+          "quelle": "Artikel 36",
+          "chunk_nr": 19,
+          "abstand": 0.2406443953514099
+        },
+        {
+          "rang": 13,
+          "quelle": "Artikel 26",
+          "chunk_nr": 7,
+          "abstand": 0.24139833450317383
+        },
+        {
+          "rang": 14,
+          "quelle": "Artikel 19",
+          "chunk_nr": 1,
+          "abstand": 0.25046586990356445
+        },
+        {
+          "rang": 15,
+          "quelle": "Artikel 43",
+          "chunk_nr": 17,
+          "abstand": 0.2506098747253418
+        },
+        {
+          "rang": 16,
+          "quelle": "Artikel 25",
+          "chunk_nr": 10,
+          "abstand": 0.25152480602264404
+        },
+        {
+          "rang": 17,
+          "quelle": "Artikel 49",
+          "chunk_nr": 0,
+          "abstand": 0.2524716854095459
+        },
+        {
+          "rang": 18,
+          "quelle": "Artikel 14",
+          "chunk_nr": 2,
+          "abstand": 0.2554347515106201
+        },
+        {
+          "rang": 19,
+          "quelle": "Artikel 24",
+          "chunk_nr": 2,
+          "abstand": 0.25702083110809326
+        },
+        {
+          "rang": 20,
+          "quelle": "Artikel 15",
+          "chunk_nr": 0,
+          "abstand": 0.25865060091018677
+        },
+        {
+          "rang": 21,
+          "quelle": "Artikel 14",
+          "chunk_nr": 7,
+          "abstand": 0.2637585997581482
+        },
+        {
+          "rang": 22,
+          "quelle": "Artikel 9",
+          "chunk_nr": 11,
+          "abstand": 0.2645528316497803
+        },
+        {
+          "rang": 23,
+          "quelle": "Artikel 20",
+          "chunk_nr": 0,
+          "abstand": 0.2672121524810791
+        },
+        {
+          "rang": 24,
+          "quelle": "Artikel 27",
+          "chunk_nr": 5,
+          "abstand": 0.26764678955078125
+        },
+        {
+          "rang": 25,
+          "quelle": "Artikel 15",
+          "chunk_nr": 3,
+          "abstand": 0.26840972900390625
+        }
+      ]
+    },
+    {
+      "id": "gpai-frist-1",
+      "herkunft": "neu",
+      "teilmenge": "Stil -1",
+      "beantwortbar": true,
+      "rang": 1,
+      "richtige_stelle": {
+        "20": true,
+        "25": true
+      },
+      "treffer": [
+        {
+          "rang": 1,
+          "quelle": "Artikel 111",
+          "chunk_nr": 4,
+          "abstand": 0.22274303436279297
+        },
+        {
+          "rang": 2,
+          "quelle": "Artikel 111",
+          "chunk_nr": 5,
+          "abstand": 0.27300989627838135
+        },
+        {
+          "rang": 3,
+          "quelle": "Artikel 111",
+          "chunk_nr": 0,
+          "abstand": 0.2945871353149414
+        },
+        {
+          "rang": 4,
+          "quelle": "Artikel 75",
+          "chunk_nr": 9,
+          "abstand": 0.32947707176208496
+        },
+        {
+          "rang": 5,
+          "quelle": "Artikel 44",
+          "chunk_nr": 1,
+          "abstand": 0.3327189087867737
+        },
+        {
+          "rang": 6,
+          "quelle": "Artikel 52",
+          "chunk_nr": 9,
+          "abstand": 0.33426713943481445
+        },
+        {
+          "rang": 7,
+          "quelle": "Artikel 6",
+          "chunk_nr": 11,
+          "abstand": 0.3470737934112549
+        },
+        {
+          "rang": 8,
+          "quelle": "Artikel 79",
+          "chunk_nr": 15,
+          "abstand": 0.3490716218948364
+        },
+        {
+          "rang": 9,
+          "quelle": "Artikel 57",
+          "chunk_nr": 0,
+          "abstand": 0.3500422239303589
+        },
+        {
+          "rang": 10,
+          "quelle": "Artikel 80",
+          "chunk_nr": 2,
+          "abstand": 0.3522389531135559
+        },
+        {
+          "rang": 11,
+          "quelle": "Artikel 72",
+          "chunk_nr": 4,
+          "abstand": 0.3610326051712036
+        },
+        {
+          "rang": 12,
+          "quelle": "Artikel 57",
+          "chunk_nr": 9,
+          "abstand": 0.3631134629249573
+        },
+        {
+          "rang": 13,
+          "quelle": "Artikel 44",
+          "chunk_nr": 2,
+          "abstand": 0.3644294738769531
+        },
+        {
+          "rang": 14,
+          "quelle": "Artikel 111",
+          "chunk_nr": 1,
+          "abstand": 0.3705739974975586
+        },
+        {
+          "rang": 15,
+          "quelle": "ANHANG XII",
+          "chunk_nr": 1,
+          "abstand": 0.38039255142211914
+        },
+        {
+          "rang": 16,
+          "quelle": "ANHANG XI",
+          "chunk_nr": 1,
+          "abstand": 0.3811349868774414
+        },
+        {
+          "rang": 17,
+          "quelle": "Artikel 52",
+          "chunk_nr": 8,
+          "abstand": 0.38756483793258667
+        },
+        {
+          "rang": 18,
+          "quelle": "Artikel 93",
+          "chunk_nr": 1,
+          "abstand": 0.3930988907814026
+        },
+        {
+          "rang": 19,
+          "quelle": "Artikel 55",
+          "chunk_nr": 3,
+          "abstand": 0.3941690921783447
+        },
+        {
+          "rang": 20,
+          "quelle": "Artikel 54",
+          "chunk_nr": 5,
+          "abstand": 0.39419102668762207
+        },
+        {
+          "rang": 21,
+          "quelle": "Artikel 79",
+          "chunk_nr": 4,
+          "abstand": 0.39442771673202515
+        },
+        {
+          "rang": 22,
+          "quelle": "Artikel 3",
+          "chunk_nr": 7,
+          "abstand": 0.40029770135879517
+        },
+        {
+          "rang": 23,
+          "quelle": "Artikel 91",
+          "chunk_nr": 3,
+          "abstand": 0.40415579080581665
+        },
+        {
+          "rang": 24,
+          "quelle": "Artikel 66",
+          "chunk_nr": 7,
+          "abstand": 0.4052877426147461
+        },
+        {
+          "rang": 25,
+          "quelle": "Artikel 113",
+          "chunk_nr": 2,
+          "abstand": 0.40528881549835205
+        }
+      ]
+    },
+    {
+      "id": "gpai-frist-2",
+      "herkunft": "neu",
+      "teilmenge": "Stil -2",
+      "beantwortbar": true,
+      "rang": 1,
+      "richtige_stelle": {
+        "20": true,
+        "25": true
+      },
+      "treffer": [
+        {
+          "rang": 1,
+          "quelle": "Artikel 111",
+          "chunk_nr": 0,
+          "abstand": 0.32138097286224365
+        },
+        {
+          "rang": 2,
+          "quelle": "Artikel 111",
+          "chunk_nr": 4,
+          "abstand": 0.34533029794692993
+        },
+        {
+          "rang": 3,
+          "quelle": "Artikel 44",
+          "chunk_nr": 1,
+          "abstand": 0.36950159072875977
+        },
+        {
+          "rang": 4,
+          "quelle": "Artikel 111",
+          "chunk_nr": 5,
+          "abstand": 0.3756599426269531
+        },
+        {
+          "rang": 5,
+          "quelle": "Artikel 52",
+          "chunk_nr": 9,
+          "abstand": 0.4017954468727112
+        },
+        {
+          "rang": 6,
+          "quelle": "Artikel 44",
+          "chunk_nr": 2,
+          "abstand": 0.40588003396987915
+        },
+        {
+          "rang": 7,
+          "quelle": "Artikel 75",
+          "chunk_nr": 9,
+          "abstand": 0.4114086627960205
+        },
+        {
+          "rang": 8,
+          "quelle": "Artikel 6",
+          "chunk_nr": 11,
+          "abstand": 0.427554726600647
+        },
+        {
+          "rang": 9,
+          "quelle": "Artikel 57",
+          "chunk_nr": 0,
+          "abstand": 0.4419347643852234
+        },
+        {
+          "rang": 10,
+          "quelle": "Artikel 52",
+          "chunk_nr": 8,
+          "abstand": 0.44354313611984253
+        },
+        {
+          "rang": 11,
+          "quelle": "Artikel 79",
+          "chunk_nr": 15,
+          "abstand": 0.443878710269928
+        },
+        {
+          "rang": 12,
+          "quelle": "Artikel 111",
+          "chunk_nr": 1,
+          "abstand": 0.4470865726470947
+        },
+        {
+          "rang": 13,
+          "quelle": "ANHANG XI",
+          "chunk_nr": 1,
+          "abstand": 0.4537172317504883
+        },
+        {
+          "rang": 14,
+          "quelle": "Artikel 57",
+          "chunk_nr": 9,
+          "abstand": 0.4537366032600403
+        },
+        {
+          "rang": 15,
+          "quelle": "Artikel 72",
+          "chunk_nr": 4,
+          "abstand": 0.455544650554657
+        },
+        {
+          "rang": 16,
+          "quelle": "Artikel 113",
+          "chunk_nr": 2,
+          "abstand": 0.4809530973434448
+        },
+        {
+          "rang": 17,
+          "quelle": "ANHANG XII",
+          "chunk_nr": 1,
+          "abstand": 0.4865548014640808
+        },
+        {
+          "rang": 18,
+          "quelle": "Artikel 52",
+          "chunk_nr": 0,
+          "abstand": 0.4892030954360962
+        },
+        {
+          "rang": 19,
+          "quelle": "Artikel 79",
+          "chunk_nr": 8,
+          "abstand": 0.4918223023414612
+        },
+        {
+          "rang": 20,
+          "quelle": "Artikel 80",
+          "chunk_nr": 2,
+          "abstand": 0.495569109916687
+        },
+        {
+          "rang": 21,
+          "quelle": "Artikel 79",
+          "chunk_nr": 4,
+          "abstand": 0.4959341287612915
+        },
+        {
+          "rang": 22,
+          "quelle": "Artikel 54",
+          "chunk_nr": 5,
+          "abstand": 0.4960460066795349
+        },
+        {
+          "rang": 23,
+          "quelle": "Artikel 91",
+          "chunk_nr": 3,
+          "abstand": 0.49948644638061523
+        },
+        {
+          "rang": 24,
+          "quelle": "ANHANG IV",
+          "chunk_nr": 1,
+          "abstand": 0.5019230246543884
+        },
+        {
+          "rang": 25,
+          "quelle": "Artikel 79",
+          "chunk_nr": 16,
+          "abstand": 0.5029305219650269
+        }
+      ]
+    },
+    {
+      "id": "gpai-frist-3",
+      "herkunft": "neu",
+      "teilmenge": "Stil -3",
+      "beantwortbar": true,
+      "rang": 1,
+      "richtige_stelle": {
+        "20": true,
+        "25": true
+      },
+      "treffer": [
+        {
+          "rang": 1,
+          "quelle": "Artikel 111",
+          "chunk_nr": 4,
+          "abstand": 0.12082099914550781
+        },
+        {
+          "rang": 2,
+          "quelle": "Artikel 111",
+          "chunk_nr": 5,
+          "abstand": 0.17420262098312378
+        },
+        {
+          "rang": 3,
+          "quelle": "Artikel 111",
+          "chunk_nr": 0,
+          "abstand": 0.22464460134506226
+        },
+        {
+          "rang": 4,
+          "quelle": "ANHANG XII",
+          "chunk_nr": 1,
+          "abstand": 0.2516975998878479
+        },
+        {
+          "rang": 5,
+          "quelle": "Artikel 80",
+          "chunk_nr": 2,
+          "abstand": 0.27744060754776
+        },
+        {
+          "rang": 6,
+          "quelle": "Artikel 52",
+          "chunk_nr": 0,
+          "abstand": 0.28008997440338135
+        },
+        {
+          "rang": 7,
+          "quelle": "Artikel 57",
+          "chunk_nr": 9,
+          "abstand": 0.2809605598449707
+        },
+        {
+          "rang": 8,
+          "quelle": "Artikel 57",
+          "chunk_nr": 0,
+          "abstand": 0.28181350231170654
+        },
+        {
+          "rang": 9,
+          "quelle": "Artikel 80",
+          "chunk_nr": 4,
+          "abstand": 0.2825402021408081
+        },
+        {
+          "rang": 10,
+          "quelle": "Artikel 54",
+          "chunk_nr": 5,
+          "abstand": 0.28943538665771484
+        },
+        {
+          "rang": 11,
+          "quelle": "Artikel 79",
+          "chunk_nr": 15,
+          "abstand": 0.28965842723846436
+        },
+        {
+          "rang": 12,
+          "quelle": "Artikel 52",
+          "chunk_nr": 9,
+          "abstand": 0.29071521759033203
+        },
+        {
+          "rang": 13,
+          "quelle": "Artikel 91",
+          "chunk_nr": 3,
+          "abstand": 0.2932504415512085
+        },
+        {
+          "rang": 14,
+          "quelle": "Artikel 79",
+          "chunk_nr": 4,
+          "abstand": 0.29367637634277344
+        },
+        {
+          "rang": 15,
+          "quelle": "Artikel 75",
+          "chunk_nr": 9,
+          "abstand": 0.2976979613304138
+        },
+        {
+          "rang": 16,
+          "quelle": "Artikel 44",
+          "chunk_nr": 1,
+          "abstand": 0.2981793284416199
+        },
+        {
+          "rang": 17,
+          "quelle": "ANHANG XI",
+          "chunk_nr": 1,
+          "abstand": 0.30029624700546265
+        },
+        {
+          "rang": 18,
+          "quelle": "Artikel 44",
+          "chunk_nr": 2,
+          "abstand": 0.30987250804901123
+        },
+        {
+          "rang": 19,
+          "quelle": "Artikel 82",
+          "chunk_nr": 2,
+          "abstand": 0.3154560327529907
+        },
+        {
+          "rang": 20,
+          "quelle": "Artikel 6",
+          "chunk_nr": 11,
+          "abstand": 0.3162081241607666
+        },
+        {
+          "rang": 21,
+          "quelle": "Artikel 80",
+          "chunk_nr": 5,
+          "abstand": 0.31664586067199707
+        },
+        {
+          "rang": 22,
+          "quelle": "Artikel 53",
+          "chunk_nr": 7,
+          "abstand": 0.3192262053489685
+        },
+        {
+          "rang": 23,
+          "quelle": "Artikel 54",
+          "chunk_nr": 0,
+          "abstand": 0.3283653259277344
+        },
+        {
+          "rang": 24,
+          "quelle": "Artikel 72",
+          "chunk_nr": 4,
+          "abstand": 0.33046239614486694
+        },
+        {
+          "rang": 25,
+          "quelle": "Artikel 52",
+          "chunk_nr": 8,
+          "abstand": 0.3306095600128174
+        }
+      ]
+    },
+    {
+      "id": "betreiber-strafe-1",
+      "herkunft": "neu",
+      "teilmenge": "Einzelfragen",
+      "beantwortbar": true,
+      "rang": null,
+      "richtige_stelle": {
+        "20": false,
+        "25": false
+      },
+      "treffer": [
+        {
+          "rang": 1,
+          "quelle": "Artikel 54",
+          "chunk_nr": 9,
+          "abstand": 0.24357306957244873
+        },
+        {
+          "rang": 2,
+          "quelle": "Artikel 79",
+          "chunk_nr": 1,
+          "abstand": 0.31341129541397095
+        },
+        {
+          "rang": 3,
+          "quelle": "Artikel 55",
+          "chunk_nr": 3,
+          "abstand": 0.32026273012161255
+        },
+        {
+          "rang": 4,
+          "quelle": "Artikel 57",
+          "chunk_nr": 9,
+          "abstand": 0.32752323150634766
+        },
+        {
+          "rang": 5,
+          "quelle": "Artikel 6",
+          "chunk_nr": 9,
+          "abstand": 0.34218907356262207
+        },
+        {
+          "rang": 6,
+          "quelle": "Artikel 90",
+          "chunk_nr": 0,
+          "abstand": 0.3434412479400635
+        },
+        {
+          "rang": 7,
+          "quelle": "Artikel 93",
+          "chunk_nr": 1,
+          "abstand": 0.3467928171157837
+        },
+        {
+          "rang": 8,
+          "quelle": "Artikel 7",
+          "chunk_nr": 1,
+          "abstand": 0.34702861309051514
+        },
+        {
+          "rang": 9,
+          "quelle": "Artikel 9",
+          "chunk_nr": 4,
+          "abstand": 0.36020714044570923
+        },
+        {
+          "rang": 10,
+          "quelle": "Artikel 56",
+          "chunk_nr": 4,
+          "abstand": 0.3606005311012268
+        },
+        {
+          "rang": 11,
+          "quelle": "Artikel 6",
+          "chunk_nr": 3,
+          "abstand": 0.36448127031326294
+        },
+        {
+          "rang": 12,
+          "quelle": "Artikel 3",
+          "chunk_nr": 56,
+          "abstand": 0.3664358854293823
+        },
+        {
+          "rang": 13,
+          "quelle": "Artikel 79",
+          "chunk_nr": 0,
+          "abstand": 0.3671412467956543
+        },
+        {
+          "rang": 14,
+          "quelle": "Artikel 3",
+          "chunk_nr": 46,
+          "abstand": 0.3702858090400696
+        },
+        {
+          "rang": 15,
+          "quelle": "Artikel 40",
+          "chunk_nr": 3,
+          "abstand": 0.3704049587249756
+        },
+        {
+          "rang": 16,
+          "quelle": "Artikel 52",
+          "chunk_nr": 2,
+          "abstand": 0.3731067180633545
+        },
+        {
+          "rang": 17,
+          "quelle": "Artikel 52",
+          "chunk_nr": 4,
+          "abstand": 0.37588661909103394
+        },
+        {
+          "rang": 18,
+          "quelle": "Artikel 51",
+          "chunk_nr": 0,
+          "abstand": 0.3770049810409546
+        },
+        {
+          "rang": 19,
+          "quelle": "Artikel 53",
+          "chunk_nr": 7,
+          "abstand": 0.37824976444244385
+        },
+        {
+          "rang": 20,
+          "quelle": "Artikel 15",
+          "chunk_nr": 6,
+          "abstand": 0.3808072805404663
+        },
+        {
+          "rang": 21,
+          "quelle": "Artikel 4",
+          "chunk_nr": 1,
+          "abstand": 0.38244950771331787
+        },
+        {
+          "rang": 22,
+          "quelle": "ANHANG III",
+          "chunk_nr": 11,
+          "abstand": 0.38405877351760864
+        },
+        {
+          "rang": 23,
+          "quelle": "Artikel 53",
+          "chunk_nr": 2,
+          "abstand": 0.38657259941101074
+        },
+        {
+          "rang": 24,
+          "quelle": "Artikel 58",
+          "chunk_nr": 12,
+          "abstand": 0.3866921663284302
+        },
+        {
+          "rang": 25,
+          "quelle": "Artikel 3",
+          "chunk_nr": 14,
+          "abstand": 0.38809287548065186
+        }
+      ]
+    },
+    {
+      "id": "gebuehr-1",
+      "herkunft": "neu",
+      "teilmenge": "Stil -1",
+      "beantwortbar": false,
+      "rang": null,
+      "richtige_stelle": {
+        "20": null,
+        "25": null
+      },
+      "treffer": [
+        {
+          "rang": 1,
+          "quelle": "Artikel 101",
+          "chunk_nr": 0,
+          "abstand": 0.3310149908065796
+        },
+        {
+          "rang": 2,
+          "quelle": "Artikel 100",
+          "chunk_nr": 6,
+          "abstand": 0.3327953815460205
+        },
+        {
+          "rang": 3,
+          "quelle": "Artikel 99",
+          "chunk_nr": 3,
+          "abstand": 0.36044538021087646
+        },
+        {
+          "rang": 4,
+          "quelle": "Artikel 90",
+          "chunk_nr": 0,
+          "abstand": 0.3773568868637085
+        },
+        {
+          "rang": 5,
+          "quelle": "Artikel 100",
+          "chunk_nr": 5,
+          "abstand": 0.3830602169036865
+        },
+        {
+          "rang": 6,
+          "quelle": "Artikel 92",
+          "chunk_nr": 0,
+          "abstand": 0.3964459300041199
+        },
+        {
+          "rang": 7,
+          "quelle": "Artikel 73",
+          "chunk_nr": 6,
+          "abstand": 0.3983913064002991
+        },
+        {
+          "rang": 8,
+          "quelle": "Artikel 6",
+          "chunk_nr": 9,
+          "abstand": 0.3985968828201294
+        },
+        {
+          "rang": 9,
+          "quelle": "Artikel 79",
+          "chunk_nr": 0,
+          "abstand": 0.40297621488571167
+        },
+        {
+          "rang": 10,
+          "quelle": "Artikel 101",
+          "chunk_nr": 4,
+          "abstand": 0.408908486366272
+        },
+        {
+          "rang": 11,
+          "quelle": "Artikel 75",
+          "chunk_nr": 11,
+          "abstand": 0.4116019010543823
+        },
+        {
+          "rang": 12,
+          "quelle": "ANHANG XIII",
+          "chunk_nr": 0,
+          "abstand": 0.41881418228149414
+        },
+        {
+          "rang": 13,
+          "quelle": "Artikel 101",
+          "chunk_nr": 2,
+          "abstand": 0.4192866086959839
+        },
+        {
+          "rang": 14,
+          "quelle": "Artikel 52",
+          "chunk_nr": 5,
+          "abstand": 0.4245522618293762
+        },
+        {
+          "rang": 15,
+          "quelle": "Artikel 99",
+          "chunk_nr": 10,
+          "abstand": 0.4262845516204834
+        },
+        {
+          "rang": 16,
+          "quelle": "Artikel 75",
+          "chunk_nr": 27,
+          "abstand": 0.4265952706336975
+        },
+        {
+          "rang": 17,
+          "quelle": "Artikel 3",
+          "chunk_nr": 47,
+          "abstand": 0.42778170108795166
+        },
+        {
+          "rang": 18,
+          "quelle": "Artikel 51",
+          "chunk_nr": 2,
+          "abstand": 0.4284822344779968
+        },
+        {
+          "rang": 19,
+          "quelle": "ANHANG VII",
+          "chunk_nr": 25,
+          "abstand": 0.4288194179534912
+        },
+        {
+          "rang": 20,
+          "quelle": "Artikel 79",
+          "chunk_nr": 1,
+          "abstand": 0.42913365364074707
+        },
+        {
+          "rang": 21,
+          "quelle": "Artikel 80",
+          "chunk_nr": 0,
+          "abstand": 0.43058526515960693
+        },
+        {
+          "rang": 22,
+          "quelle": "Artikel 55",
+          "chunk_nr": 5,
+          "abstand": 0.43100953102111816
+        },
+        {
+          "rang": 23,
+          "quelle": "Artikel 92",
+          "chunk_nr": 1,
+          "abstand": 0.43220996856689453
+        },
+        {
+          "rang": 24,
+          "quelle": "Artikel 75",
+          "chunk_nr": 14,
+          "abstand": 0.4394265413284302
+        },
+        {
+          "rang": 25,
+          "quelle": "Artikel 74",
+          "chunk_nr": 19,
+          "abstand": 0.44050121307373047
+        }
+      ]
+    },
+    {
+      "id": "gebuehr-2",
+      "herkunft": "neu",
+      "teilmenge": "Stil -2",
+      "beantwortbar": false,
+      "rang": null,
+      "richtige_stelle": {
+        "20": null,
+        "25": null
+      },
+      "treffer": [
+        {
+          "rang": 1,
+          "quelle": "Artikel 101",
+          "chunk_nr": 4,
+          "abstand": 0.34824705123901367
+        },
+        {
+          "rang": 2,
+          "quelle": "Artikel 75",
+          "chunk_nr": 35,
+          "abstand": 0.35281574726104736
+        },
+        {
+          "rang": 3,
+          "quelle": "Artikel 100",
+          "chunk_nr": 6,
+          "abstand": 0.36144423484802246
+        },
+        {
+          "rang": 4,
+          "quelle": "Artikel 90",
+          "chunk_nr": 0,
+          "abstand": 0.3625403642654419
+        },
+        {
+          "rang": 5,
+          "quelle": "Artikel 101",
+          "chunk_nr": 2,
+          "abstand": 0.36787617206573486
+        },
+        {
+          "rang": 6,
+          "quelle": "Artikel 79",
+          "chunk_nr": 1,
+          "abstand": 0.36940693855285645
+        },
+        {
+          "rang": 7,
+          "quelle": "Artikel 75",
+          "chunk_nr": 38,
+          "abstand": 0.3724799156188965
+        },
+        {
+          "rang": 8,
+          "quelle": "Artikel 73",
+          "chunk_nr": 6,
+          "abstand": 0.38058412075042725
+        },
+        {
+          "rang": 9,
+          "quelle": "Artikel 80",
+          "chunk_nr": 0,
+          "abstand": 0.3806946277618408
+        },
+        {
+          "rang": 10,
+          "quelle": "Artikel 101",
+          "chunk_nr": 0,
+          "abstand": 0.38078415393829346
+        },
+        {
+          "rang": 11,
+          "quelle": "Artikel 80",
+          "chunk_nr": 7,
+          "abstand": 0.3841727375984192
+        },
+        {
+          "rang": 12,
+          "quelle": "Artikel 75",
+          "chunk_nr": 22,
+          "abstand": 0.38513147830963135
+        },
+        {
+          "rang": 13,
+          "quelle": "Artikel 73",
+          "chunk_nr": 7,
+          "abstand": 0.38600993156433105
+        },
+        {
+          "rang": 14,
+          "quelle": "Artikel 80",
+          "chunk_nr": 1,
+          "abstand": 0.3870130777359009
+        },
+        {
+          "rang": 15,
+          "quelle": "Artikel 92",
+          "chunk_nr": 0,
+          "abstand": 0.3875058889389038
+        },
+        {
+          "rang": 16,
+          "quelle": "Artikel 60",
+          "chunk_nr": 10,
+          "abstand": 0.3876234292984009
+        },
+        {
+          "rang": 17,
+          "quelle": "ANHANG VII",
+          "chunk_nr": 13,
+          "abstand": 0.38777559995651245
+        },
+        {
+          "rang": 18,
+          "quelle": "Artikel 55",
+          "chunk_nr": 5,
+          "abstand": 0.38962268829345703
+        },
+        {
+          "rang": 19,
+          "quelle": "Artikel 99",
+          "chunk_nr": 10,
+          "abstand": 0.39002490043640137
+        },
+        {
+          "rang": 20,
+          "quelle": "Artikel 57",
+          "chunk_nr": 23,
+          "abstand": 0.39024949073791504
+        },
+        {
+          "rang": 21,
+          "quelle": "Artikel 6",
+          "chunk_nr": 9,
+          "abstand": 0.39229243993759155
+        },
+        {
+          "rang": 22,
+          "quelle": "Artikel 93",
+          "chunk_nr": 1,
+          "abstand": 0.39336007833480835
+        },
+        {
+          "rang": 23,
+          "quelle": "Artikel 74",
+          "chunk_nr": 19,
+          "abstand": 0.3946738839149475
+        },
+        {
+          "rang": 24,
+          "quelle": "Artikel 99",
+          "chunk_nr": 3,
+          "abstand": 0.3955768942832947
+        },
+        {
+          "rang": 25,
+          "quelle": "Artikel 75",
+          "chunk_nr": 9,
+          "abstand": 0.3959028720855713
+        }
+      ]
+    },
+    {
+      "id": "gebuehr-3",
+      "herkunft": "neu",
+      "teilmenge": "Stil -3",
+      "beantwortbar": false,
+      "rang": null,
+      "richtige_stelle": {
+        "20": null,
+        "25": null
+      },
+      "treffer": [
+        {
+          "rang": 1,
+          "quelle": "Artikel 47",
+          "chunk_nr": 0,
+          "abstand": 0.2736393213272095
+        },
+        {
+          "rang": 2,
+          "quelle": "Artikel 75",
+          "chunk_nr": 14,
+          "abstand": 0.2946869134902954
+        },
+        {
+          "rang": 3,
+          "quelle": "Artikel 16",
+          "chunk_nr": 2,
+          "abstand": 0.29884499311447144
+        },
+        {
+          "rang": 4,
+          "quelle": "Artikel 9",
+          "chunk_nr": 11,
+          "abstand": 0.29893630743026733
+        },
+        {
+          "rang": 5,
+          "quelle": "Artikel 22",
+          "chunk_nr": 3,
+          "abstand": 0.31343984603881836
+        },
+        {
+          "rang": 6,
+          "quelle": "Artikel 24",
+          "chunk_nr": 6,
+          "abstand": 0.3201202154159546
+        },
+        {
+          "rang": 7,
+          "quelle": "Artikel 47",
+          "chunk_nr": 1,
+          "abstand": 0.33054447174072266
+        },
+        {
+          "rang": 8,
+          "quelle": "Artikel 43",
+          "chunk_nr": 5,
+          "abstand": 0.3319132924079895
+        },
+        {
+          "rang": 9,
+          "quelle": "Artikel 26",
+          "chunk_nr": 12,
+          "abstand": 0.33359670639038086
+        },
+        {
+          "rang": 10,
+          "quelle": "Artikel 49",
+          "chunk_nr": 0,
+          "abstand": 0.3339071273803711
+        },
+        {
+          "rang": 11,
+          "quelle": "Artikel 16",
+          "chunk_nr": 4,
+          "abstand": 0.3349378705024719
+        },
+        {
+          "rang": 12,
+          "quelle": "Artikel 100",
+          "chunk_nr": 6,
+          "abstand": 0.33663058280944824
+        },
+        {
+          "rang": 13,
+          "quelle": "Artikel 73",
+          "chunk_nr": 0,
+          "abstand": 0.3410238027572632
+        },
+        {
+          "rang": 14,
+          "quelle": "Artikel 20",
+          "chunk_nr": 2,
+          "abstand": 0.3447897434234619
+        },
+        {
+          "rang": 15,
+          "quelle": "Artikel 74",
+          "chunk_nr": 13,
+          "abstand": 0.34602975845336914
+        },
+        {
+          "rang": 16,
+          "quelle": "Artikel 48",
+          "chunk_nr": 4,
+          "abstand": 0.34756171703338623
+        },
+        {
+          "rang": 17,
+          "quelle": "Artikel 40",
+          "chunk_nr": 0,
+          "abstand": 0.3497389554977417
+        },
+        {
+          "rang": 18,
+          "quelle": "Artikel 20",
+          "chunk_nr": 1,
+          "abstand": 0.3537139892578125
+        },
+        {
+          "rang": 19,
+          "quelle": "Artikel 26",
+          "chunk_nr": 8,
+          "abstand": 0.354256272315979
+        },
+        {
+          "rang": 20,
+          "quelle": "Artikel 9",
+          "chunk_nr": 12,
+          "abstand": 0.3553164601325989
+        },
+        {
+          "rang": 21,
+          "quelle": "Artikel 48",
+          "chunk_nr": 3,
+          "abstand": 0.35803353786468506
+        },
+        {
+          "rang": 22,
+          "quelle": "Artikel 49",
+          "chunk_nr": 1,
+          "abstand": 0.35901737213134766
+        },
+        {
+          "rang": 23,
+          "quelle": "Artikel 34",
+          "chunk_nr": 2,
+          "abstand": 0.3598814010620117
+        },
+        {
+          "rang": 24,
+          "quelle": "Artikel 26",
+          "chunk_nr": 4,
+          "abstand": 0.360160768032074
+        },
+        {
+          "rang": 25,
+          "quelle": "Artikel 24",
+          "chunk_nr": 2,
+          "abstand": 0.36040687561035156
+        }
+      ]
+    },
+    {
+      "id": "meldefrist-1",
+      "herkunft": "neu",
+      "teilmenge": "Stil -1",
+      "beantwortbar": true,
+      "rang": 4,
+      "richtige_stelle": {
+        "20": false,
+        "25": false
+      },
+      "treffer": [
+        {
+          "rang": 1,
+          "quelle": "Artikel 75",
+          "chunk_nr": 9,
+          "abstand": 0.3147261142730713
+        },
+        {
+          "rang": 2,
+          "quelle": "Artikel 79",
+          "chunk_nr": 10,
+          "abstand": 0.324796199798584
+        },
+        {
+          "rang": 3,
+          "quelle": "Artikel 7",
+          "chunk_nr": 4,
+          "abstand": 0.3388245701789856
+        },
+        {
+          "rang": 4,
+          "quelle": "Artikel 73",
+          "chunk_nr": 7,
+          "abstand": 0.3389066457748413
+        },
+        {
+          "rang": 5,
+          "quelle": "Artikel 79",
+          "chunk_nr": 1,
+          "abstand": 0.3420049548149109
+        },
+        {
+          "rang": 6,
+          "quelle": "Artikel 79",
+          "chunk_nr": 15,
+          "abstand": 0.3518509268760681
+        },
+        {
+          "rang": 7,
+          "quelle": "Artikel 93",
+          "chunk_nr": 1,
+          "abstand": 0.3548209071159363
+        },
+        {
+          "rang": 8,
+          "quelle": "Artikel 75",
+          "chunk_nr": 24,
+          "abstand": 0.35518133640289307
+        },
+        {
+          "rang": 9,
+          "quelle": "Artikel 80",
+          "chunk_nr": 6,
+          "abstand": 0.3692536950111389
+        },
+        {
+          "rang": 10,
+          "quelle": "Artikel 36",
+          "chunk_nr": 20,
+          "abstand": 0.3714475631713867
+        },
+        {
+          "rang": 11,
+          "quelle": "Artikel 79",
+          "chunk_nr": 8,
+          "abstand": 0.3728923797607422
+        },
+        {
+          "rang": 12,
+          "quelle": "Artikel 57",
+          "chunk_nr": 9,
+          "abstand": 0.3788425326347351
+        },
+        {
+          "rang": 13,
+          "quelle": "Artikel 52",
+          "chunk_nr": 8,
+          "abstand": 0.3794451355934143
+        },
+        {
+          "rang": 14,
+          "quelle": "Artikel 79",
+          "chunk_nr": 16,
+          "abstand": 0.38066184520721436
+        },
+        {
+          "rang": 15,
+          "quelle": "Artikel 55",
+          "chunk_nr": 3,
+          "abstand": 0.3819214105606079
+        },
+        {
+          "rang": 16,
+          "quelle": "Artikel 57",
+          "chunk_nr": 23,
+          "abstand": 0.3829922676086426
+        },
+        {
+          "rang": 17,
+          "quelle": "Artikel 6",
+          "chunk_nr": 9,
+          "abstand": 0.3872791528701782
+        },
+        {
+          "rang": 18,
+          "quelle": "Artikel 75",
+          "chunk_nr": 22,
+          "abstand": 0.3887128233909607
+        },
+        {
+          "rang": 19,
+          "quelle": "Artikel 99",
+          "chunk_nr": 10,
+          "abstand": 0.3890230655670166
+        },
+        {
+          "rang": 20,
+          "quelle": "Artikel 3",
+          "chunk_nr": 14,
+          "abstand": 0.3911459445953369
+        },
+        {
+          "rang": 21,
+          "quelle": "Artikel 99",
+          "chunk_nr": 3,
+          "abstand": 0.3922596573829651
+        },
+        {
+          "rang": 22,
+          "quelle": "Artikel 80",
+          "chunk_nr": 1,
+          "abstand": 0.3928695321083069
+        },
+        {
+          "rang": 23,
+          "quelle": "Artikel 60",
+          "chunk_nr": 23,
+          "abstand": 0.39356547594070435
+        },
+        {
+          "rang": 24,
+          "quelle": "Artikel 91",
+          "chunk_nr": 3,
+          "abstand": 0.39425337314605713
+        },
+        {
+          "rang": 25,
+          "quelle": "Artikel 80",
+          "chunk_nr": 2,
+          "abstand": 0.39459168910980225
+        }
+      ]
+    },
+    {
+      "id": "meldefrist-2",
+      "herkunft": "neu",
+      "teilmenge": "Stil -2",
+      "beantwortbar": true,
+      "rang": 9,
+      "richtige_stelle": {
+        "20": false,
+        "25": false
+      },
+      "treffer": [
+        {
+          "rang": 1,
+          "quelle": "Artikel 75",
+          "chunk_nr": 9,
+          "abstand": 0.3473648428916931
+        },
+        {
+          "rang": 2,
+          "quelle": "Artikel 75",
+          "chunk_nr": 24,
+          "abstand": 0.3591489791870117
+        },
+        {
+          "rang": 3,
+          "quelle": "Artikel 57",
+          "chunk_nr": 9,
+          "abstand": 0.38276708126068115
+        },
+        {
+          "rang": 4,
+          "quelle": "Artikel 79",
+          "chunk_nr": 10,
+          "abstand": 0.3901844620704651
+        },
+        {
+          "rang": 5,
+          "quelle": "Artikel 79",
+          "chunk_nr": 1,
+          "abstand": 0.39139324426651
+        },
+        {
+          "rang": 6,
+          "quelle": "Artikel 36",
+          "chunk_nr": 20,
+          "abstand": 0.3936365842819214
+        },
+        {
+          "rang": 7,
+          "quelle": "Artikel 79",
+          "chunk_nr": 15,
+          "abstand": 0.3955773711204529
+        },
+        {
+          "rang": 8,
+          "quelle": "Artikel 44",
+          "chunk_nr": 1,
+          "abstand": 0.39664268493652344
+        },
+        {
+          "rang": 9,
+          "quelle": "Artikel 73",
+          "chunk_nr": 7,
+          "abstand": 0.40447819232940674
+        },
+        {
+          "rang": 10,
+          "quelle": "Artikel 80",
+          "chunk_nr": 6,
+          "abstand": 0.40550774335861206
+        },
+        {
+          "rang": 11,
+          "quelle": "Artikel 58",
+          "chunk_nr": 12,
+          "abstand": 0.41532886028289795
+        },
+        {
+          "rang": 12,
+          "quelle": "Artikel 44",
+          "chunk_nr": 2,
+          "abstand": 0.4154539704322815
+        },
+        {
+          "rang": 13,
+          "quelle": "Artikel 54",
+          "chunk_nr": 3,
+          "abstand": 0.41553616523742676
+        },
+        {
+          "rang": 14,
+          "quelle": "Artikel 57",
+          "chunk_nr": 23,
+          "abstand": 0.4158872365951538
+        },
+        {
+          "rang": 15,
+          "quelle": "Artikel 57",
+          "chunk_nr": 8,
+          "abstand": 0.41692405939102173
+        },
+        {
+          "rang": 16,
+          "quelle": "Artikel 75",
+          "chunk_nr": 22,
+          "abstand": 0.417050302028656
+        },
+        {
+          "rang": 17,
+          "quelle": "Artikel 80",
+          "chunk_nr": 1,
+          "abstand": 0.41875553131103516
+        },
+        {
+          "rang": 18,
+          "quelle": "Artikel 80",
+          "chunk_nr": 2,
+          "abstand": 0.4188910126686096
+        },
+        {
+          "rang": 19,
+          "quelle": "Artikel 60",
+          "chunk_nr": 23,
+          "abstand": 0.4207456111907959
+        },
+        {
+          "rang": 20,
+          "quelle": "Artikel 79",
+          "chunk_nr": 8,
+          "abstand": 0.4211987257003784
+        },
+        {
+          "rang": 21,
+          "quelle": "Artikel 3",
+          "chunk_nr": 9,
+          "abstand": 0.4215162992477417
+        },
+        {
+          "rang": 22,
+          "quelle": "Artikel 55",
+          "chunk_nr": 3,
+          "abstand": 0.4226991534233093
+        },
+        {
+          "rang": 23,
+          "quelle": "Artikel 79",
+          "chunk_nr": 4,
+          "abstand": 0.4248198866844177
+        },
+        {
+          "rang": 24,
+          "quelle": "Artikel 93",
+          "chunk_nr": 1,
+          "abstand": 0.42574542760849
+        },
+        {
+          "rang": 25,
+          "quelle": "Artikel 91",
+          "chunk_nr": 3,
+          "abstand": 0.42648959159851074
+        }
+      ]
+    },
+    {
+      "id": "meldefrist-3",
+      "herkunft": "neu",
+      "teilmenge": "Stil -3",
+      "beantwortbar": true,
+      "rang": 1,
+      "richtige_stelle": {
+        "20": false,
+        "25": false
+      },
+      "treffer": [
+        {
+          "rang": 1,
+          "quelle": "Artikel 73",
+          "chunk_nr": 0,
+          "abstand": 0.17463791370391846
+        },
+        {
+          "rang": 2,
+          "quelle": "Artikel 26",
+          "chunk_nr": 4,
+          "abstand": 0.19616550207138062
+        },
+        {
+          "rang": 3,
+          "quelle": "Artikel 20",
+          "chunk_nr": 2,
+          "abstand": 0.21411234140396118
+        },
+        {
+          "rang": 4,
+          "quelle": "Artikel 24",
+          "chunk_nr": 6,
+          "abstand": 0.21815216541290283
+        },
+        {
+          "rang": 5,
+          "quelle": "Artikel 73",
+          "chunk_nr": 9,
+          "abstand": 0.22892844676971436
+        },
+        {
+          "rang": 6,
+          "quelle": "Artikel 75",
+          "chunk_nr": 24,
+          "abstand": 0.23368752002716064
+        },
+        {
+          "rang": 7,
+          "quelle": "Artikel 24",
+          "chunk_nr": 2,
+          "abstand": 0.2340412735939026
+        },
+        {
+          "rang": 8,
+          "quelle": "Artikel 80",
+          "chunk_nr": 1,
+          "abstand": 0.23746973276138306
+        },
+        {
+          "rang": 9,
+          "quelle": "Artikel 46",
+          "chunk_nr": 4,
+          "abstand": 0.24111920595169067
+        },
+        {
+          "rang": 10,
+          "quelle": "Artikel 24",
+          "chunk_nr": 5,
+          "abstand": 0.24211525917053223
+        },
+        {
+          "rang": 11,
+          "quelle": "Artikel 20",
+          "chunk_nr": 1,
+          "abstand": 0.2436835765838623
+        },
+        {
+          "rang": 12,
+          "quelle": "Artikel 36",
+          "chunk_nr": 19,
+          "abstand": 0.24420571327209473
+        },
+        {
+          "rang": 13,
+          "quelle": "Artikel 14",
+          "chunk_nr": 2,
+          "abstand": 0.25438523292541504
+        },
+        {
+          "rang": 14,
+          "quelle": "Artikel 22",
+          "chunk_nr": 6,
+          "abstand": 0.25490641593933105
+        },
+        {
+          "rang": 15,
+          "quelle": "Artikel 72",
+          "chunk_nr": 0,
+          "abstand": 0.2585626244544983
+        },
+        {
+          "rang": 16,
+          "quelle": "Artikel 49",
+          "chunk_nr": 0,
+          "abstand": 0.2589563727378845
+        },
+        {
+          "rang": 17,
+          "quelle": "Artikel 12",
+          "chunk_nr": 2,
+          "abstand": 0.2595129609107971
+        },
+        {
+          "rang": 18,
+          "quelle": "Artikel 18",
+          "chunk_nr": 0,
+          "abstand": 0.26190829277038574
+        },
+        {
+          "rang": 19,
+          "quelle": "Artikel 43",
+          "chunk_nr": 5,
+          "abstand": 0.26210862398147583
+        },
+        {
+          "rang": 20,
+          "quelle": "Artikel 19",
+          "chunk_nr": 0,
+          "abstand": 0.26477962732315063
+        },
+        {
+          "rang": 21,
+          "quelle": "Artikel 47",
+          "chunk_nr": 0,
+          "abstand": 0.2660660147666931
+        },
+        {
+          "rang": 22,
+          "quelle": "Artikel 14",
+          "chunk_nr": 3,
+          "abstand": 0.269228994846344
+        },
+        {
+          "rang": 23,
+          "quelle": "Artikel 22",
+          "chunk_nr": 5,
+          "abstand": 0.26997828483581543
+        },
+        {
+          "rang": 24,
+          "quelle": "Artikel 73",
+          "chunk_nr": 3,
+          "abstand": 0.2713298797607422
+        },
+        {
+          "rang": 25,
+          "quelle": "Artikel 20",
+          "chunk_nr": 0,
+          "abstand": 0.27658069133758545
+        }
+      ]
+    },
+    {
+      "id": "systemrisiko-1",
+      "herkunft": "neu",
+      "teilmenge": "Stil -1",
+      "beantwortbar": true,
+      "rang": 1,
+      "richtige_stelle": {
+        "20": true,
+        "25": true
+      },
+      "treffer": [
+        {
+          "rang": 1,
+          "quelle": "Artikel 51",
+          "chunk_nr": 0,
+          "abstand": 0.22510606050491333
+        },
+        {
+          "rang": 2,
+          "quelle": "Artikel 3",
+          "chunk_nr": 54,
+          "abstand": 0.2287675142288208
+        },
+        {
+          "rang": 3,
+          "quelle": "Artikel 55",
+          "chunk_nr": 0,
+          "abstand": 0.23349905014038086
+        },
+        {
+          "rang": 4,
+          "quelle": "Artikel 54",
+          "chunk_nr": 9,
+          "abstand": 0.23922878503799438
+        },
+        {
+          "rang": 5,
+          "quelle": "ANHANG XI",
+          "chunk_nr": 1,
+          "abstand": 0.24881041049957275
+        },
+        {
+          "rang": 6,
+          "quelle": "Artikel 10",
+          "chunk_nr": 0,
+          "abstand": 0.2618328928947449
+        },
+        {
+          "rang": 7,
+          "quelle": "Artikel 93",
+          "chunk_nr": 1,
+          "abstand": 0.2672225832939148
+        },
+        {
+          "rang": 8,
+          "quelle": "Artikel 55",
+          "chunk_nr": 3,
+          "abstand": 0.27089643478393555
+        },
+        {
+          "rang": 9,
+          "quelle": "Artikel 90",
+          "chunk_nr": 0,
+          "abstand": 0.27745747566223145
+        },
+        {
+          "rang": 10,
+          "quelle": "Artikel 79",
+          "chunk_nr": 1,
+          "abstand": 0.28050172328948975
+        },
+        {
+          "rang": 11,
+          "quelle": "Artikel 57",
+          "chunk_nr": 9,
+          "abstand": 0.29463160037994385
+        },
+        {
+          "rang": 12,
+          "quelle": "Artikel 3",
+          "chunk_nr": 56,
+          "abstand": 0.2953985929489136
+        },
+        {
+          "rang": 13,
+          "quelle": "Artikel 52",
+          "chunk_nr": 1,
+          "abstand": 0.3006039261817932
+        },
+        {
+          "rang": 14,
+          "quelle": "Artikel 51",
+          "chunk_nr": 2,
+          "abstand": 0.30082833766937256
+        },
+        {
+          "rang": 15,
+          "quelle": "ANHANG XIII",
+          "chunk_nr": 0,
+          "abstand": 0.30281752347946167
+        },
+        {
+          "rang": 16,
+          "quelle": "Artikel 53",
+          "chunk_nr": 0,
+          "abstand": 0.30312579870224
+        },
+        {
+          "rang": 17,
+          "quelle": "Artikel 53",
+          "chunk_nr": 7,
+          "abstand": 0.3093462586402893
+        },
+        {
+          "rang": 18,
+          "quelle": "Artikel 9",
+          "chunk_nr": 4,
+          "abstand": 0.30945640802383423
+        },
+        {
+          "rang": 19,
+          "quelle": "Artikel 52",
+          "chunk_nr": 2,
+          "abstand": 0.3133578300476074
+        },
+        {
+          "rang": 20,
+          "quelle": "Artikel 56",
+          "chunk_nr": 4,
+          "abstand": 0.31444621086120605
+        },
+        {
+          "rang": 21,
+          "quelle": "Artikel 55",
+          "chunk_nr": 1,
+          "abstand": 0.3151090145111084
+        },
+        {
+          "rang": 22,
+          "quelle": "Artikel 68",
+          "chunk_nr": 5,
+          "abstand": 0.3187578320503235
+        },
+        {
+          "rang": 23,
+          "quelle": "Artikel 3",
+          "chunk_nr": 46,
+          "abstand": 0.3225993514060974
+        },
+        {
+          "rang": 24,
+          "quelle": "Artikel 52",
+          "chunk_nr": 4,
+          "abstand": 0.32509541511535645
+        },
+        {
+          "rang": 25,
+          "quelle": "ANHANG XI",
+          "chunk_nr": 3,
+          "abstand": 0.32755589485168457
+        }
+      ]
+    },
+    {
+      "id": "systemrisiko-2",
+      "herkunft": "neu",
+      "teilmenge": "Stil -2",
+      "beantwortbar": true,
+      "rang": 15,
+      "richtige_stelle": {
+        "20": true,
+        "25": true
+      },
+      "treffer": [
+        {
+          "rang": 1,
+          "quelle": "Artikel 9",
+          "chunk_nr": 11,
+          "abstand": 0.300428569316864
+        },
+        {
+          "rang": 2,
+          "quelle": "Artikel 10",
+          "chunk_nr": 0,
+          "abstand": 0.3043711185455322
+        },
+        {
+          "rang": 3,
+          "quelle": "Artikel 42",
+          "chunk_nr": 0,
+          "abstand": 0.3153179883956909
+        },
+        {
+          "rang": 4,
+          "quelle": "Artikel 26",
+          "chunk_nr": 10,
+          "abstand": 0.3304784297943115
+        },
+        {
+          "rang": 5,
+          "quelle": "Artikel 9",
+          "chunk_nr": 8,
+          "abstand": 0.3355177640914917
+        },
+        {
+          "rang": 6,
+          "quelle": "Artikel 15",
+          "chunk_nr": 4,
+          "abstand": 0.337588906288147
+        },
+        {
+          "rang": 7,
+          "quelle": "Artikel 14",
+          "chunk_nr": 4,
+          "abstand": 0.3514799475669861
+        },
+        {
+          "rang": 8,
+          "quelle": "Artikel 13",
+          "chunk_nr": 5,
+          "abstand": 0.3556790351867676
+        },
+        {
+          "rang": 9,
+          "quelle": "Artikel 14",
+          "chunk_nr": 0,
+          "abstand": 0.35603582859039307
+        },
+        {
+          "rang": 10,
+          "quelle": "Artikel 13",
+          "chunk_nr": 6,
+          "abstand": 0.35641908645629883
+        },
+        {
+          "rang": 11,
+          "quelle": "Artikel 9",
+          "chunk_nr": 0,
+          "abstand": 0.3613588809967041
+        },
+        {
+          "rang": 12,
+          "quelle": "Artikel 9",
+          "chunk_nr": 9,
+          "abstand": 0.37144190073013306
+        },
+        {
+          "rang": 13,
+          "quelle": "Artikel 43",
+          "chunk_nr": 17,
+          "abstand": 0.3736354112625122
+        },
+        {
+          "rang": 14,
+          "quelle": "Artikel 72",
+          "chunk_nr": 1,
+          "abstand": 0.3740432858467102
+        },
+        {
+          "rang": 15,
+          "quelle": "Artikel 51",
+          "chunk_nr": 2,
+          "abstand": 0.374805212020874
+        },
+        {
+          "rang": 16,
+          "quelle": "Artikel 27",
+          "chunk_nr": 5,
+          "abstand": 0.3794923424720764
+        },
+        {
+          "rang": 17,
+          "quelle": "Artikel 13",
+          "chunk_nr": 7,
+          "abstand": 0.3795779347419739
+        },
+        {
+          "rang": 18,
+          "quelle": "Artikel 9",
+          "chunk_nr": 7,
+          "abstand": 0.38148027658462524
+        },
+        {
+          "rang": 19,
+          "quelle": "Artikel 14",
+          "chunk_nr": 3,
+          "abstand": 0.3828127980232239
+        },
+        {
+          "rang": 20,
+          "quelle": "Artikel 15",
+          "chunk_nr": 3,
+          "abstand": 0.38357603549957275
+        },
+        {
+          "rang": 21,
+          "quelle": "Artikel 15",
+          "chunk_nr": 6,
+          "abstand": 0.38386034965515137
+        },
+        {
+          "rang": 22,
+          "quelle": "Artikel 25",
+          "chunk_nr": 10,
+          "abstand": 0.3856646418571472
+        },
+        {
+          "rang": 23,
+          "quelle": "Artikel 55",
+          "chunk_nr": 0,
+          "abstand": 0.38675206899642944
+        },
+        {
+          "rang": 24,
+          "quelle": "Artikel 15",
+          "chunk_nr": 0,
+          "abstand": 0.38790440559387207
+        },
+        {
+          "rang": 25,
+          "quelle": "Artikel 14",
+          "chunk_nr": 1,
+          "abstand": 0.38934779167175293
+        }
+      ]
+    },
+    {
+      "id": "systemrisiko-3",
+      "herkunft": "neu",
+      "teilmenge": "Stil -3",
+      "beantwortbar": true,
+      "rang": 1,
+      "richtige_stelle": {
+        "20": true,
+        "25": true
+      },
+      "treffer": [
+        {
+          "rang": 1,
+          "quelle": "Artikel 51",
+          "chunk_nr": 2,
+          "abstand": 0.22414612770080566
+        },
+        {
+          "rang": 2,
+          "quelle": "Artikel 10",
+          "chunk_nr": 0,
+          "abstand": 0.24196481704711914
+        },
+        {
+          "rang": 3,
+          "quelle": "Artikel 54",
+          "chunk_nr": 9,
+          "abstand": 0.24361753463745117
+        },
+        {
+          "rang": 4,
+          "quelle": "Artikel 51",
+          "chunk_nr": 0,
+          "abstand": 0.24800807237625122
+        },
+        {
+          "rang": 5,
+          "quelle": "Artikel 55",
+          "chunk_nr": 0,
+          "abstand": 0.24895906448364258
+        },
+        {
+          "rang": 6,
+          "quelle": "Artikel 90",
+          "chunk_nr": 0,
+          "abstand": 0.260113000869751
+        },
+        {
+          "rang": 7,
+          "quelle": "Artikel 93",
+          "chunk_nr": 1,
+          "abstand": 0.265622615814209
+        },
+        {
+          "rang": 8,
+          "quelle": "ANHANG XI",
+          "chunk_nr": 1,
+          "abstand": 0.27035462856292725
+        },
+        {
+          "rang": 9,
+          "quelle": "Artikel 3",
+          "chunk_nr": 56,
+          "abstand": 0.2737612724304199
+        },
+        {
+          "rang": 10,
+          "quelle": "Artikel 3",
+          "chunk_nr": 54,
+          "abstand": 0.2791253924369812
+        },
+        {
+          "rang": 11,
+          "quelle": "ANHANG XIII",
+          "chunk_nr": 0,
+          "abstand": 0.2797950506210327
+        },
+        {
+          "rang": 12,
+          "quelle": "Artikel 55",
+          "chunk_nr": 1,
+          "abstand": 0.2924114465713501
+        },
+        {
+          "rang": 13,
+          "quelle": "Artikel 55",
+          "chunk_nr": 3,
+          "abstand": 0.29338210821151733
+        },
+        {
+          "rang": 14,
+          "quelle": "ANHANG VII",
+          "chunk_nr": 18,
+          "abstand": 0.29855072498321533
+        },
+        {
+          "rang": 15,
+          "quelle": "Artikel 9",
+          "chunk_nr": 4,
+          "abstand": 0.30005139112472534
+        },
+        {
+          "rang": 16,
+          "quelle": "Artikel 79",
+          "chunk_nr": 1,
+          "abstand": 0.302365779876709
+        },
+        {
+          "rang": 17,
+          "quelle": "Artikel 3",
+          "chunk_nr": 23,
+          "abstand": 0.3047497868537903
+        },
+        {
+          "rang": 18,
+          "quelle": "Artikel 52",
+          "chunk_nr": 4,
+          "abstand": 0.30495721101760864
+        },
+        {
+          "rang": 19,
+          "quelle": "Artikel 3",
+          "chunk_nr": 24,
+          "abstand": 0.3094257116317749
+        },
+        {
+          "rang": 20,
+          "quelle": "Artikel 52",
+          "chunk_nr": 1,
+          "abstand": 0.31717371940612793
+        },
+        {
+          "rang": 21,
+          "quelle": "ANHANG VII",
+          "chunk_nr": 13,
+          "abstand": 0.3183196783065796
+        },
+        {
+          "rang": 22,
+          "quelle": "Artikel 52",
+          "chunk_nr": 2,
+          "abstand": 0.3185480833053589
+        },
+        {
+          "rang": 23,
+          "quelle": "Artikel 53",
+          "chunk_nr": 0,
+          "abstand": 0.3199375867843628
+        },
+        {
+          "rang": 24,
+          "quelle": "Artikel 53",
+          "chunk_nr": 7,
+          "abstand": 0.32006144523620605
+        },
+        {
+          "rang": 25,
+          "quelle": "Artikel 15",
+          "chunk_nr": 7,
+          "abstand": 0.32156902551651
+        }
+      ]
+    },
+    {
+      "id": "kompetenz-1",
+      "herkunft": "neu",
+      "teilmenge": "Einzelfragen",
+      "beantwortbar": true,
+      "rang": 13,
+      "richtige_stelle": {
+        "20": null,
+        "25": null
+      },
+      "treffer": [
+        {
+          "rang": 1,
+          "quelle": "ANHANG VII",
+          "chunk_nr": 18,
+          "abstand": 0.3069825768470764
+        },
+        {
+          "rang": 2,
+          "quelle": "Artikel 57",
+          "chunk_nr": 5,
+          "abstand": 0.3154926300048828
+        },
+        {
+          "rang": 3,
+          "quelle": "Artikel 58",
+          "chunk_nr": 12,
+          "abstand": 0.3453516960144043
+        },
+        {
+          "rang": 4,
+          "quelle": "Artikel 57",
+          "chunk_nr": 1,
+          "abstand": 0.3463980555534363
+        },
+        {
+          "rang": 5,
+          "quelle": "ANHANG VII",
+          "chunk_nr": 13,
+          "abstand": 0.3543321490287781
+        },
+        {
+          "rang": 6,
+          "quelle": "Artikel 57",
+          "chunk_nr": 19,
+          "abstand": 0.361142635345459
+        },
+        {
+          "rang": 7,
+          "quelle": "Artikel 57",
+          "chunk_nr": 8,
+          "abstand": 0.36174237728118896
+        },
+        {
+          "rang": 8,
+          "quelle": "Artikel 58",
+          "chunk_nr": 8,
+          "abstand": 0.3716108798980713
+        },
+        {
+          "rang": 9,
+          "quelle": "Artikel 57",
+          "chunk_nr": 9,
+          "abstand": 0.3722541332244873
+        },
+        {
+          "rang": 10,
+          "quelle": "ANHANG VII",
+          "chunk_nr": 17,
+          "abstand": 0.3747115731239319
+        },
+        {
+          "rang": 11,
+          "quelle": "Artikel 58",
+          "chunk_nr": 10,
+          "abstand": 0.378268837928772
+        },
+        {
+          "rang": 12,
+          "quelle": "ANHANG VII",
+          "chunk_nr": 19,
+          "abstand": 0.37852680683135986
+        },
+        {
+          "rang": 13,
+          "quelle": "Artikel 4",
+          "chunk_nr": 1,
+          "abstand": 0.38021522760391235
+        },
+        {
+          "rang": 14,
+          "quelle": "Artikel 2",
+          "chunk_nr": 15,
+          "abstand": 0.38622361421585083
+        },
+        {
+          "rang": 15,
+          "quelle": "Artikel 54",
+          "chunk_nr": 7,
+          "abstand": 0.3905189633369446
+        },
+        {
+          "rang": 16,
+          "quelle": "Artikel 66",
+          "chunk_nr": 12,
+          "abstand": 0.39926087856292725
+        },
+        {
+          "rang": 17,
+          "quelle": "Artikel 57",
+          "chunk_nr": 23,
+          "abstand": 0.39981937408447266
+        },
+        {
+          "rang": 18,
+          "quelle": "Artikel 95",
+          "chunk_nr": 1,
+          "abstand": 0.40026533603668213
+        },
+        {
+          "rang": 19,
+          "quelle": "Artikel 53",
+          "chunk_nr": 5,
+          "abstand": 0.40049242973327637
+        },
+        {
+          "rang": 20,
+          "quelle": "Artikel 70",
+          "chunk_nr": 10,
+          "abstand": 0.40158045291900635
+        },
+        {
+          "rang": 21,
+          "quelle": "Artikel 56",
+          "chunk_nr": 11,
+          "abstand": 0.40177810192108154
+        },
+        {
+          "rang": 22,
+          "quelle": "Artikel 25",
+          "chunk_nr": 6,
+          "abstand": 0.40754300355911255
+        },
+        {
+          "rang": 23,
+          "quelle": "Artikel 3",
+          "chunk_nr": 45,
+          "abstand": 0.4100484251976013
+        },
+        {
+          "rang": 24,
+          "quelle": "Artikel 57",
+          "chunk_nr": 26,
+          "abstand": 0.4106432795524597
+        },
+        {
+          "rang": 25,
+          "quelle": "Artikel 57",
+          "chunk_nr": 4,
+          "abstand": 0.4180985689163208
+        }
+      ]
+    },
+    {
+      "id": "chatbot-kennzeichnung-1",
+      "herkunft": "neu",
+      "teilmenge": "Einzelfragen",
+      "beantwortbar": true,
+      "rang": 1,
+      "richtige_stelle": {
+        "20": null,
+        "25": null
+      },
+      "treffer": [
+        {
+          "rang": 1,
+          "quelle": "Artikel 50",
+          "chunk_nr": 10,
+          "abstand": 0.5287739038467407
+        },
+        {
+          "rang": 2,
+          "quelle": "Artikel 91",
+          "chunk_nr": 4,
+          "abstand": 0.5519909858703613
+        },
+        {
+          "rang": 3,
+          "quelle": "Artikel 89",
+          "chunk_nr": 3,
+          "abstand": 0.5566335320472717
+        },
+        {
+          "rang": 4,
+          "quelle": "Artikel 50",
+          "chunk_nr": 11,
+          "abstand": 0.5707998275756836
+        },
+        {
+          "rang": 5,
+          "quelle": "Artikel 50",
+          "chunk_nr": 9,
+          "abstand": 0.6094474196434021
+        },
+        {
+          "rang": 6,
+          "quelle": "Artikel 75",
+          "chunk_nr": 33,
+          "abstand": 0.6307055354118347
+        },
+        {
+          "rang": 7,
+          "quelle": "Artikel 50",
+          "chunk_nr": 1,
+          "abstand": 0.6328663229942322
+        },
+        {
+          "rang": 8,
+          "quelle": "Artikel 50",
+          "chunk_nr": 0,
+          "abstand": 0.6344290971755981
+        },
+        {
+          "rang": 9,
+          "quelle": "Artikel 25",
+          "chunk_nr": 6,
+          "abstand": 0.6355736255645752
+        },
+        {
+          "rang": 10,
+          "quelle": "Artikel 75",
+          "chunk_nr": 34,
+          "abstand": 0.6437169909477234
+        },
+        {
+          "rang": 11,
+          "quelle": "Artikel 58",
+          "chunk_nr": 10,
+          "abstand": 0.6455785036087036
+        },
+        {
+          "rang": 12,
+          "quelle": "Artikel 50",
+          "chunk_nr": 8,
+          "abstand": 0.6498465538024902
+        },
+        {
+          "rang": 13,
+          "quelle": "Artikel 67",
+          "chunk_nr": 5,
+          "abstand": 0.6526486873626709
+        },
+        {
+          "rang": 14,
+          "quelle": "Artikel 92",
+          "chunk_nr": 5,
+          "abstand": 0.6537697911262512
+        },
+        {
+          "rang": 15,
+          "quelle": "Artikel 26",
+          "chunk_nr": 2,
+          "abstand": 0.6545506119728088
+        },
+        {
+          "rang": 16,
+          "quelle": "Artikel 34",
+          "chunk_nr": 3,
+          "abstand": 0.6584560871124268
+        },
+        {
+          "rang": 17,
+          "quelle": "Artikel 92",
+          "chunk_nr": 4,
+          "abstand": 0.6592168807983398
+        },
+        {
+          "rang": 18,
+          "quelle": "Artikel 5",
+          "chunk_nr": 5,
+          "abstand": 0.6611503958702087
+        },
+        {
+          "rang": 19,
+          "quelle": "Artikel 77",
+          "chunk_nr": 1,
+          "abstand": 0.6619168519973755
+        },
+        {
+          "rang": 20,
+          "quelle": "ANHANG VIII",
+          "chunk_nr": 1,
+          "abstand": 0.6641824245452881
+        },
+        {
+          "rang": 21,
+          "quelle": "Artikel 75",
+          "chunk_nr": 3,
+          "abstand": 0.6718418598175049
+        },
+        {
+          "rang": 22,
+          "quelle": "Artikel 60",
+          "chunk_nr": 20,
+          "abstand": 0.6724429726600647
+        },
+        {
+          "rang": 23,
+          "quelle": "Artikel 57",
+          "chunk_nr": 13,
+          "abstand": 0.6735636591911316
+        },
+        {
+          "rang": 24,
+          "quelle": "Artikel 5",
+          "chunk_nr": 25,
+          "abstand": 0.6742542386054993
+        },
+        {
+          "rang": 25,
+          "quelle": "Artikel 78",
+          "chunk_nr": 6,
+          "abstand": 0.6761195659637451
+        }
+      ]
+    },
+    {
+      "id": "genauigkeit-1",
+      "herkunft": "neu",
+      "teilmenge": "Stil -1",
+      "beantwortbar": false,
+      "rang": null,
+      "richtige_stelle": {
+        "20": null,
+        "25": null
+      },
+      "treffer": [
+        {
+          "rang": 1,
+          "quelle": "Artikel 90",
+          "chunk_nr": 0,
+          "abstand": 0.26288938522338867
+        },
+        {
+          "rang": 2,
+          "quelle": "Artikel 79",
+          "chunk_nr": 1,
+          "abstand": 0.27710551023483276
+        },
+        {
+          "rang": 3,
+          "quelle": "Artikel 54",
+          "chunk_nr": 9,
+          "abstand": 0.2997570037841797
+        },
+        {
+          "rang": 4,
+          "quelle": "Artikel 9",
+          "chunk_nr": 4,
+          "abstand": 0.3067502975463867
+        },
+        {
+          "rang": 5,
+          "quelle": "Artikel 55",
+          "chunk_nr": 3,
+          "abstand": 0.3154258131980896
+        },
+        {
+          "rang": 6,
+          "quelle": "Artikel 93",
+          "chunk_nr": 1,
+          "abstand": 0.3195158839225769
+        },
+        {
+          "rang": 7,
+          "quelle": "Artikel 3",
+          "chunk_nr": 56,
+          "abstand": 0.3198176622390747
+        },
+        {
+          "rang": 8,
+          "quelle": "Artikel 7",
+          "chunk_nr": 1,
+          "abstand": 0.3207547664642334
+        },
+        {
+          "rang": 9,
+          "quelle": "Artikel 52",
+          "chunk_nr": 2,
+          "abstand": 0.32135438919067383
+        },
+        {
+          "rang": 10,
+          "quelle": "Artikel 7",
+          "chunk_nr": 4,
+          "abstand": 0.3346925377845764
+        },
+        {
+          "rang": 11,
+          "quelle": "ANHANG IV",
+          "chunk_nr": 14,
+          "abstand": 0.3381047248840332
+        },
+        {
+          "rang": 12,
+          "quelle": "Artikel 79",
+          "chunk_nr": 10,
+          "abstand": 0.3394283056259155
+        },
+        {
+          "rang": 13,
+          "quelle": "Artikel 79",
+          "chunk_nr": 0,
+          "abstand": 0.343758225440979
+        },
+        {
+          "rang": 14,
+          "quelle": "Artikel 3",
+          "chunk_nr": 9,
+          "abstand": 0.34693580865859985
+        },
+        {
+          "rang": 15,
+          "quelle": "Artikel 57",
+          "chunk_nr": 9,
+          "abstand": 0.3479885458946228
+        },
+        {
+          "rang": 16,
+          "quelle": "Artikel 51",
+          "chunk_nr": 2,
+          "abstand": 0.35856813192367554
+        },
+        {
+          "rang": 17,
+          "quelle": "Artikel 6",
+          "chunk_nr": 9,
+          "abstand": 0.3609492778778076
+        },
+        {
+          "rang": 18,
+          "quelle": "Artikel 68",
+          "chunk_nr": 5,
+          "abstand": 0.36103612184524536
+        },
+        {
+          "rang": 19,
+          "quelle": "Artikel 6",
+          "chunk_nr": 3,
+          "abstand": 0.36403143405914307
+        },
+        {
+          "rang": 20,
+          "quelle": "Artikel 3",
+          "chunk_nr": 40,
+          "abstand": 0.3647686243057251
+        },
+        {
+          "rang": 21,
+          "quelle": "Artikel 55",
+          "chunk_nr": 2,
+          "abstand": 0.3689684271812439
+        },
+        {
+          "rang": 22,
+          "quelle": "Artikel 3",
+          "chunk_nr": 14,
+          "abstand": 0.37097465991973877
+        },
+        {
+          "rang": 23,
+          "quelle": "Artikel 56",
+          "chunk_nr": 4,
+          "abstand": 0.373080313205719
+        },
+        {
+          "rang": 24,
+          "quelle": "Artikel 15",
+          "chunk_nr": 6,
+          "abstand": 0.37317967414855957
+        },
+        {
+          "rang": 25,
+          "quelle": "Artikel 53",
+          "chunk_nr": 7,
+          "abstand": 0.3746473789215088
+        }
+      ]
+    },
+    {
+      "id": "genauigkeit-2",
+      "herkunft": "neu",
+      "teilmenge": "Stil -2",
+      "beantwortbar": false,
+      "rang": null,
+      "richtige_stelle": {
+        "20": null,
+        "25": null
+      },
+      "treffer": [
+        {
+          "rang": 1,
+          "quelle": "Artikel 79",
+          "chunk_nr": 1,
+          "abstand": 0.29351216554641724
+        },
+        {
+          "rang": 2,
+          "quelle": "Artikel 55",
+          "chunk_nr": 3,
+          "abstand": 0.30748212337493896
+        },
+        {
+          "rang": 3,
+          "quelle": "Artikel 90",
+          "chunk_nr": 0,
+          "abstand": 0.31742703914642334
+        },
+        {
+          "rang": 4,
+          "quelle": "Artikel 93",
+          "chunk_nr": 1,
+          "abstand": 0.3239574432373047
+        },
+        {
+          "rang": 5,
+          "quelle": "Artikel 54",
+          "chunk_nr": 9,
+          "abstand": 0.3263735771179199
+        },
+        {
+          "rang": 6,
+          "quelle": "Artikel 7",
+          "chunk_nr": 1,
+          "abstand": 0.3280066251754761
+        },
+        {
+          "rang": 7,
+          "quelle": "Artikel 3",
+          "chunk_nr": 56,
+          "abstand": 0.34434670209884644
+        },
+        {
+          "rang": 8,
+          "quelle": "Artikel 79",
+          "chunk_nr": 0,
+          "abstand": 0.3446815013885498
+        },
+        {
+          "rang": 9,
+          "quelle": "Artikel 9",
+          "chunk_nr": 4,
+          "abstand": 0.3451550006866455
+        },
+        {
+          "rang": 10,
+          "quelle": "Artikel 79",
+          "chunk_nr": 10,
+          "abstand": 0.35425668954849243
+        },
+        {
+          "rang": 11,
+          "quelle": "Artikel 6",
+          "chunk_nr": 9,
+          "abstand": 0.3593292832374573
+        },
+        {
+          "rang": 12,
+          "quelle": "Artikel 3",
+          "chunk_nr": 9,
+          "abstand": 0.3708529472351074
+        },
+        {
+          "rang": 13,
+          "quelle": "Artikel 52",
+          "chunk_nr": 2,
+          "abstand": 0.37405455112457275
+        },
+        {
+          "rang": 14,
+          "quelle": "Artikel 57",
+          "chunk_nr": 9,
+          "abstand": 0.3775102496147156
+        },
+        {
+          "rang": 15,
+          "quelle": "Artikel 99",
+          "chunk_nr": 3,
+          "abstand": 0.3784276247024536
+        },
+        {
+          "rang": 16,
+          "quelle": "Artikel 3",
+          "chunk_nr": 14,
+          "abstand": 0.3794848918914795
+        },
+        {
+          "rang": 17,
+          "quelle": "Artikel 7",
+          "chunk_nr": 4,
+          "abstand": 0.37975621223449707
+        },
+        {
+          "rang": 18,
+          "quelle": "Artikel 75",
+          "chunk_nr": 9,
+          "abstand": 0.38003647327423096
+        },
+        {
+          "rang": 19,
+          "quelle": "Artikel 51",
+          "chunk_nr": 2,
+          "abstand": 0.3833639621734619
+        },
+        {
+          "rang": 20,
+          "quelle": "Artikel 101",
+          "chunk_nr": 0,
+          "abstand": 0.38346612453460693
+        },
+        {
+          "rang": 21,
+          "quelle": "Artikel 68",
+          "chunk_nr": 5,
+          "abstand": 0.39067280292510986
+        },
+        {
+          "rang": 22,
+          "quelle": "Artikel 44",
+          "chunk_nr": 1,
+          "abstand": 0.39273810386657715
+        },
+        {
+          "rang": 23,
+          "quelle": "Artikel 52",
+          "chunk_nr": 9,
+          "abstand": 0.3940560817718506
+        },
+        {
+          "rang": 24,
+          "quelle": "ANHANG XI",
+          "chunk_nr": 1,
+          "abstand": 0.3964950442314148
+        },
+        {
+          "rang": 25,
+          "quelle": "Artikel 7",
+          "chunk_nr": 7,
+          "abstand": 0.39710181951522827
+        }
+      ]
+    },
+    {
+      "id": "genauigkeit-3",
+      "herkunft": "neu",
+      "teilmenge": "Stil -3",
+      "beantwortbar": false,
+      "rang": null,
+      "richtige_stelle": {
+        "20": null,
+        "25": null
+      },
+      "treffer": [
+        {
+          "rang": 1,
+          "quelle": "Artikel 9",
+          "chunk_nr": 11,
+          "abstand": 0.21141105890274048
+        },
+        {
+          "rang": 2,
+          "quelle": "Artikel 15",
+          "chunk_nr": 2,
+          "abstand": 0.2509554624557495
+        },
+        {
+          "rang": 3,
+          "quelle": "Artikel 23",
+          "chunk_nr": 2,
+          "abstand": 0.2583796977996826
+        },
+        {
+          "rang": 4,
+          "quelle": "Artikel 14",
+          "chunk_nr": 1,
+          "abstand": 0.2671772241592407
+        },
+        {
+          "rang": 5,
+          "quelle": "Artikel 14",
+          "chunk_nr": 3,
+          "abstand": 0.27122974395751953
+        },
+        {
+          "rang": 6,
+          "quelle": "Artikel 20",
+          "chunk_nr": 3,
+          "abstand": 0.27174776792526245
+        },
+        {
+          "rang": 7,
+          "quelle": "Artikel 9",
+          "chunk_nr": 6,
+          "abstand": 0.2756611108779907
+        },
+        {
+          "rang": 8,
+          "quelle": "Artikel 34",
+          "chunk_nr": 1,
+          "abstand": 0.27590179443359375
+        },
+        {
+          "rang": 9,
+          "quelle": "Artikel 24",
+          "chunk_nr": 6,
+          "abstand": 0.2761780619621277
+        },
+        {
+          "rang": 10,
+          "quelle": "Artikel 15",
+          "chunk_nr": 5,
+          "abstand": 0.28116363286972046
+        },
+        {
+          "rang": 11,
+          "quelle": "Artikel 13",
+          "chunk_nr": 4,
+          "abstand": 0.2814186215400696
+        },
+        {
+          "rang": 12,
+          "quelle": "Artikel 15",
+          "chunk_nr": 4,
+          "abstand": 0.28448694944381714
+        },
+        {
+          "rang": 13,
+          "quelle": "Artikel 24",
+          "chunk_nr": 2,
+          "abstand": 0.29069799184799194
+        },
+        {
+          "rang": 14,
+          "quelle": "Artikel 27",
+          "chunk_nr": 5,
+          "abstand": 0.29081177711486816
+        },
+        {
+          "rang": 15,
+          "quelle": "Artikel 36",
+          "chunk_nr": 19,
+          "abstand": 0.2930424213409424
+        },
+        {
+          "rang": 16,
+          "quelle": "Artikel 49",
+          "chunk_nr": 0,
+          "abstand": 0.2952907085418701
+        },
+        {
+          "rang": 17,
+          "quelle": "Artikel 9",
+          "chunk_nr": 12,
+          "abstand": 0.296231210231781
+        },
+        {
+          "rang": 18,
+          "quelle": "Artikel 72",
+          "chunk_nr": 0,
+          "abstand": 0.29639023542404175
+        },
+        {
+          "rang": 19,
+          "quelle": "Artikel 13",
+          "chunk_nr": 9,
+          "abstand": 0.2965344190597534
+        },
+        {
+          "rang": 20,
+          "quelle": "Artikel 13",
+          "chunk_nr": 7,
+          "abstand": 0.2969554662704468
+        },
+        {
+          "rang": 21,
+          "quelle": "Artikel 15",
+          "chunk_nr": 0,
+          "abstand": 0.29766762256622314
+        },
+        {
+          "rang": 22,
+          "quelle": "Artikel 42",
+          "chunk_nr": 0,
+          "abstand": 0.2995060682296753
+        },
+        {
+          "rang": 23,
+          "quelle": "Artikel 14",
+          "chunk_nr": 7,
+          "abstand": 0.2996823787689209
+        },
+        {
+          "rang": 24,
+          "quelle": "Artikel 72",
+          "chunk_nr": 1,
+          "abstand": 0.3024870753288269
+        },
+        {
+          "rang": 25,
+          "quelle": "Artikel 20",
+          "chunk_nr": 1,
+          "abstand": 0.3048751950263977
+        }
+      ]
+    },
+    {
+      "id": "emotion-arbeitsplatz-1",
+      "herkunft": "neu",
+      "teilmenge": "Einzelfragen",
+      "beantwortbar": true,
+      "rang": null,
+      "richtige_stelle": {
+        "20": null,
+        "25": null
+      },
+      "treffer": [
+        {
+          "rang": 1,
+          "quelle": "Artikel 57",
+          "chunk_nr": 28,
+          "abstand": 0.2935485243797302
+        },
+        {
+          "rang": 2,
+          "quelle": "Artikel 57",
+          "chunk_nr": 8,
+          "abstand": 0.2964754104614258
+        },
+        {
+          "rang": 3,
+          "quelle": "Artikel 56",
+          "chunk_nr": 4,
+          "abstand": 0.2998760938644409
+        },
+        {
+          "rang": 4,
+          "quelle": "Artikel 4",
+          "chunk_nr": 0,
+          "abstand": 0.30797630548477173
+        },
+        {
+          "rang": 5,
+          "quelle": "Artikel 58",
+          "chunk_nr": 8,
+          "abstand": 0.31506097316741943
+        },
+        {
+          "rang": 6,
+          "quelle": "Artikel 75",
+          "chunk_nr": 51,
+          "abstand": 0.31622928380966187
+        },
+        {
+          "rang": 7,
+          "quelle": "Artikel 95",
+          "chunk_nr": 4,
+          "abstand": 0.3184586763381958
+        },
+        {
+          "rang": 8,
+          "quelle": "Artikel 75",
+          "chunk_nr": 62,
+          "abstand": 0.3208191394805908
+        },
+        {
+          "rang": 9,
+          "quelle": "Artikel 54",
+          "chunk_nr": 5,
+          "abstand": 0.3234807252883911
+        },
+        {
+          "rang": 10,
+          "quelle": "Artikel 57",
+          "chunk_nr": 21,
+          "abstand": 0.3244142532348633
+        },
+        {
+          "rang": 11,
+          "quelle": "Artikel 4",
+          "chunk_nr": 1,
+          "abstand": 0.32850074768066406
+        },
+        {
+          "rang": 12,
+          "quelle": "Artikel 57",
+          "chunk_nr": 13,
+          "abstand": 0.3334507942199707
+        },
+        {
+          "rang": 13,
+          "quelle": "Artikel 57",
+          "chunk_nr": 5,
+          "abstand": 0.3395043611526489
+        },
+        {
+          "rang": 14,
+          "quelle": "Artikel 57",
+          "chunk_nr": 4,
+          "abstand": 0.3415970206260681
+        },
+        {
+          "rang": 15,
+          "quelle": "Artikel 57",
+          "chunk_nr": 1,
+          "abstand": 0.3422098159790039
+        },
+        {
+          "rang": 16,
+          "quelle": "Artikel 93",
+          "chunk_nr": 1,
+          "abstand": 0.3433595895767212
+        },
+        {
+          "rang": 17,
+          "quelle": "Artikel 89",
+          "chunk_nr": 0,
+          "abstand": 0.34388232231140137
+        },
+        {
+          "rang": 18,
+          "quelle": "Artikel 3",
+          "chunk_nr": 4,
+          "abstand": 0.3439984917640686
+        },
+        {
+          "rang": 19,
+          "quelle": "Artikel 57",
+          "chunk_nr": 9,
+          "abstand": 0.3451884388923645
+        },
+        {
+          "rang": 20,
+          "quelle": "Artikel 91",
+          "chunk_nr": 1,
+          "abstand": 0.34994179010391235
+        },
+        {
+          "rang": 21,
+          "quelle": "Artikel 65",
+          "chunk_nr": 9,
+          "abstand": 0.35056596994400024
+        },
+        {
+          "rang": 22,
+          "quelle": "Artikel 66",
+          "chunk_nr": 13,
+          "abstand": 0.35140252113342285
+        },
+        {
+          "rang": 23,
+          "quelle": "Artikel 3",
+          "chunk_nr": 2,
+          "abstand": 0.3577118515968323
+        },
+        {
+          "rang": 24,
+          "quelle": "Artikel 75",
+          "chunk_nr": 0,
+          "abstand": 0.3581525683403015
+        },
+        {
+          "rang": 25,
+          "quelle": "Artikel 92",
+          "chunk_nr": 0,
+          "abstand": 0.36124980449676514
+        }
+      ]
+    },
+    {
+      "id": "bewerbung-hochrisiko-1",
+      "herkunft": "neu",
+      "teilmenge": "Einzelfragen",
+      "beantwortbar": true,
+      "rang": null,
+      "richtige_stelle": {
+        "20": null,
+        "25": null
+      },
+      "treffer": [
+        {
+          "rang": 1,
+          "quelle": "Artikel 57",
+          "chunk_nr": 9,
+          "abstand": 0.26248306035995483
+        },
+        {
+          "rang": 2,
+          "quelle": "ANHANG VII",
+          "chunk_nr": 24,
+          "abstand": 0.3373282551765442
+        },
+        {
+          "rang": 3,
+          "quelle": "Artikel 53",
+          "chunk_nr": 1,
+          "abstand": 0.3395756483078003
+        },
+        {
+          "rang": 4,
+          "quelle": "Artikel 53",
+          "chunk_nr": 0,
+          "abstand": 0.34333527088165283
+        },
+        {
+          "rang": 5,
+          "quelle": "Artikel 57",
+          "chunk_nr": 19,
+          "abstand": 0.34510213136672974
+        },
+        {
+          "rang": 6,
+          "quelle": "Artikel 56",
+          "chunk_nr": 4,
+          "abstand": 0.34767967462539673
+        },
+        {
+          "rang": 7,
+          "quelle": "Artikel 75",
+          "chunk_nr": 9,
+          "abstand": 0.3595737814903259
+        },
+        {
+          "rang": 8,
+          "quelle": "Artikel 66",
+          "chunk_nr": 9,
+          "abstand": 0.36455607414245605
+        },
+        {
+          "rang": 9,
+          "quelle": "Artikel 93",
+          "chunk_nr": 1,
+          "abstand": 0.3713243007659912
+        },
+        {
+          "rang": 10,
+          "quelle": "Artikel 57",
+          "chunk_nr": 8,
+          "abstand": 0.3722442388534546
+        },
+        {
+          "rang": 11,
+          "quelle": "Artikel 58",
+          "chunk_nr": 13,
+          "abstand": 0.3743531107902527
+        },
+        {
+          "rang": 12,
+          "quelle": "Artikel 68",
+          "chunk_nr": 6,
+          "abstand": 0.3829796314239502
+        },
+        {
+          "rang": 13,
+          "quelle": "Artikel 25",
+          "chunk_nr": 12,
+          "abstand": 0.3834010362625122
+        },
+        {
+          "rang": 14,
+          "quelle": "Artikel 55",
+          "chunk_nr": 2,
+          "abstand": 0.3846513032913208
+        },
+        {
+          "rang": 15,
+          "quelle": "Artikel 53",
+          "chunk_nr": 6,
+          "abstand": 0.38525861501693726
+        },
+        {
+          "rang": 16,
+          "quelle": "Artikel 91",
+          "chunk_nr": 2,
+          "abstand": 0.38591277599334717
+        },
+        {
+          "rang": 17,
+          "quelle": "Artikel 50",
+          "chunk_nr": 3,
+          "abstand": 0.38871729373931885
+        },
+        {
+          "rang": 18,
+          "quelle": "Artikel 57",
+          "chunk_nr": 34,
+          "abstand": 0.38887113332748413
+        },
+        {
+          "rang": 19,
+          "quelle": "ANHANG XII",
+          "chunk_nr": 2,
+          "abstand": 0.38970327377319336
+        },
+        {
+          "rang": 20,
+          "quelle": "Artikel 95",
+          "chunk_nr": 1,
+          "abstand": 0.3904266357421875
+        },
+        {
+          "rang": 21,
+          "quelle": "Artikel 75",
+          "chunk_nr": 51,
+          "abstand": 0.39059531688690186
+        },
+        {
+          "rang": 22,
+          "quelle": "Artikel 91",
+          "chunk_nr": 1,
+          "abstand": 0.3909832239151001
+        },
+        {
+          "rang": 23,
+          "quelle": "Artikel 3",
+          "chunk_nr": 54,
+          "abstand": 0.39102059602737427
+        },
+        {
+          "rang": 24,
+          "quelle": "Artikel 91",
+          "chunk_nr": 3,
+          "abstand": 0.39119797945022583
+        },
+        {
+          "rang": 25,
+          "quelle": "Artikel 92",
+          "chunk_nr": 7,
+          "abstand": 0.39621371030807495
+        }
+      ]
+    },
+    {
+      "id": "grundrechte-1",
+      "herkunft": "neu",
+      "teilmenge": "Einzelfragen",
+      "beantwortbar": true,
+      "rang": null,
+      "richtige_stelle": {
+        "20": null,
+        "25": null
+      },
+      "treffer": [
+        {
+          "rang": 1,
+          "quelle": "Artikel 82",
+          "chunk_nr": 1,
+          "abstand": 0.19535189867019653
+        },
+        {
+          "rang": 2,
+          "quelle": "Artikel 79",
+          "chunk_nr": 1,
+          "abstand": 0.21432793140411377
+        },
+        {
+          "rang": 3,
+          "quelle": "Artikel 7",
+          "chunk_nr": 4,
+          "abstand": 0.24738448858261108
+        },
+        {
+          "rang": 4,
+          "quelle": "Artikel 86",
+          "chunk_nr": 1,
+          "abstand": 0.24808627367019653
+        },
+        {
+          "rang": 5,
+          "quelle": "Artikel 36",
+          "chunk_nr": 20,
+          "abstand": 0.24813413619995117
+        },
+        {
+          "rang": 6,
+          "quelle": "Artikel 57",
+          "chunk_nr": 22,
+          "abstand": 0.25071007013320923
+        },
+        {
+          "rang": 7,
+          "quelle": "Artikel 57",
+          "chunk_nr": 24,
+          "abstand": 0.2577996850013733
+        },
+        {
+          "rang": 8,
+          "quelle": "ANHANG IV",
+          "chunk_nr": 15,
+          "abstand": 0.2579798102378845
+        },
+        {
+          "rang": 9,
+          "quelle": "Artikel 57",
+          "chunk_nr": 23,
+          "abstand": 0.2763950824737549
+        },
+        {
+          "rang": 10,
+          "quelle": "Artikel 58",
+          "chunk_nr": 13,
+          "abstand": 0.2775968909263611
+        },
+        {
+          "rang": 11,
+          "quelle": "Artikel 78",
+          "chunk_nr": 3,
+          "abstand": 0.2825431823730469
+        },
+        {
+          "rang": 12,
+          "quelle": "Artikel 55",
+          "chunk_nr": 3,
+          "abstand": 0.2865028381347656
+        },
+        {
+          "rang": 13,
+          "quelle": "ANHANG III",
+          "chunk_nr": 13,
+          "abstand": 0.2942202091217041
+        },
+        {
+          "rang": 14,
+          "quelle": "Artikel 59",
+          "chunk_nr": 12,
+          "abstand": 0.29642367362976074
+        },
+        {
+          "rang": 15,
+          "quelle": "ANHANG III",
+          "chunk_nr": 14,
+          "abstand": 0.2972555160522461
+        },
+        {
+          "rang": 16,
+          "quelle": "Artikel 3",
+          "chunk_nr": 46,
+          "abstand": 0.29766273498535156
+        },
+        {
+          "rang": 17,
+          "quelle": "Artikel 95",
+          "chunk_nr": 5,
+          "abstand": 0.29776936769485474
+        },
+        {
+          "rang": 18,
+          "quelle": "Artikel 57",
+          "chunk_nr": 26,
+          "abstand": 0.30052095651626587
+        },
+        {
+          "rang": 19,
+          "quelle": "Artikel 50",
+          "chunk_nr": 1,
+          "abstand": 0.301321804523468
+        },
+        {
+          "rang": 20,
+          "quelle": "Artikel 79",
+          "chunk_nr": 0,
+          "abstand": 0.30308854579925537
+        },
+        {
+          "rang": 21,
+          "quelle": "Artikel 55",
+          "chunk_nr": 2,
+          "abstand": 0.3041766881942749
+        },
+        {
+          "rang": 22,
+          "quelle": "Artikel 93",
+          "chunk_nr": 1,
+          "abstand": 0.30464768409729004
+        },
+        {
+          "rang": 23,
+          "quelle": "Artikel 46",
+          "chunk_nr": 2,
+          "abstand": 0.30655401945114136
+        },
+        {
+          "rang": 24,
+          "quelle": "Artikel 75",
+          "chunk_nr": 17,
+          "abstand": 0.3066830635070801
+        },
+        {
+          "rang": 25,
+          "quelle": "Artikel 1",
+          "chunk_nr": 1,
+          "abstand": 0.3074290156364441
+        }
+      ]
+    },
+    {
+      "id": "registrierung-1",
+      "herkunft": "neu",
+      "teilmenge": "Einzelfragen",
+      "beantwortbar": true,
+      "rang": null,
+      "richtige_stelle": {
+        "20": null,
+        "25": null
+      },
+      "treffer": [
+        {
+          "rang": 1,
+          "quelle": "Artikel 57",
+          "chunk_nr": 9,
+          "abstand": 0.26535850763320923
+        },
+        {
+          "rang": 2,
+          "quelle": "Artikel 75",
+          "chunk_nr": 9,
+          "abstand": 0.27393782138824463
+        },
+        {
+          "rang": 3,
+          "quelle": "Artikel 93",
+          "chunk_nr": 1,
+          "abstand": 0.3028383255004883
+        },
+        {
+          "rang": 4,
+          "quelle": "Artikel 55",
+          "chunk_nr": 3,
+          "abstand": 0.317349910736084
+        },
+        {
+          "rang": 5,
+          "quelle": "Artikel 54",
+          "chunk_nr": 9,
+          "abstand": 0.3205287456512451
+        },
+        {
+          "rang": 6,
+          "quelle": "Artikel 79",
+          "chunk_nr": 1,
+          "abstand": 0.32133787870407104
+        },
+        {
+          "rang": 7,
+          "quelle": "Artikel 79",
+          "chunk_nr": 16,
+          "abstand": 0.3334600329399109
+        },
+        {
+          "rang": 8,
+          "quelle": "Artikel 57",
+          "chunk_nr": 8,
+          "abstand": 0.3534972071647644
+        },
+        {
+          "rang": 9,
+          "quelle": "Artikel 53",
+          "chunk_nr": 2,
+          "abstand": 0.3558889627456665
+        },
+        {
+          "rang": 10,
+          "quelle": "Artikel 57",
+          "chunk_nr": 19,
+          "abstand": 0.36112451553344727
+        },
+        {
+          "rang": 11,
+          "quelle": "Artikel 58",
+          "chunk_nr": 13,
+          "abstand": 0.3630533218383789
+        },
+        {
+          "rang": 12,
+          "quelle": "Artikel 56",
+          "chunk_nr": 4,
+          "abstand": 0.36449557542800903
+        },
+        {
+          "rang": 13,
+          "quelle": "Artikel 79",
+          "chunk_nr": 0,
+          "abstand": 0.36704719066619873
+        },
+        {
+          "rang": 14,
+          "quelle": "Artikel 53",
+          "chunk_nr": 7,
+          "abstand": 0.3710319995880127
+        },
+        {
+          "rang": 15,
+          "quelle": "Artikel 66",
+          "chunk_nr": 9,
+          "abstand": 0.3730785846710205
+        },
+        {
+          "rang": 16,
+          "quelle": "Artikel 90",
+          "chunk_nr": 0,
+          "abstand": 0.37395477294921875
+        },
+        {
+          "rang": 17,
+          "quelle": "Artikel 80",
+          "chunk_nr": 2,
+          "abstand": 0.3745221495628357
+        },
+        {
+          "rang": 18,
+          "quelle": "Artikel 6",
+          "chunk_nr": 9,
+          "abstand": 0.3745664358139038
+        },
+        {
+          "rang": 19,
+          "quelle": "Artikel 3",
+          "chunk_nr": 14,
+          "abstand": 0.3764839768409729
+        },
+        {
+          "rang": 20,
+          "quelle": "Artikel 79",
+          "chunk_nr": 8,
+          "abstand": 0.38155442476272583
+        },
+        {
+          "rang": 21,
+          "quelle": "Artikel 3",
+          "chunk_nr": 7,
+          "abstand": 0.38276952505111694
+        },
+        {
+          "rang": 22,
+          "quelle": "Artikel 3",
+          "chunk_nr": 46,
+          "abstand": 0.3850051760673523
+        },
+        {
+          "rang": 23,
+          "quelle": "Artikel 80",
+          "chunk_nr": 1,
+          "abstand": 0.38697004318237305
+        },
+        {
+          "rang": 24,
+          "quelle": "Artikel 52",
+          "chunk_nr": 2,
+          "abstand": 0.3892326354980469
+        },
+        {
+          "rang": 25,
+          "quelle": "Artikel 9",
+          "chunk_nr": 4,
+          "abstand": 0.39106589555740356
+        }
+      ]
+    },
+    {
+      "id": "beobachtung-1",
+      "herkunft": "neu",
+      "teilmenge": "Einzelfragen",
+      "beantwortbar": true,
+      "rang": null,
+      "richtige_stelle": {
+        "20": null,
+        "25": null
+      },
+      "treffer": [
+        {
+          "rang": 1,
+          "quelle": "Artikel 57",
+          "chunk_nr": 9,
+          "abstand": 0.23594456911087036
+        },
+        {
+          "rang": 2,
+          "quelle": "Artikel 75",
+          "chunk_nr": 9,
+          "abstand": 0.2416331171989441
+        },
+        {
+          "rang": 3,
+          "quelle": "Artikel 93",
+          "chunk_nr": 1,
+          "abstand": 0.24827134609222412
+        },
+        {
+          "rang": 4,
+          "quelle": "Artikel 79",
+          "chunk_nr": 1,
+          "abstand": 0.27155470848083496
+        },
+        {
+          "rang": 5,
+          "quelle": "Artikel 55",
+          "chunk_nr": 3,
+          "abstand": 0.2866882085800171
+        },
+        {
+          "rang": 6,
+          "quelle": "Artikel 3",
+          "chunk_nr": 14,
+          "abstand": 0.2880476117134094
+        },
+        {
+          "rang": 7,
+          "quelle": "Artikel 6",
+          "chunk_nr": 9,
+          "abstand": 0.2888355255126953
+        },
+        {
+          "rang": 8,
+          "quelle": "Artikel 53",
+          "chunk_nr": 7,
+          "abstand": 0.30005359649658203
+        },
+        {
+          "rang": 9,
+          "quelle": "Artikel 66",
+          "chunk_nr": 9,
+          "abstand": 0.3022550344467163
+        },
+        {
+          "rang": 10,
+          "quelle": "Artikel 25",
+          "chunk_nr": 6,
+          "abstand": 0.3023530840873718
+        },
+        {
+          "rang": 11,
+          "quelle": "Artikel 80",
+          "chunk_nr": 2,
+          "abstand": 0.30296146869659424
+        },
+        {
+          "rang": 12,
+          "quelle": "Artikel 79",
+          "chunk_nr": 10,
+          "abstand": 0.3044774532318115
+        },
+        {
+          "rang": 13,
+          "quelle": "Artikel 79",
+          "chunk_nr": 16,
+          "abstand": 0.3067293167114258
+        },
+        {
+          "rang": 14,
+          "quelle": "Artikel 58",
+          "chunk_nr": 13,
+          "abstand": 0.30785655975341797
+        },
+        {
+          "rang": 15,
+          "quelle": "Artikel 3",
+          "chunk_nr": 9,
+          "abstand": 0.3078566789627075
+        },
+        {
+          "rang": 16,
+          "quelle": "Artikel 80",
+          "chunk_nr": 1,
+          "abstand": 0.30817103385925293
+        },
+        {
+          "rang": 17,
+          "quelle": "Artikel 4",
+          "chunk_nr": 1,
+          "abstand": 0.31658995151519775
+        },
+        {
+          "rang": 18,
+          "quelle": "Artikel 79",
+          "chunk_nr": 4,
+          "abstand": 0.3187512755393982
+        },
+        {
+          "rang": 19,
+          "quelle": "Artikel 57",
+          "chunk_nr": 8,
+          "abstand": 0.3188154697418213
+        },
+        {
+          "rang": 20,
+          "quelle": "Artikel 54",
+          "chunk_nr": 9,
+          "abstand": 0.31911420822143555
+        },
+        {
+          "rang": 21,
+          "quelle": "Artikel 56",
+          "chunk_nr": 4,
+          "abstand": 0.3278571367263794
+        },
+        {
+          "rang": 22,
+          "quelle": "Artikel 57",
+          "chunk_nr": 12,
+          "abstand": 0.32971805334091187
+        },
+        {
+          "rang": 23,
+          "quelle": "Artikel 75",
+          "chunk_nr": 22,
+          "abstand": 0.3351939916610718
+        },
+        {
+          "rang": 24,
+          "quelle": "Artikel 53",
+          "chunk_nr": 2,
+          "abstand": 0.3361642360687256
+        },
+        {
+          "rang": 25,
+          "quelle": "Artikel 75",
+          "chunk_nr": 15,
+          "abstand": 0.3375900983810425
+        }
+      ]
+    },
+    {
+      "id": "erklaerung-1",
+      "herkunft": "neu",
+      "teilmenge": "Einzelfragen",
+      "beantwortbar": true,
+      "rang": null,
+      "richtige_stelle": {
+        "20": null,
+        "25": null
+      },
+      "treffer": [
+        {
+          "rang": 1,
+          "quelle": "Artikel 3",
+          "chunk_nr": 14,
+          "abstand": 0.3555682301521301
+        },
+        {
+          "rang": 2,
+          "quelle": "Artikel 52",
+          "chunk_nr": 2,
+          "abstand": 0.37485504150390625
+        },
+        {
+          "rang": 3,
+          "quelle": "Artikel 79",
+          "chunk_nr": 1,
+          "abstand": 0.37490540742874146
+        },
+        {
+          "rang": 4,
+          "quelle": "Artikel 93",
+          "chunk_nr": 1,
+          "abstand": 0.3778599500656128
+        },
+        {
+          "rang": 5,
+          "quelle": "Artikel 52",
+          "chunk_nr": 4,
+          "abstand": 0.3787747025489807
+        },
+        {
+          "rang": 6,
+          "quelle": "Artikel 92",
+          "chunk_nr": 0,
+          "abstand": 0.3788525462150574
+        },
+        {
+          "rang": 7,
+          "quelle": "Artikel 101",
+          "chunk_nr": 2,
+          "abstand": 0.38197261095046997
+        },
+        {
+          "rang": 8,
+          "quelle": "Artikel 75",
+          "chunk_nr": 9,
+          "abstand": 0.3872377276420593
+        },
+        {
+          "rang": 9,
+          "quelle": "Artikel 6",
+          "chunk_nr": 9,
+          "abstand": 0.39362502098083496
+        },
+        {
+          "rang": 10,
+          "quelle": "Artikel 79",
+          "chunk_nr": 4,
+          "abstand": 0.3952605724334717
+        },
+        {
+          "rang": 11,
+          "quelle": "Artikel 3",
+          "chunk_nr": 46,
+          "abstand": 0.3960224986076355
+        },
+        {
+          "rang": 12,
+          "quelle": "Artikel 101",
+          "chunk_nr": 4,
+          "abstand": 0.40108662843704224
+        },
+        {
+          "rang": 13,
+          "quelle": "Artikel 68",
+          "chunk_nr": 5,
+          "abstand": 0.4010915756225586
+        },
+        {
+          "rang": 14,
+          "quelle": "Artikel 3",
+          "chunk_nr": 60,
+          "abstand": 0.4022464156150818
+        },
+        {
+          "rang": 15,
+          "quelle": "Artikel 3",
+          "chunk_nr": 18,
+          "abstand": 0.4025328755378723
+        },
+        {
+          "rang": 16,
+          "quelle": "Artikel 75",
+          "chunk_nr": 17,
+          "abstand": 0.4072152376174927
+        },
+        {
+          "rang": 17,
+          "quelle": "Artikel 4",
+          "chunk_nr": 1,
+          "abstand": 0.409793496131897
+        },
+        {
+          "rang": 18,
+          "quelle": "Artikel 23",
+          "chunk_nr": 8,
+          "abstand": 0.4106549024581909
+        },
+        {
+          "rang": 19,
+          "quelle": "Artikel 54",
+          "chunk_nr": 7,
+          "abstand": 0.4128379225730896
+        },
+        {
+          "rang": 20,
+          "quelle": "Artikel 72",
+          "chunk_nr": 2,
+          "abstand": 0.4141231179237366
+        },
+        {
+          "rang": 21,
+          "quelle": "Artikel 73",
+          "chunk_nr": 7,
+          "abstand": 0.4141640067100525
+        },
+        {
+          "rang": 22,
+          "quelle": "Artikel 90",
+          "chunk_nr": 0,
+          "abstand": 0.4147202968597412
+        },
+        {
+          "rang": 23,
+          "quelle": "Artikel 92",
+          "chunk_nr": 7,
+          "abstand": 0.41738587617874146
+        },
+        {
+          "rang": 24,
+          "quelle": "Artikel 75",
+          "chunk_nr": 4,
+          "abstand": 0.4175053834915161
+        },
+        {
+          "rang": 25,
+          "quelle": "Artikel 80",
+          "chunk_nr": 7,
+          "abstand": 0.41767966747283936
+        }
+      ]
+    },
+    {
+      "id": "unterlagen-1",
+      "herkunft": "neu",
+      "teilmenge": "Stil -1",
+      "beantwortbar": true,
+      "rang": null,
+      "richtige_stelle": {
+        "20": false,
+        "25": false
+      },
+      "treffer": [
+        {
+          "rang": 1,
+          "quelle": "Artikel 57",
+          "chunk_nr": 9,
+          "abstand": 0.3086899518966675
+        },
+        {
+          "rang": 2,
+          "quelle": "Artikel 75",
+          "chunk_nr": 9,
+          "abstand": 0.30954110622406006
+        },
+        {
+          "rang": 3,
+          "quelle": "Artikel 54",
+          "chunk_nr": 3,
+          "abstand": 0.3156493902206421
+        },
+        {
+          "rang": 4,
+          "quelle": "Artikel 44",
+          "chunk_nr": 1,
+          "abstand": 0.32064688205718994
+        },
+        {
+          "rang": 5,
+          "quelle": "Artikel 79",
+          "chunk_nr": 15,
+          "abstand": 0.32748258113861084
+        },
+        {
+          "rang": 6,
+          "quelle": "Artikel 93",
+          "chunk_nr": 1,
+          "abstand": 0.3290015459060669
+        },
+        {
+          "rang": 7,
+          "quelle": "Artikel 44",
+          "chunk_nr": 2,
+          "abstand": 0.3299788236618042
+        },
+        {
+          "rang": 8,
+          "quelle": "Artikel 52",
+          "chunk_nr": 9,
+          "abstand": 0.33488786220550537
+        },
+        {
+          "rang": 9,
+          "quelle": "Artikel 55",
+          "chunk_nr": 3,
+          "abstand": 0.33685219287872314
+        },
+        {
+          "rang": 10,
+          "quelle": "Artikel 79",
+          "chunk_nr": 10,
+          "abstand": 0.34038257598876953
+        },
+        {
+          "rang": 11,
+          "quelle": "Artikel 79",
+          "chunk_nr": 16,
+          "abstand": 0.3480631113052368
+        },
+        {
+          "rang": 12,
+          "quelle": "Artikel 79",
+          "chunk_nr": 1,
+          "abstand": 0.3509649634361267
+        },
+        {
+          "rang": 13,
+          "quelle": "Artikel 75",
+          "chunk_nr": 24,
+          "abstand": 0.3556440472602844
+        },
+        {
+          "rang": 14,
+          "quelle": "Artikel 79",
+          "chunk_nr": 8,
+          "abstand": 0.3585317134857178
+        },
+        {
+          "rang": 15,
+          "quelle": "Artikel 58",
+          "chunk_nr": 12,
+          "abstand": 0.3597319722175598
+        },
+        {
+          "rang": 16,
+          "quelle": "Artikel 53",
+          "chunk_nr": 2,
+          "abstand": 0.35993146896362305
+        },
+        {
+          "rang": 17,
+          "quelle": "Artikel 3",
+          "chunk_nr": 14,
+          "abstand": 0.36166131496429443
+        },
+        {
+          "rang": 18,
+          "quelle": "Artikel 80",
+          "chunk_nr": 2,
+          "abstand": 0.36235231161117554
+        },
+        {
+          "rang": 19,
+          "quelle": "Artikel 52",
+          "chunk_nr": 8,
+          "abstand": 0.3633316159248352
+        },
+        {
+          "rang": 20,
+          "quelle": "Artikel 9",
+          "chunk_nr": 4,
+          "abstand": 0.36337584257125854
+        },
+        {
+          "rang": 21,
+          "quelle": "Artikel 91",
+          "chunk_nr": 3,
+          "abstand": 0.3644901514053345
+        },
+        {
+          "rang": 22,
+          "quelle": "Artikel 3",
+          "chunk_nr": 9,
+          "abstand": 0.3664073348045349
+        },
+        {
+          "rang": 23,
+          "quelle": "Artikel 66",
+          "chunk_nr": 7,
+          "abstand": 0.36947715282440186
+        },
+        {
+          "rang": 24,
+          "quelle": "Artikel 79",
+          "chunk_nr": 4,
+          "abstand": 0.37016594409942627
+        },
+        {
+          "rang": 25,
+          "quelle": "Artikel 52",
+          "chunk_nr": 0,
+          "abstand": 0.371258020401001
+        }
+      ]
+    },
+    {
+      "id": "unterlagen-2",
+      "herkunft": "neu",
+      "teilmenge": "Stil -2",
+      "beantwortbar": true,
+      "rang": null,
+      "richtige_stelle": {
+        "20": false,
+        "25": false
+      },
+      "treffer": [
+        {
+          "rang": 1,
+          "quelle": "Artikel 44",
+          "chunk_nr": 1,
+          "abstand": 0.3314152956008911
+        },
+        {
+          "rang": 2,
+          "quelle": "Artikel 44",
+          "chunk_nr": 2,
+          "abstand": 0.3665218949317932
+        },
+        {
+          "rang": 3,
+          "quelle": "Artikel 79",
+          "chunk_nr": 15,
+          "abstand": 0.3712063431739807
+        },
+        {
+          "rang": 4,
+          "quelle": "Artikel 75",
+          "chunk_nr": 24,
+          "abstand": 0.3893665075302124
+        },
+        {
+          "rang": 5,
+          "quelle": "Artikel 79",
+          "chunk_nr": 16,
+          "abstand": 0.3896968364715576
+        },
+        {
+          "rang": 6,
+          "quelle": "Artikel 57",
+          "chunk_nr": 9,
+          "abstand": 0.3966093063354492
+        },
+        {
+          "rang": 7,
+          "quelle": "Artikel 75",
+          "chunk_nr": 9,
+          "abstand": 0.39943593740463257
+        },
+        {
+          "rang": 8,
+          "quelle": "Artikel 54",
+          "chunk_nr": 3,
+          "abstand": 0.40328431129455566
+        },
+        {
+          "rang": 9,
+          "quelle": "Artikel 52",
+          "chunk_nr": 0,
+          "abstand": 0.40482139587402344
+        },
+        {
+          "rang": 10,
+          "quelle": "Artikel 52",
+          "chunk_nr": 8,
+          "abstand": 0.41661345958709717
+        },
+        {
+          "rang": 11,
+          "quelle": "Artikel 111",
+          "chunk_nr": 5,
+          "abstand": 0.41852426528930664
+        },
+        {
+          "rang": 12,
+          "quelle": "Artikel 3",
+          "chunk_nr": 14,
+          "abstand": 0.419131338596344
+        },
+        {
+          "rang": 13,
+          "quelle": "Artikel 6",
+          "chunk_nr": 11,
+          "abstand": 0.4251554608345032
+        },
+        {
+          "rang": 14,
+          "quelle": "Artikel 91",
+          "chunk_nr": 3,
+          "abstand": 0.4260752201080322
+        },
+        {
+          "rang": 15,
+          "quelle": "Artikel 75",
+          "chunk_nr": 72,
+          "abstand": 0.42799121141433716
+        },
+        {
+          "rang": 16,
+          "quelle": "Artikel 60",
+          "chunk_nr": 23,
+          "abstand": 0.4287148714065552
+        },
+        {
+          "rang": 17,
+          "quelle": "Artikel 93",
+          "chunk_nr": 1,
+          "abstand": 0.4292048215866089
+        },
+        {
+          "rang": 18,
+          "quelle": "Artikel 52",
+          "chunk_nr": 9,
+          "abstand": 0.4303061366081238
+        },
+        {
+          "rang": 19,
+          "quelle": "Artikel 79",
+          "chunk_nr": 8,
+          "abstand": 0.4417076110839844
+        },
+        {
+          "rang": 20,
+          "quelle": "Artikel 3",
+          "chunk_nr": 9,
+          "abstand": 0.44316011667251587
+        },
+        {
+          "rang": 21,
+          "quelle": "Artikel 58",
+          "chunk_nr": 12,
+          "abstand": 0.44513630867004395
+        },
+        {
+          "rang": 22,
+          "quelle": "Artikel 101",
+          "chunk_nr": 4,
+          "abstand": 0.4457259178161621
+        },
+        {
+          "rang": 23,
+          "quelle": "Artikel 80",
+          "chunk_nr": 5,
+          "abstand": 0.4485783576965332
+        },
+        {
+          "rang": 24,
+          "quelle": "Artikel 111",
+          "chunk_nr": 4,
+          "abstand": 0.44898635149002075
+        },
+        {
+          "rang": 25,
+          "quelle": "Artikel 79",
+          "chunk_nr": 4,
+          "abstand": 0.44980841875076294
+        }
+      ]
+    },
+    {
+      "id": "unterlagen-3",
+      "herkunft": "neu",
+      "teilmenge": "Stil -3",
+      "beantwortbar": true,
+      "rang": 1,
+      "richtige_stelle": {
+        "20": true,
+        "25": true
+      },
+      "treffer": [
+        {
+          "rang": 1,
+          "quelle": "Artikel 18",
+          "chunk_nr": 0,
+          "abstand": 0.13280999660491943
+        },
+        {
+          "rang": 2,
+          "quelle": "Artikel 47",
+          "chunk_nr": 0,
+          "abstand": 0.1795399785041809
+        },
+        {
+          "rang": 3,
+          "quelle": "Artikel 11",
+          "chunk_nr": 0,
+          "abstand": 0.20064759254455566
+        },
+        {
+          "rang": 4,
+          "quelle": "Artikel 24",
+          "chunk_nr": 6,
+          "abstand": 0.20305317640304565
+        },
+        {
+          "rang": 5,
+          "quelle": "Artikel 36",
+          "chunk_nr": 19,
+          "abstand": 0.20584893226623535
+        },
+        {
+          "rang": 6,
+          "quelle": "Artikel 72",
+          "chunk_nr": 1,
+          "abstand": 0.20770633220672607
+        },
+        {
+          "rang": 7,
+          "quelle": "Artikel 19",
+          "chunk_nr": 0,
+          "abstand": 0.20798790454864502
+        },
+        {
+          "rang": 8,
+          "quelle": "Artikel 34",
+          "chunk_nr": 2,
+          "abstand": 0.21562451124191284
+        },
+        {
+          "rang": 9,
+          "quelle": "Artikel 22",
+          "chunk_nr": 3,
+          "abstand": 0.22243165969848633
+        },
+        {
+          "rang": 10,
+          "quelle": "Artikel 22",
+          "chunk_nr": 5,
+          "abstand": 0.2332283854484558
+        },
+        {
+          "rang": 11,
+          "quelle": "Artikel 26",
+          "chunk_nr": 8,
+          "abstand": 0.2370014786720276
+        },
+        {
+          "rang": 12,
+          "quelle": "Artikel 22",
+          "chunk_nr": 6,
+          "abstand": 0.23708182573318481
+        },
+        {
+          "rang": 13,
+          "quelle": "Artikel 75",
+          "chunk_nr": 24,
+          "abstand": 0.23790007829666138
+        },
+        {
+          "rang": 14,
+          "quelle": "Artikel 19",
+          "chunk_nr": 1,
+          "abstand": 0.2389054298400879
+        },
+        {
+          "rang": 15,
+          "quelle": "Artikel 14",
+          "chunk_nr": 3,
+          "abstand": 0.24146300554275513
+        },
+        {
+          "rang": 16,
+          "quelle": "Artikel 43",
+          "chunk_nr": 17,
+          "abstand": 0.2454770803451538
+        },
+        {
+          "rang": 17,
+          "quelle": "Artikel 49",
+          "chunk_nr": 0,
+          "abstand": 0.25099408626556396
+        },
+        {
+          "rang": 18,
+          "quelle": "Artikel 14",
+          "chunk_nr": 2,
+          "abstand": 0.25622934103012085
+        },
+        {
+          "rang": 19,
+          "quelle": "Artikel 13",
+          "chunk_nr": 9,
+          "abstand": 0.2568284273147583
+        },
+        {
+          "rang": 20,
+          "quelle": "Artikel 24",
+          "chunk_nr": 2,
+          "abstand": 0.2599606513977051
+        },
+        {
+          "rang": 21,
+          "quelle": "Artikel 16",
+          "chunk_nr": 0,
+          "abstand": 0.26062750816345215
+        },
+        {
+          "rang": 22,
+          "quelle": "Artikel 12",
+          "chunk_nr": 2,
+          "abstand": 0.26471376419067383
+        },
+        {
+          "rang": 23,
+          "quelle": "Artikel 26",
+          "chunk_nr": 4,
+          "abstand": 0.2661280632019043
+        },
+        {
+          "rang": 24,
+          "quelle": "Artikel 46",
+          "chunk_nr": 4,
+          "abstand": 0.26669228076934814
+        },
+        {
+          "rang": 25,
+          "quelle": "Artikel 73",
+          "chunk_nr": 0,
+          "abstand": 0.2668774724006653
+        }
+      ]
+    }
+  ]
+}
