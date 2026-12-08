@@ -14,7 +14,7 @@ Stand 08.12.2026. Gilt für den Chatbot in diesem Repo (`claude-haiku-5-5`, 20 T
 
 **Testset.** 45 Abfragen aus 25 Basisfragen: 15 Einzelfragen und 10 Gruppen, die dieselbe Frage in je drei Formulierungen stellen (`-1`, `-2`, `-3`). 7 Abfragen sind unbeantwortbar (die Antwort steht nicht im Verordnungstext). Die Fragen habe ich selbst formuliert. Jede Frage hat eine Kernaussage, erwartete Artikel und Pflichtwerte (Datum, Betrag, Frist). Die Belege stehen in [testset-belege.md](testset-belege.md). Der Stil `-3` ist die Variante mit Fachsprache, die Stilkonvention steht in der Richtlinie, Abschnitt 5.
 
-**Alt und neu.** Zwei Abfragen stammen aus den frühen Messungen („alt“: `aufsicht-1`, `geltung-1`, siehe Retrieval-Test und [grenzen.md](grenzen.md)), die übrigen 43 habe ich für die Evaluation formuliert („neu“). Beide Gruppen werden getrennt ausgewiesen, weil die alten Fragen schon vorher bekannte Schwächen betrafen.
+**Alt und neu.** Zwei Abfragen stammen aus früheren Befunden („alt“): aufsicht-1 aus dem Retrieval-Test und grenzen.md, geltung-1 aus dem Beispiel in dieser README. Die übrigen 43 habe ich für die Evaluation formuliert („neu“).
 
 **Zwei Messungen, getrennt.**
 

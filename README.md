@@ -93,7 +93,7 @@ Stand 08.12.2026. Nach der frühen Messung habe ich ein festes Testset gebaut: 4
 
 | Frage | Ergebnis |
 |---|---|
-| Steht der richtige Artikel unter den ersten 20 Treffern? | Neue Fragen: 21 von 36. Alte Fragen aus den frühen Messungen: 0 von 2. Mit Fachsprache in der Frage fand die Suche den Artikel in 7 von 7 Fällen, mit Alltagssprache in 5 von 7 und 5 von 7. |
+| Steht der richtige Artikel unter den ersten 20 Treffern? | Neue Fragen: 21 von 36.  Zwei ältere Fragen aus früheren Befunden: 0 von 2. Mit Fachsprache in der Frage fand die Suche den Artikel in 7 von 7 Fällen, mit Alltagssprache in 5 von 7 und 5 von 7. |
 | Wie antwortet der Bot (Lauf A)? | Von 38 beantwortbaren Fragen: 11 korrekt, 5 unvollständig, 22 „weiß ich nicht“, 0 falsch. Bei den 7 unbeantwortbaren war das „weiß ich nicht“ jedes Mal berechtigt. |
 | Warum „weiß ich nicht“ bei beantwortbaren Fragen? | In den 16 untersuchten Fällen mit dem festen Satz fehlte 13-mal der richtige Artikel unter den Treffern und 3-mal der Chunk mit dem Pflichtwert. Nie stand die Antwort im Kontext. Die Ursache ist die Suche, nicht der Prompt. |
 | 20 oder 25 Treffer? | Es bleibt bei 20. Nach der vorab festgelegten Regel: Netto 0, Rauschen 0. 25 Treffer kosten 18,2 % mehr. |
