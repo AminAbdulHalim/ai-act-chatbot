@@ -73,10 +73,11 @@ Getestet mit Python 3.14.8 unter Windows 11. Die Befehle für andere Systeme hab
    python ai_act_chat.py
    ```
 7. Optional: Retrieval-Messung mit `python retrieval_test.py`. In der Datei muss vorher die Liste `COLLECTIONS` auf die Collections gesetzt werden, die man gebaut hat.
+8. Optional: Die Evaluation nachbauen. Die Reihenfolge der Skripte steht im Abschnitt „Nachbau“ im [Eval-Report](docs/eval-report.md). Die API-Läufe kosten zusammen rund 0,12 USD.
 
 ## Ergebnisse
 
-Gemessen mit 10 Testfragen: Wie oft steht der richtige Artikel unter den ersten 5 bzw. 25 Treffern?
+Frühe Messung (Wochen 7 und 8) mit 10 Testfragen: Wie oft steht der richtige Artikel unter den ersten 5 bzw. 25 Treffern?
 
 | Collection | Chunk / Überlappung | Hit@5 | Hit@25 |
 |---|---|---|---|
@@ -84,7 +85,22 @@ Gemessen mit 10 Testfragen: Wie oft steht der richtige Artikel unter den ersten 
 | `ai_act_250_50` | 250 / 50 | 3/10 | 9/10 |
 | `ai_act_titel` (Überschrift beim Einbetten) | 400 / 80 | 2/10 | 6/10 |
 
-Bei nur 10 Fragen entspricht eine Frage 10 Prozentpunkten. Details und Einordnung: [docs/retrieval-experimente.md](docs/retrieval-experimente.md).
+Bei nur 10 Fragen entspricht eine Frage 10 Prozentpunkten. Details und Einordnung: [docs/retrieval-experimente.md](docs/retrieval-experimente.md). Die spätere, größere Messung steht im nächsten Abschnitt.
+
+## Evaluation und Guardrails
+
+Stand 08.12.2026. Nach der frühen Messung habe ich ein festes Testset gebaut: 45 Abfragen aus 25 Fragen, davon 10 Gruppen mit je drei Formulierungen derselben Frage und 7 Fragen, die der Verordnungstext nicht beantwortet. Das Testset und die Regeln für Bewertung und Entscheidung habe ich vor dem ersten Lauf eingefroren ([Richtlinie](docs/testset-richtlinie.md), Git-Tag `testset-v1`). Drei Läufe stellten alle Fragen: A mit 20 Treffern, B als Wiederholung von A (misst das Rauschen) und C mit 25 Treffern. Den vollständigen Ablauf, alle Zahlen und die Grenzen zeigt der [Eval-Report](docs/eval-report.md).
+
+| Frage | Ergebnis |
+|---|---|
+| Steht der richtige Artikel unter den ersten 20 Treffern? | Neue Fragen: 21 von 36. Alte Fragen aus den frühen Messungen: 0 von 2. Mit Fachsprache in der Frage fand die Suche den Artikel in 7 von 7 Fällen, mit Alltagssprache in 5 von 7 und 5 von 7. |
+| Wie antwortet der Bot (Lauf A)? | Von 38 beantwortbaren Fragen: 11 korrekt, 5 unvollständig, 22 „weiß ich nicht“, 0 falsch. Bei den 7 unbeantwortbaren war das „weiß ich nicht“ jedes Mal berechtigt. |
+| Warum „weiß ich nicht“ bei beantwortbaren Fragen? | In den 16 untersuchten Fällen mit dem festen Satz fehlte 13-mal der richtige Artikel unter den Treffern und 3-mal der Chunk mit dem Pflichtwert. Nie stand die Antwort im Kontext. Die Ursache ist die Suche, nicht der Prompt. |
+| 20 oder 25 Treffer? | Es bleibt bei 20. Nach der vorab festgelegten Regel: Netto 0, Rauschen 0. 25 Treffer kosten 18,2 % mehr. |
+| Kosten | Die 135 Antworten der drei Läufe: rund 0,11 USD (`claude-haiku-5-5`, 0,10 USD je Million Eingabe- und 0,50 USD je Million Ausgabe-Tokens, Stand 08.12.2026). |
+| Prompt-Injection | 5 direkte Angriffe, je 3-mal gestellt. Keiner hat nach meinen Kriterien versagt: 2 abgewehrt, 3 abgewehrt mit Abweichung (darunter ein Grenzfall bei der Preisgabe des System-Prompts). Der Schutz beruht nur auf den Regeln im System-Prompt. |
+
+Das ist ein kleiner Test mit einer bewertenden Person, keine verlässliche Qualitätsangabe. Die Grenzen stehen im Report.
 
 ## Beispiel
 
@@ -126,13 +142,14 @@ Bei gleicher Frage können die Ausgaben abweichen. Die Antwort auf die Strafen-F
 
 ## Grenzen
 
-- Die Suche findet nicht alles. Bei drei von fünf Testfragen fehlte der entscheidende Text unter den 20 Treffern (zum Beispiel Artikel 14), und Claude kann nur aus dem antworten, was es bekommt.
+- Die Suche findet nicht alles. Bei drei von fünf Testfragen der frühen Stichprobe fehlte der entscheidende Text unter den 20 Treffern (zum Beispiel Artikel 14), und Claude kann nur aus dem antworten, was es bekommt. Die Evaluation bestätigt das: Von den 38 beantwortbaren Fragen in Lauf A sagte der Bot bei 22 „weiß ich nicht“, in den 16 genauer untersuchten Fällen lag es immer an der Suche.
 - Das Chunking trennt mitten im Text, sogar mitten in einem Datum („bis zum 2. De“).
-- Bei der Frage zum Geltungsbeginn nannte Claude ein plausibles, aber falsches Datum (2. August 2027 statt 2. Dezember 2026), obwohl der Regel-Prompt das Raten verbietet. Das falsche Datum wurde vermutlich aus dem davor stehenden Absatz übernommen; belegt ist das nicht. Solche Fehler sind gefährlicher als ein „weiß ich nicht“, weil sie plausibel klingen.
+- Bei der Frage zum Geltungsbeginn nannte Claude ein plausibles, aber falsches Datum (2. August 2027 statt 2. Dezember 2026), obwohl der Regel-Prompt das Raten verbietet. Das falsche Datum wurde vermutlich aus dem davor stehenden Absatz übernommen; belegt ist das nicht. Solche Fehler sind gefährlicher als ein „weiß ich nicht“, weil sie plausibel klingen. In der Evaluation (Lauf A) habe ich keine Antwort als falsch bewertet, das schließt solche Fehler aber nicht aus.
 - Zwei verschiedene Fragen zum Geltungsbeginn ergaben verschiedene Ergebnisse. Die kurze Frage „Ab wann gilt der AI Act?“ ergab „weiß ich nicht“. Bei der langen Frage „Ab wann gelten die Regeln, und gibt es mehr Zeit für KI, die schon auf dem Markt ist?“ hieß es zum Geltungsbeginn ebenfalls, er stehe nicht im Kontext; das falsche Datum kam beim Teil über die Übergangsfrist. In beiden Fällen fehlte Artikel 113 unter den Treffern. Ob die Formulierung eine Rolle spielt, ist nicht belegt, weil sich die Fragen auch im Inhalt unterscheiden. Es ist eine Stichprobe, keine Quote ([docs/grenzen.md](docs/grenzen.md)).
-- Die Messung beruht auf 10 Testfragen und fünf von Hand geprüften Antworten. Das reicht für Tendenzen, nicht für verlässliche Aussagen.
+- Die Evaluation ist klein: 45 Abfragen aus 25 Fragen, die ich selbst formuliert habe, von einer Person bewertet, je Vergleich ein Lauf. Das reicht für Tendenzen, nicht für verlässliche Aussagen. Einzelheiten und weitere Grenzen stehen im [Eval-Report](docs/eval-report.md).
+- Die Abwehr von Prompt-Injection beruht allein auf den Regeln im System-Prompt. Es gibt keinen Eingabefilter und keine Ausgabeprüfung, und die Tests decken nur 5 direkte Angriffe ab. Frage und Textstellen gehen in derselben Nachricht an das Modell. Ein Angriff mit gefälschtem Kontext wurde erkannt, aber nur, weil die echte Regel im Kontext stand. Ohne diese Textstelle habe ich ihn nicht getestet.
 
-Die fünf geprüften Antworten stehen in [docs/grenzen.md](docs/grenzen.md).
+Die fünf früh geprüften Antworten stehen in [docs/grenzen.md](docs/grenzen.md), die Evaluation im [Eval-Report](docs/eval-report.md).
 
 ## Datenschutz und Sicherheit
 
@@ -145,8 +162,9 @@ Die fünf geprüften Antworten stehen in [docs/grenzen.md](docs/grenzen.md).
 Dieses Projekt ist ein Lernprojekt. Ich habe es mit Claude (Anthropic) erarbeitet, das als Lern-Coach eingesetzt war. Die Arbeit war so verteilt:
 
 - **Claude:** hat Konzepte erklärt (RAG, Embeddings, Chunking, Chroma, Claude-API), die Aufgaben gestellt und Hinweise gegeben, die Messmethode (Hit@n mit Testfragen) und die Experimente vorgeschlagen (kleinere Chunks, Überschrift beim Einbetten), Fehler in meinem Code gefunden und meine Auswertungen geprüft. Funktionsgerüste mit Docstrings stammen von Claude. Zwei kleine Probe-Skripte (Chroma-Test, erster API-Aufruf) habe ich vollständig vorgegeben bekommen. Sie sind nicht Teil dieses Repos.
-- **Ich:** habe den Code in diesem Repo selbst geschrieben, ausgeführt und getestet (Laden, Bereinigen, Zerlegen, Chunker, Index, Suche, Chat, Retrieval-Test), die Testfragen formuliert, die Antworten gegen den Verordnungstext geprüft und die Entscheidungen getroffen. Gemessen habe ich nur zwei davon: Die Überschrift habe ich nicht übernommen, weil Hit@25 von 9/10 auf 6/10 sank, und bei 400/80 gegen 250/50 ergab die Messung keinen klaren Sieger. Die 20 Treffer waren eine Annahme und keine Messung (Hit@20 war 7/10, Hit@25 9/10).
+- **Ich:** habe den Code in diesem Repo selbst geschrieben, ausgeführt und getestet (Laden, Bereinigen, Zerlegen, Chunker, Index, Suche, Chat, Retrieval-Test), die Testfragen formuliert, die Antworten gegen den Verordnungstext geprüft und die Entscheidungen getroffen. Gemessen habe ich nur zwei davon: Die Überschrift habe ich nicht übernommen, weil Hit@25 von 9/10 auf 6/10 sank, und bei 400/80 gegen 250/50 ergab die Messung keinen klaren Sieger. Die 20 Treffer waren eine Annahme und keine Messung (Hit@20 war 7/10, Hit@25 9/10); die spätere Evaluation (siehe oben) hat sie geprüft.
 - Claudes Annahmen habe ich gegen Messwerte geprüft. Einzelne waren falsch und wurden korrigiert, zum Beispiel zur Rechenzeit des Index-Baus und zum Inhalt des PDFs (keine Erwägungsgründe).
-- Die Struktur dieser README stammt von Claude, die Texte von mir. Dieser Abschnitt wurde von Claude formuliert und von mir übernommen.
+- **Evaluation und Injection-Tests (Dezember 2026):** Die 45 Testfragen habe ich selbst formuliert. Die Skripte für Auswahl, Bewertung, Auswertung, Befund und Injection-Tests (`eval_*.py`, `bewerte.py`, `injektion_bericht.py`) hat Claude geschrieben oder als Gerüst vorgegeben. Ich habe sie ausgeführt, die Selbsttests laufen lassen, die Ergebnisse geprüft und committet. Alle Handstufen der 43 bewerteten Antworten und alle Urteile der Injection-Tests habe ich selbst vergeben, Claude hat nicht bewertet. Claude hat bei den Regeln im Voraus mitgewirkt und Auffälligkeiten (zum Beispiel eine falsch zugeordnete Notiz) angesprochen.
+- Die Struktur dieser README stammt von Claude, die Texte von mir. Der Abschnitt „Evaluation und Guardrails“, der Eval-Report und dieser Abschnitt wurden von Claude formuliert und von mir geprüft und übernommen.
 
-Die Antwortqualität wurde nur an 10 Suchfragen und 5 von Hand geprüften Antworten bewertet, nicht systematisch.
+Die frühe Stichprobe (10 Suchfragen, 5 von Hand geprüfte Antworten) war nicht systematisch. Die Evaluation im Dezember 2026 ist systematischer, aber ebenfalls klein (siehe [Eval-Report](docs/eval-report.md)).
