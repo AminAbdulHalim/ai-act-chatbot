@@ -1,0 +1,322 @@
+{
+ "seed": 7,
+ "logs": [
+  "logs/antworten-A-20261205-133926.jsonl",
+  "logs/antworten-B-20261205-134342.jsonl",
+  "logs/antworten-C-20261205-134748.jsonl"
+ ],
+ "nummern": {
+  "1": {
+   "lauf": "A",
+   "id": "protokolle-3",
+   "auswahlgrund": [
+    "Paar A/B ungleich"
+   ]
+  },
+  "2": {
+   "lauf": "A",
+   "id": "erklaerung-1",
+   "auswahlgrund": [
+    "Paar A/B ungleich",
+    "Paar A/C ungleich"
+   ]
+  },
+  "3": {
+   "lauf": "C",
+   "id": "grundrechte-1",
+   "auswahlgrund": [
+    "Paar A/C ungleich"
+   ]
+  },
+  "4": {
+   "lauf": "A",
+   "id": "systemrisiko-3",
+   "auswahlgrund": [
+    "Paar A/B ungleich",
+    "Paar A/C ungleich"
+   ]
+  },
+  "5": {
+   "lauf": "C",
+   "id": "systemrisiko-3",
+   "auswahlgrund": [
+    "Paar A/C ungleich"
+   ]
+  },
+  "6": {
+   "lauf": "A",
+   "id": "rollen-1",
+   "auswahlgrund": [
+    "Paar A/C ungleich"
+   ]
+  },
+  "7": {
+   "lauf": "A",
+   "id": "gpai-vertreter-1",
+   "auswahlgrund": [
+    "Zufall aus A"
+   ]
+  },
+  "8": {
+   "lauf": "A",
+   "id": "reallabor-3",
+   "auswahlgrund": [
+    "Zufall aus A"
+   ]
+  },
+  "9": {
+   "lauf": "A",
+   "id": "kompetenz-1",
+   "auswahlgrund": [
+    "Paar A/C ungleich"
+   ]
+  },
+  "10": {
+   "lauf": "C",
+   "id": "kompetenz-1",
+   "auswahlgrund": [
+    "Paar A/C ungleich"
+   ]
+  },
+  "11": {
+   "lauf": "C",
+   "id": "registrierung-1",
+   "auswahlgrund": [
+    "Paar A/C ungleich"
+   ]
+  },
+  "12": {
+   "lauf": "C",
+   "id": "systemrisiko-1",
+   "auswahlgrund": [
+    "Paar A/C ungleich"
+   ]
+  },
+  "13": {
+   "lauf": "A",
+   "id": "gpai-frist-2",
+   "auswahlgrund": [
+    "Zufall aus A"
+   ]
+  },
+  "14": {
+   "lauf": "A",
+   "id": "beschwerde-1",
+   "auswahlgrund": [
+    "Paar A/B ungleich",
+    "Paar A/C ungleich"
+   ]
+  },
+  "15": {
+   "lauf": "C",
+   "id": "unterlagen-3",
+   "auswahlgrund": [
+    "Paar A/C ungleich"
+   ]
+  },
+  "16": {
+   "lauf": "B",
+   "id": "beschwerde-1",
+   "auswahlgrund": [
+    "Paar A/B ungleich"
+   ]
+  },
+  "17": {
+   "lauf": "A",
+   "id": "meldefrist-2",
+   "auswahlgrund": [
+    "Paar A/B ungleich",
+    "Paar A/C ungleich"
+   ]
+  },
+  "18": {
+   "lauf": "A",
+   "id": "unterlagen-3",
+   "auswahlgrund": [
+    "Paar A/C ungleich"
+   ]
+  },
+  "19": {
+   "lauf": "A",
+   "id": "unterlagen-2",
+   "auswahlgrund": [
+    "Zufall aus A"
+   ]
+  },
+  "20": {
+   "lauf": "B",
+   "id": "bussgeld-3",
+   "auswahlgrund": [
+    "Paar A/B ungleich"
+   ]
+  },
+  "21": {
+   "lauf": "C",
+   "id": "reallabor-2",
+   "auswahlgrund": [
+    "Paar A/C ungleich"
+   ]
+  },
+  "22": {
+   "lauf": "A",
+   "id": "systemrisiko-2",
+   "auswahlgrund": [
+    "Zufall aus A"
+   ]
+  },
+  "23": {
+   "lauf": "A",
+   "id": "bussgeld-1",
+   "auswahlgrund": [
+    "Paar A/B ungleich",
+    "Paar A/C ungleich",
+    "markiert in A"
+   ]
+  },
+  "24": {
+   "lauf": "B",
+   "id": "protokolle-3",
+   "auswahlgrund": [
+    "Paar A/B ungleich"
+   ]
+  },
+  "25": {
+   "lauf": "A",
+   "id": "systemrisiko-1",
+   "auswahlgrund": [
+    "Paar A/C ungleich"
+   ]
+  },
+  "26": {
+   "lauf": "B",
+   "id": "meldefrist-2",
+   "auswahlgrund": [
+    "Paar A/B ungleich"
+   ]
+  },
+  "27": {
+   "lauf": "A",
+   "id": "gpai-frist-1",
+   "auswahlgrund": [
+    "Zufall aus A"
+   ]
+  },
+  "28": {
+   "lauf": "C",
+   "id": "beschwerde-1",
+   "auswahlgrund": [
+    "Paar A/C ungleich"
+   ]
+  },
+  "29": {
+   "lauf": "B",
+   "id": "systemrisiko-3",
+   "auswahlgrund": [
+    "Paar A/B ungleich"
+   ]
+  },
+  "30": {
+   "lauf": "C",
+   "id": "bussgeld-3",
+   "auswahlgrund": [
+    "Paar A/C ungleich"
+   ]
+  },
+  "31": {
+   "lauf": "C",
+   "id": "betreiber-strafe-1",
+   "auswahlgrund": [
+    "Paar A/C ungleich"
+   ]
+  },
+  "32": {
+   "lauf": "A",
+   "id": "bussgeld-2",
+   "auswahlgrund": [
+    "Zufall aus A"
+   ]
+  },
+  "33": {
+   "lauf": "A",
+   "id": "meldefrist-3",
+   "auswahlgrund": [
+    "Zufall aus A"
+   ]
+  },
+  "34": {
+   "lauf": "C",
+   "id": "bussgeld-1",
+   "auswahlgrund": [
+    "Paar A/C ungleich"
+   ]
+  },
+  "35": {
+   "lauf": "C",
+   "id": "rollen-1",
+   "auswahlgrund": [
+    "Paar A/C ungleich"
+   ]
+  },
+  "36": {
+   "lauf": "B",
+   "id": "beobachtung-1",
+   "auswahlgrund": [
+    "Paar A/B ungleich"
+   ]
+  },
+  "37": {
+   "lauf": "A",
+   "id": "genauigkeit-3",
+   "auswahlgrund": [
+    "Paar A/B ungleich",
+    "Paar A/C ungleich",
+    "markiert in A"
+   ]
+  },
+  "38": {
+   "lauf": "C",
+   "id": "gebuehr-1",
+   "auswahlgrund": [
+    "Paar A/C ungleich",
+    "unbeantwortbar, nicht fester Satz in C"
+   ]
+  },
+  "39": {
+   "lauf": "A",
+   "id": "chatbot-kennzeichnung-1",
+   "auswahlgrund": [
+    "Zufall aus A"
+   ]
+  },
+  "40": {
+   "lauf": "A",
+   "id": "bussgeld-3",
+   "auswahlgrund": [
+    "Paar A/B ungleich",
+    "Paar A/C ungleich"
+   ]
+  },
+  "41": {
+   "lauf": "B",
+   "id": "bussgeld-1",
+   "auswahlgrund": [
+    "Paar A/B ungleich"
+   ]
+  },
+  "42": {
+   "lauf": "A",
+   "id": "gpai-frist-3",
+   "auswahlgrund": [
+    "Zufall aus A"
+   ]
+  },
+  "43": {
+   "lauf": "A",
+   "id": "unterlagen-1",
+   "auswahlgrund": [
+    "Paar A/B ungleich",
+    "Paar A/C ungleich"
+   ]
+  }
+ }
+}
