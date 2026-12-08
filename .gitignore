@@ -19,3 +19,9 @@ chroma_db/
 
 # Heruntergeladener AI-Act-Text (erst nach Prüfung der EUR-Lex-Nutzungsbedingungen)
 daten/
+# Lokale Probe-Skripte, nicht Teil des Repos
+claude_test.py
+erkunde_chroma.py
+erkunde_modell.py
+erkunde_pdf.py
+erkunde_vorspann.py
