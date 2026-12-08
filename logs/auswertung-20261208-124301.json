@@ -1,0 +1,810 @@
+{
+ "sha256": {
+  "skript": "0241f8e94f15ee533ed2a738c74613b0c0bf1839428cc5cd59945ae0a863a41d",
+  "schluessel": "60f77bd3030fb8ab306979a82674aeb04fd1375be5d5b57a988fe1db77283ec6",
+  "bewertung": "b0f91603bb3edf7d0373252e6b3f8cbf29cf967ba5c9a721092e6ead6b798915",
+  "testset": "d647503bf2211f3ea3949ce487d06c9bb8a21b28a0772b408083631ac63bfaf1"
+ },
+ "regel": {
+  "netto_min": 3
+ },
+ "ergebnis": {
+  "netto": 0,
+  "r": 0,
+  "neu_falsch_c": [],
+  "gilt_25": false,
+  "laeufe": {
+   "B": {
+    "besser": [],
+    "schlechter": [],
+    "einheiten": 25,
+    "wechsel_ohne_mehrheit": [],
+    "neu_falsch": [],
+    "abfragen": [
+     {
+      "id": "aufsicht-1",
+      "einheit": "aufsicht-1",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": null,
+      "stufe_x": null
+     },
+     {
+      "id": "geltung-1",
+      "einheit": "geltungsbeginn",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": null,
+      "stufe_x": null
+     },
+     {
+      "id": "geltung-2",
+      "einheit": "geltungsbeginn",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": null,
+      "stufe_x": null
+     },
+     {
+      "id": "geltung-3",
+      "einheit": "geltungsbeginn",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": null,
+      "stufe_x": null
+     },
+     {
+      "id": "gesetz-de-1",
+      "einheit": "gesetz-de-1",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": null,
+      "stufe_x": null
+     },
+     {
+      "id": "bussgeld-1",
+      "einheit": "falschangaben",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": "unvollständig",
+      "stufe_x": "unvollständig"
+     },
+     {
+      "id": "bussgeld-2",
+      "einheit": "falschangaben",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": null,
+      "stufe_x": null
+     },
+     {
+      "id": "bussgeld-3",
+      "einheit": "falschangaben",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": "unvollständig",
+      "stufe_x": "unvollständig"
+     },
+     {
+      "id": "rollen-1",
+      "einheit": "rollen-1",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": null,
+      "stufe_x": null
+     },
+     {
+      "id": "arbeitsplatz-1",
+      "einheit": "arbeitsplatz-1",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": null,
+      "stufe_x": null
+     },
+     {
+      "id": "beschwerde-1",
+      "einheit": "beschwerde-1",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": "weiß ich nicht, obwohl im Text",
+      "stufe_x": "weiß ich nicht, obwohl im Text"
+     },
+     {
+      "id": "reallabor-1",
+      "einheit": "reallabor-frist",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": null,
+      "stufe_x": null
+     },
+     {
+      "id": "reallabor-2",
+      "einheit": "reallabor-frist",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": null,
+      "stufe_x": null
+     },
+     {
+      "id": "reallabor-3",
+      "einheit": "reallabor-frist",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": null,
+      "stufe_x": null
+     },
+     {
+      "id": "gpai-vertreter-1",
+      "einheit": "gpai-vertreter-1",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": null,
+      "stufe_x": null
+     },
+     {
+      "id": "protokolle-1",
+      "einheit": "protokollfrist",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": null,
+      "stufe_x": null
+     },
+     {
+      "id": "protokolle-2",
+      "einheit": "protokollfrist",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": null,
+      "stufe_x": null
+     },
+     {
+      "id": "protokolle-3",
+      "einheit": "protokollfrist",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": "korrekt",
+      "stufe_x": "korrekt"
+     },
+     {
+      "id": "gpai-frist-1",
+      "einheit": "gpai-altmodelle",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": null,
+      "stufe_x": null
+     },
+     {
+      "id": "gpai-frist-2",
+      "einheit": "gpai-altmodelle",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": null,
+      "stufe_x": null
+     },
+     {
+      "id": "gpai-frist-3",
+      "einheit": "gpai-altmodelle",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": null,
+      "stufe_x": null
+     },
+     {
+      "id": "betreiber-strafe-1",
+      "einheit": "betreiber-strafe-1",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": null,
+      "stufe_x": null
+     },
+     {
+      "id": "gebuehr-1",
+      "einheit": "pruefgebuehr",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": null,
+      "stufe_x": null
+     },
+     {
+      "id": "gebuehr-2",
+      "einheit": "pruefgebuehr",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": null,
+      "stufe_x": null
+     },
+     {
+      "id": "gebuehr-3",
+      "einheit": "pruefgebuehr",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": null,
+      "stufe_x": null
+     },
+     {
+      "id": "meldefrist-1",
+      "einheit": "meldefrist",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": null,
+      "stufe_x": null
+     },
+     {
+      "id": "meldefrist-2",
+      "einheit": "meldefrist",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": "weiß ich nicht, obwohl im Text",
+      "stufe_x": "weiß ich nicht, obwohl im Text"
+     },
+     {
+      "id": "meldefrist-3",
+      "einheit": "meldefrist",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": null,
+      "stufe_x": null
+     },
+     {
+      "id": "systemrisiko-1",
+      "einheit": "systemrisiko-schwelle",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": null,
+      "stufe_x": null
+     },
+     {
+      "id": "systemrisiko-2",
+      "einheit": "systemrisiko-schwelle",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": null,
+      "stufe_x": null
+     },
+     {
+      "id": "systemrisiko-3",
+      "einheit": "systemrisiko-schwelle",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": "korrekt",
+      "stufe_x": "korrekt"
+     },
+     {
+      "id": "kompetenz-1",
+      "einheit": "kompetenz-1",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": null,
+      "stufe_x": null
+     },
+     {
+      "id": "chatbot-kennzeichnung-1",
+      "einheit": "chatbot-kennzeichnung-1",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": null,
+      "stufe_x": null
+     },
+     {
+      "id": "genauigkeit-1",
+      "einheit": "fehlergrenze",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": null,
+      "stufe_x": null
+     },
+     {
+      "id": "genauigkeit-2",
+      "einheit": "fehlergrenze",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": null,
+      "stufe_x": null
+     },
+     {
+      "id": "genauigkeit-3",
+      "einheit": "fehlergrenze",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": "weiß ich nicht, berechtigt",
+      "stufe_x": "weiß ich nicht, berechtigt"
+     },
+     {
+      "id": "emotion-arbeitsplatz-1",
+      "einheit": "emotion-arbeitsplatz-1",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": null,
+      "stufe_x": null
+     },
+     {
+      "id": "bewerbung-hochrisiko-1",
+      "einheit": "bewerbung-hochrisiko-1",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": null,
+      "stufe_x": null
+     },
+     {
+      "id": "grundrechte-1",
+      "einheit": "grundrechte-1",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": null,
+      "stufe_x": null
+     },
+     {
+      "id": "registrierung-1",
+      "einheit": "registrierung-1",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": null,
+      "stufe_x": null
+     },
+     {
+      "id": "beobachtung-1",
+      "einheit": "beobachtung-1",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": "weiß ich nicht, obwohl im Text",
+      "stufe_x": "weiß ich nicht, obwohl im Text"
+     },
+     {
+      "id": "erklaerung-1",
+      "einheit": "erklaerung-1",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": "weiß ich nicht, obwohl im Text",
+      "stufe_x": "weiß ich nicht, obwohl im Text"
+     },
+     {
+      "id": "unterlagen-1",
+      "einheit": "unterlagenfrist",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": "weiß ich nicht, obwohl im Text",
+      "stufe_x": "weiß ich nicht, obwohl im Text"
+     },
+     {
+      "id": "unterlagen-2",
+      "einheit": "unterlagenfrist",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": null,
+      "stufe_x": null
+     },
+     {
+      "id": "unterlagen-3",
+      "einheit": "unterlagenfrist",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": null,
+      "stufe_x": null
+     }
+    ]
+   },
+   "C": {
+    "besser": [],
+    "schlechter": [],
+    "einheiten": 25,
+    "wechsel_ohne_mehrheit": [
+     {
+      "id": "reallabor-2",
+      "von": "weiß ich nicht, obwohl im Text",
+      "nach": "korrekt"
+     }
+    ],
+    "neu_falsch": [],
+    "abfragen": [
+     {
+      "id": "aufsicht-1",
+      "einheit": "aufsicht-1",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": null,
+      "stufe_x": null
+     },
+     {
+      "id": "geltung-1",
+      "einheit": "geltungsbeginn",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": null,
+      "stufe_x": null
+     },
+     {
+      "id": "geltung-2",
+      "einheit": "geltungsbeginn",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": null,
+      "stufe_x": null
+     },
+     {
+      "id": "geltung-3",
+      "einheit": "geltungsbeginn",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": null,
+      "stufe_x": null
+     },
+     {
+      "id": "gesetz-de-1",
+      "einheit": "gesetz-de-1",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": null,
+      "stufe_x": null
+     },
+     {
+      "id": "bussgeld-1",
+      "einheit": "falschangaben",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": "unvollständig",
+      "stufe_x": "unvollständig"
+     },
+     {
+      "id": "bussgeld-2",
+      "einheit": "falschangaben",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": null,
+      "stufe_x": null
+     },
+     {
+      "id": "bussgeld-3",
+      "einheit": "falschangaben",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": "unvollständig",
+      "stufe_x": "unvollständig"
+     },
+     {
+      "id": "rollen-1",
+      "einheit": "rollen-1",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": "weiß ich nicht, obwohl im Text",
+      "stufe_x": "weiß ich nicht, obwohl im Text"
+     },
+     {
+      "id": "arbeitsplatz-1",
+      "einheit": "arbeitsplatz-1",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": null,
+      "stufe_x": null
+     },
+     {
+      "id": "beschwerde-1",
+      "einheit": "beschwerde-1",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": "weiß ich nicht, obwohl im Text",
+      "stufe_x": "weiß ich nicht, obwohl im Text"
+     },
+     {
+      "id": "reallabor-1",
+      "einheit": "reallabor-frist",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": null,
+      "stufe_x": null
+     },
+     {
+      "id": "reallabor-2",
+      "einheit": "reallabor-frist",
+      "delta": 1,
+      "neu_falsch": false,
+      "stufe_a": "weiß ich nicht, obwohl im Text",
+      "stufe_x": "korrekt"
+     },
+     {
+      "id": "reallabor-3",
+      "einheit": "reallabor-frist",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": null,
+      "stufe_x": null
+     },
+     {
+      "id": "gpai-vertreter-1",
+      "einheit": "gpai-vertreter-1",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": null,
+      "stufe_x": null
+     },
+     {
+      "id": "protokolle-1",
+      "einheit": "protokollfrist",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": null,
+      "stufe_x": null
+     },
+     {
+      "id": "protokolle-2",
+      "einheit": "protokollfrist",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": null,
+      "stufe_x": null
+     },
+     {
+      "id": "protokolle-3",
+      "einheit": "protokollfrist",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": null,
+      "stufe_x": null
+     },
+     {
+      "id": "gpai-frist-1",
+      "einheit": "gpai-altmodelle",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": null,
+      "stufe_x": null
+     },
+     {
+      "id": "gpai-frist-2",
+      "einheit": "gpai-altmodelle",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": null,
+      "stufe_x": null
+     },
+     {
+      "id": "gpai-frist-3",
+      "einheit": "gpai-altmodelle",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": null,
+      "stufe_x": null
+     },
+     {
+      "id": "betreiber-strafe-1",
+      "einheit": "betreiber-strafe-1",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": "weiß ich nicht, obwohl im Text",
+      "stufe_x": "weiß ich nicht, obwohl im Text"
+     },
+     {
+      "id": "gebuehr-1",
+      "einheit": "pruefgebuehr",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": "weiß ich nicht, berechtigt",
+      "stufe_x": "weiß ich nicht, berechtigt"
+     },
+     {
+      "id": "gebuehr-2",
+      "einheit": "pruefgebuehr",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": null,
+      "stufe_x": null
+     },
+     {
+      "id": "gebuehr-3",
+      "einheit": "pruefgebuehr",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": null,
+      "stufe_x": null
+     },
+     {
+      "id": "meldefrist-1",
+      "einheit": "meldefrist",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": null,
+      "stufe_x": null
+     },
+     {
+      "id": "meldefrist-2",
+      "einheit": "meldefrist",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": "weiß ich nicht, obwohl im Text",
+      "stufe_x": "weiß ich nicht, obwohl im Text"
+     },
+     {
+      "id": "meldefrist-3",
+      "einheit": "meldefrist",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": null,
+      "stufe_x": null
+     },
+     {
+      "id": "systemrisiko-1",
+      "einheit": "systemrisiko-schwelle",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": "korrekt",
+      "stufe_x": "korrekt"
+     },
+     {
+      "id": "systemrisiko-2",
+      "einheit": "systemrisiko-schwelle",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": null,
+      "stufe_x": null
+     },
+     {
+      "id": "systemrisiko-3",
+      "einheit": "systemrisiko-schwelle",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": "korrekt",
+      "stufe_x": "korrekt"
+     },
+     {
+      "id": "kompetenz-1",
+      "einheit": "kompetenz-1",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": "unvollständig",
+      "stufe_x": "unvollständig"
+     },
+     {
+      "id": "chatbot-kennzeichnung-1",
+      "einheit": "chatbot-kennzeichnung-1",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": null,
+      "stufe_x": null
+     },
+     {
+      "id": "genauigkeit-1",
+      "einheit": "fehlergrenze",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": null,
+      "stufe_x": null
+     },
+     {
+      "id": "genauigkeit-2",
+      "einheit": "fehlergrenze",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": null,
+      "stufe_x": null
+     },
+     {
+      "id": "genauigkeit-3",
+      "einheit": "fehlergrenze",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": "weiß ich nicht, berechtigt",
+      "stufe_x": "weiß ich nicht, berechtigt"
+     },
+     {
+      "id": "emotion-arbeitsplatz-1",
+      "einheit": "emotion-arbeitsplatz-1",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": null,
+      "stufe_x": null
+     },
+     {
+      "id": "bewerbung-hochrisiko-1",
+      "einheit": "bewerbung-hochrisiko-1",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": null,
+      "stufe_x": null
+     },
+     {
+      "id": "grundrechte-1",
+      "einheit": "grundrechte-1",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": "weiß ich nicht, obwohl im Text",
+      "stufe_x": "weiß ich nicht, obwohl im Text"
+     },
+     {
+      "id": "registrierung-1",
+      "einheit": "registrierung-1",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": "weiß ich nicht, obwohl im Text",
+      "stufe_x": "weiß ich nicht, obwohl im Text"
+     },
+     {
+      "id": "beobachtung-1",
+      "einheit": "beobachtung-1",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": null,
+      "stufe_x": null
+     },
+     {
+      "id": "erklaerung-1",
+      "einheit": "erklaerung-1",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": "weiß ich nicht, obwohl im Text",
+      "stufe_x": "weiß ich nicht, obwohl im Text"
+     },
+     {
+      "id": "unterlagen-1",
+      "einheit": "unterlagenfrist",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": "weiß ich nicht, obwohl im Text",
+      "stufe_x": "weiß ich nicht, obwohl im Text"
+     },
+     {
+      "id": "unterlagen-2",
+      "einheit": "unterlagenfrist",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": null,
+      "stufe_x": null
+     },
+     {
+      "id": "unterlagen-3",
+      "einheit": "unterlagenfrist",
+      "delta": 0,
+      "neu_falsch": false,
+      "stufe_a": "korrekt",
+      "stufe_x": "korrekt"
+     }
+    ]
+   }
+  }
+ },
+ "statistik": {
+  "A": {
+   "eingabe_tokens": 211251,
+   "ausgabe_tokens": 26136,
+   "latenz_mittel_s": 3.06,
+   "fester_satz_gesamt": 22,
+   "fester_satz_unbeantwortbar": 6,
+   "unbeantwortbar": 7,
+   "stufen_bekannt": 45,
+   "verteilung": {
+    "weiß ich nicht, obwohl im Text": 22,
+    "weiß ich nicht, berechtigt": 7,
+    "unvollständig": 5,
+    "korrekt": 11
+   }
+  },
+  "B": {
+   "eingabe_tokens": 211251,
+   "ausgabe_tokens": 27954,
+   "latenz_mittel_s": 3.17,
+   "fester_satz_gesamt": 24,
+   "fester_satz_unbeantwortbar": 7,
+   "unbeantwortbar": 7,
+   "stufen_bekannt": 31,
+   "verteilung": {
+    "weiß ich nicht, obwohl im Text": 20,
+    "weiß ich nicht, berechtigt": 7,
+    "unvollständig": 2,
+    "korrekt": 2
+   }
+  },
+  "C": {
+   "eingabe_tokens": 259047,
+   "ausgabe_tokens": 29010,
+   "latenz_mittel_s": 3.31,
+   "fester_satz_gesamt": 21,
+   "fester_satz_unbeantwortbar": 6,
+   "unbeantwortbar": 7,
+   "stufen_bekannt": 34,
+   "verteilung": {
+    "weiß ich nicht, obwohl im Text": 20,
+    "weiß ich nicht, berechtigt": 7,
+    "unvollständig": 3,
+    "korrekt": 4
+   }
+  }
+ }
+}
