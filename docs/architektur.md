@@ -15,7 +15,7 @@ flowchart TD
         I2["Text bereinigen<br/>(bereinige)"]
         I3["In Artikel und Anhänge zerlegen<br/>(zerlege_in_einheiten)"]
         I4["In Chunks schneiden<br/>(zerlege_einheiten, Größe 400, Überlappung 80)"]
-        I5["Chunks einbetten<br/>(modell.encode, batch_size=32)"]
+        I5["Chunks einbetten<br/>(modell.encode, batch_size=32)<br/>Überschrift davor nur mit --mit-titel (Standard: aus)"]
         I6["Speichern<br/>(sammlung.add, Abstandsmaß cosine)"]
         I1 --> I2 --> I3 --> I4 --> I5 --> I6
     end
