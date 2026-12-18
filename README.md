@@ -15,6 +15,8 @@ Der Chatbot beantwortet Fragen zum EU AI Act (Verordnung (EU) 2024/1689) auf Deu
 7. Zu einer Frage die 20 ähnlichsten Chunks suchen
 8. Die 20 Chunks und die Frage an Claude (`claude-haiku-5-5`) schicken. Die Regeln im System-Prompt: nur aus dem Kontext antworten, Quelle nennen, sonst einen festen „weiß ich nicht“-Satz (`ai_act_chat.py`)
 
+Die Schritte 1 bis 6 laufen einmal (Indexieren), die Schritte 7 und 8 bei jeder Frage. Eine Skizze der beiden Abläufe, mit dem, was lokal bleibt und was an die API geht, steht in [docs/architektur.md](docs/architektur.md).
+
 ## Quelle und Lizenz
 
 - **Quelle:** Europäische Union, [EUR-Lex](https://eur-lex.europa.eu/legal-content/DE/TXT/PDF/?uri=CELEX:02024R1689-20260727): Verordnung (EU) 2024/1689 (AI Act), konsolidierte Fassung mit Stand 27.07.2026, deutsche Sprachfassung, CELEX-Nummer 02024R1689-20260727. © European Union.
