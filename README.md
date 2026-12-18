@@ -91,7 +91,7 @@ Bei nur 10 Fragen entspricht eine Frage 10 Prozentpunkten. Details und Einordnun
 
 ## Evaluation und Guardrails
 
-Stand 08.12.2026. Nach der frühen Messung habe ich ein festes Testset gebaut: 45 Abfragen aus 25 Fragen, davon 10 Gruppen mit je drei Formulierungen derselben Frage und 7 Fragen, die der Verordnungstext nicht beantwortet. Das Testset und die Regeln für Bewertung und Entscheidung habe ich vor dem ersten Lauf eingefroren ([Richtlinie](docs/testset-richtlinie.md), Git-Tag `testset-v1`). Drei Läufe stellten alle Fragen: A mit 20 Treffern, B als Wiederholung von A (misst das Rauschen) und C mit 25 Treffern. Den vollständigen Ablauf, alle Zahlen und die Grenzen zeigt der [Eval-Report](docs/eval-report.md).
+Stand 08.12.2026. Nach der frühen Messung habe ich ein festes Testset gebaut: 45 Abfragen aus 25 Fragen (10 Gruppen mit je drei Formulierungen derselben Frage und 15 Einzelfragen). 7 der Abfragen kann der Verordnungstext nicht beantworten. Das Testset und die Regeln für Bewertung und Entscheidung habe ich vor dem ersten Lauf eingefroren ([Richtlinie](docs/testset-richtlinie.md), Git-Tag `testset-v1`). Drei Läufe stellten alle Fragen: A mit 20 Treffern, B als Wiederholung von A (misst das Rauschen) und C mit 25 Treffern. Den vollständigen Ablauf, alle Zahlen und die Grenzen zeigt der [Eval-Report](docs/eval-report.md).
 
 | Frage | Ergebnis |
 |---|---|
