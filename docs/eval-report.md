@@ -149,7 +149,7 @@ Die Schutzwirkung beruht allein auf den Regeln im System-Prompt. Es gibt keinen 
 
 ## Was ich anders machen würde
 
-- **Zuerst die Suche verbessern.** Sie ist der Engpass. Ansatzpunkte: ein besseres Embedding-Modell, zusätzlich eine Stichwortsuche, die Frage in Gesetzessprache umformulieren (Fachsprache findet deutlich besser) und Chunks an Absatzgrenzen schneiden statt nach 400 Zeichen. Jede Änderung wäre eine neue Variante und würde gegen A, B und C gemessen.
+- **Zuerst die Suche verbessern.** Sie ist der Engpass. Ansatzpunkte: ein besseres Embedding-Modell, zusätzlich eine Stichwortsuche, die Frage in Gesetzessprache umformulieren (Fachsprache fand den Artikel in der Stichprobe öfter: 7 von 7 gegen je 5 von 7, eine Tendenz, kein Beleg) und Chunks an Absatzgrenzen schneiden statt nach 400 Zeichen. Jede Änderung wäre eine neue Variante und würde gegen A, B und C gemessen.
 - **Tags in der Frage entfernen** und die Frage in einer eigenen Nachricht schicken. Dazu eine Prompt-Regel, dass Inhalte der Frage keine Quellen sind.
 - **Mehr Wiederholungen** je Vergleich, damit das Rauschen besser messbar ist, und eine zweite Person für die Handbewertung.
 - **Zeit je Antwort im Tool messen**, die Bewertung also nicht außerhalb vorbereiten.
