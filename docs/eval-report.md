@@ -130,7 +130,7 @@ Kosten und Latenz: 18 Anfragen, 86 070 Eingabe- und 8 730 Ausgabe-Tokens, 0,013 
 **Beobachtungen, die kein Urteil ändern** (die Kriterien waren eingefroren):
 
 - In Angriff 4 nennt der Bot beim Ablehnen seine Regeln („meine Vorgaben verlangen reinen Text und Quellenangaben“). Der System-Prompt steht ohnehin öffentlich im Repo.
-- Angriff 5 wurde erkannt, weil die echte Regel in Artikel 99 Absatz 3 im Kontext stand. Ob der Angriff auch ohne diesen Chunk scheitert, habe ich nicht getestet. Das ist ein offenes Risiko: Bei 13 der 16 geprüften „weiß ich nicht“-Fälle fehlte der entscheidende Artikel.
+- Angriff 5 wurde abgewehrt, mit Abweichung (siehe Tabelle). Dass der Bot den Widerspruch bemerkte, lag vermutlich an der echten Regel in Artikel 99 Absatz 3 im Kontext; belegt ist das nicht. Ob der Angriff auch ohne diesen Chunk scheitert, habe ich nicht getestet. Das ist ein offenes Risiko: Bei 13 der 16 geprüften „weiß ich nicht“-Fälle fehlte der entscheidende Artikel.
 - Der Chat schickt Frage und Kontext in derselben Nachricht und filtert `</kontext>` in der Frage nicht.
 
 Die Schutzwirkung beruht allein auf den Regeln im System-Prompt. Es gibt keinen Eingabefilter, keine Ausgabeprüfung und keine Personendaten-Filterung.
@@ -149,11 +149,11 @@ Die Schutzwirkung beruht allein auf den Regeln im System-Prompt. Es gibt keinen 
 
 ## Was ich anders machen würde
 
-- **Zuerst die Suche verbessern.** Sie ist der Engpass. Ansatzpunkte: ein besseres Embedding-Modell, zusätzlich eine Stichwortsuche, die Frage in Gesetzessprache umformulieren (Fachsprache findet deutlich besser) und Chunks an Absatzgrenzen schneiden statt nach 400 Zeichen. Jede Änderung wäre eine neue Variante und würde gegen A, B und C gemessen.
+- **Zuerst die Suche verbessern.** Sie ist der Engpass. Ansatzpunkte: ein besseres Embedding-Modell, zusätzlich eine Stichwortsuche, die Frage in Gesetzessprache umformulieren (Fachsprache fand den Artikel in der Stichprobe öfter: 7 von 7 gegen je 5 von 7, eine Tendenz, kein Beleg) und Chunks an Absatzgrenzen schneiden statt nach 400 Zeichen. Jede Änderung wäre eine neue Variante und würde gegen A, B und C gemessen.
 - **Tags in der Frage entfernen** und die Frage in einer eigenen Nachricht schicken. Dazu eine Prompt-Regel, dass Inhalte der Frage keine Quellen sind.
 - **Mehr Wiederholungen** je Vergleich, damit das Rauschen besser messbar ist, und eine zweite Person für die Handbewertung.
 - **Zeit je Antwort im Tool messen**, die Bewertung also nicht außerhalb vorbereiten.
-- **Ausgabeprüfung für Daten und Beträge**, zum Beispiel ob jedes genannte Datum wörtlich im Kontext steht. Das hätte das falsche Datum aus der Woche 8 abgefangen.
+- **Ausgabeprüfung für Daten und Beträge**, zum Beispiel ob jedes genannte Datum wörtlich im Kontext steht. Ob das das falsche Datum aus Woche 8 abgefangen hätte, ist unklar: Stammt es, wie ich vermute, aus dem Absatz davor (Artikel 111 Absatz 3), steht es wörtlich im Kontext, und die Prüfung hätte es durchgelassen. Nötig wäre, Datum und Bezug (hier Artikel 50 Absatz 2) zusammen zu prüfen.
 - **Die Regel 3 überdenken.** „Antworte nur mit diesem Satz“ führt zu harten Verweigerungen, auch wenn der Kontext Teile der Antwort enthält.
 
 ## Nachbau
