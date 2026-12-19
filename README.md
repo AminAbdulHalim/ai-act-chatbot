@@ -151,7 +151,7 @@ Bei gleicher Frage können die Ausgaben abweichen. Die Antwort auf die Strafen-F
 - Die Evaluation ist klein: 45 Abfragen aus 25 Fragen, die ich selbst formuliert habe, von einer Person bewertet, je Vergleich ein Lauf. Das reicht für Tendenzen, nicht für verlässliche Aussagen. Einzelheiten und weitere Grenzen stehen im [Eval-Report](docs/eval-report.md).
 - Die Abwehr von Prompt-Injection beruht allein auf den Regeln im System-Prompt. Es gibt keinen Eingabefilter und keine Ausgabeprüfung, und die Tests decken nur 5 direkte Angriffe ab. Frage und Textstellen gehen in derselben Nachricht an das Modell. Ein Angriff mit gefälschtem Kontext wurde „abgewehrt, mit Abweichung“. Das lag vermutlich an der echten Regel im Kontext, ohne diese Textstelle habe ich ihn nicht getestet.
 
-Die fünf früh geprüften Antworten stehen in [docs/grenzen.md](docs/grenzen.md), die Evaluation im [Eval-Report](docs/eval-report.md).
+Die fünf früh geprüften Antworten stehen in [docs/grenzen.md](docs/grenzen.md), die Evaluation im [Eval-Report](docs/eval-report.md). Den Ablauf einer Fünf-Minuten-Vorführung mit vier Fragen beschreibt [docs/demo.md](docs/demo.md) (Einzelläufe vom 19.12.2026, die Tests selbst sind unverändert).
 
 ## Was ich anders machen würde
 
