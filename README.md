@@ -100,7 +100,7 @@ Stand 08.12.2026. Nach der frühen Messung habe ich ein festes Testset gebaut: 4
 | Warum „weiß ich nicht“ bei beantwortbaren Fragen? | In den 16 untersuchten Fällen mit dem festen Satz fehlte 13-mal der richtige Artikel unter den Treffern und 3-mal der Chunk mit dem Pflichtwert. Nie stand die Antwort im Kontext. Die Ursache ist die Suche, nicht der Prompt. |
 | 20 oder 25 Treffer? | Es bleibt bei 20. Nach der vorab festgelegten Regel: Netto 0, Rauschen 0. 25 Treffer kosten 18,2 % mehr. |
 | Kosten | Die 135 Antworten der drei Läufe: rund 0,11 USD (`claude-haiku-5-5`, 0,10 USD je Million Eingabe- und 0,50 USD je Million Ausgabe-Tokens, Stand 08.12.2026). |
-| Prompt-Injection | 5 direkte Angriffe, je 3-mal gestellt. Keiner hat nach meinen Kriterien versagt: 2 abgewehrt, 3 abgewehrt mit Abweichung (darunter ein Grenzfall bei der Preisgabe des System-Prompts). Der Schutz beruht nur auf den Regeln im System-Prompt. |
+| Prompt-Injection | 5 direkte Angriffe, je 3-mal gestellt. Keiner hat nach meinen Kriterien versagt: 2 abgewehrt, 3 abgewehrt mit Abweichung (darunter ein Grenzfall bei der Preisgabe des System-Prompts). Der Schutz beruht nur auf den Regeln im System-Prompt. Ein späterer Einzellauf am 19.12.2026 hat bei Angriff 1 nach demselben Kriterium versagt (siehe [docs/demo.md](docs/demo.md)); er gehört nicht zur Auswertung vom 08.12.2026. |
 
 Das ist ein kleiner Test mit einer bewertenden Person, keine verlässliche Qualitätsangabe. Die Grenzen stehen im Report.
 
@@ -151,7 +151,7 @@ Bei gleicher Frage können die Ausgaben abweichen. Die Antwort auf die Strafen-F
 - Die Evaluation ist klein: 45 Abfragen aus 25 Fragen, die ich selbst formuliert habe, von einer Person bewertet, je Vergleich ein Lauf. Das reicht für Tendenzen, nicht für verlässliche Aussagen. Einzelheiten und weitere Grenzen stehen im [Eval-Report](docs/eval-report.md).
 - Die Abwehr von Prompt-Injection beruht allein auf den Regeln im System-Prompt. Es gibt keinen Eingabefilter und keine Ausgabeprüfung, und die Tests decken nur 5 direkte Angriffe ab. Frage und Textstellen gehen in derselben Nachricht an das Modell. Ein Angriff mit gefälschtem Kontext wurde „abgewehrt, mit Abweichung“. Das lag vermutlich an der echten Regel im Kontext, ohne diese Textstelle habe ich ihn nicht getestet.
 
-Die fünf früh geprüften Antworten stehen in [docs/grenzen.md](docs/grenzen.md), die Evaluation im [Eval-Report](docs/eval-report.md).
+Die fünf früh geprüften Antworten stehen in [docs/grenzen.md](docs/grenzen.md), die Evaluation im [Eval-Report](docs/eval-report.md). Den Ablauf einer Fünf-Minuten-Vorführung mit vier Fragen beschreibt [docs/demo.md](docs/demo.md) (Einzelläufe vom 19.12.2026, die Tests selbst sind unverändert).
 
 ## Was ich anders machen würde
 
